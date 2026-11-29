@@ -1,0 +1,199 @@
+{
+ "id": "U6",
+ "title": "葛蕾西：把內心感受寫成歌",
+ "tag": "Live2612-U6",
+ "verified": true,
+ "items": [
+  {
+   "w": "private",
+   "pos": "adj.",
+   "zh": "私人的；隱私的",
+   "f": [],
+   "fam": [
+    {
+     "w": "privacy",
+     "pos": "n.",
+     "zh": "隱私"
+    },
+    {
+     "w": "privately",
+     "pos": "adv.",
+     "zh": "私下地"
+    }
+   ],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "二等兵"
+    }
+   ]
+  },
+  {
+   "w": "ordinary",
+   "pos": "adj.",
+   "zh": "普通的",
+   "f": [],
+   "fam": [
+    {
+     "w": "ordinarily",
+     "pos": "adv.",
+     "zh": "通常"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "intimate",
+   "pos": "adj.",
+   "zh": "親密的；私密的",
+   "f": [],
+   "fam": [
+    {
+     "w": "intimacy",
+     "pos": "n.",
+     "zh": "親密"
+    },
+    {
+     "w": "intimately",
+     "pos": "adv.",
+     "zh": "親密地"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "audience",
+   "pos": "n.",
+   "zh": "觀眾；聽眾",
+   "f": [
+    {
+     "k": "plural",
+     "w": "audiences"
+    }
+   ],
+   "fam": [],
+   "alt": []
+  },
+  {
+   "w": "stage",
+   "pos": "n.",
+   "zh": "舞台",
+   "f": [
+    {
+     "k": "plural",
+     "w": "stages"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "v.",
+     "zh": "舉辦；上演"
+    }
+   ]
+  },
+  {
+   "w": "relationship",
+   "pos": "n.",
+   "zh": "關係",
+   "f": [
+    {
+     "k": "plural",
+     "w": "relationships"
+    }
+   ],
+   "fam": [
+    {
+     "w": "relate",
+     "pos": "v.",
+     "zh": "有關聯"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "explore",
+   "pos": "v.",
+   "zh": "探索",
+   "f": [
+    {
+     "k": "past",
+     "w": "explored"
+    },
+    {
+     "k": "pp",
+     "w": "explored"
+    },
+    {
+     "k": "ing",
+     "w": "exploring"
+    },
+    {
+     "k": "s3",
+     "w": "explores"
+    }
+   ],
+   "fam": [
+    {
+     "w": "exploration",
+     "pos": "n.",
+     "zh": "探索"
+    },
+    {
+     "w": "explorer",
+     "pos": "n.",
+     "zh": "探險家"
+    },
+    {
+     "w": "exploratory",
+     "pos": "adj.",
+     "zh": "探索性的"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "energetic",
+   "pos": "adj.",
+   "zh": "精力充沛的",
+   "f": [],
+   "fam": [
+    {
+     "w": "energy",
+     "pos": "n.",
+     "zh": "能量；精力"
+    },
+    {
+     "w": "energetically",
+     "pos": "adv.",
+     "zh": "精力充沛地"
+    },
+    {
+     "w": "energize",
+     "pos": "v.",
+     "zh": "使充滿活力"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "powerful",
+   "pos": "adj.",
+   "zh": "強有力的；有感染力的",
+   "f": [],
+   "fam": [
+    {
+     "w": "power",
+     "pos": "n.",
+     "zh": "力量；權力"
+    },
+    {
+     "w": "powerfully",
+     "pos": "adv.",
+     "zh": "強有力地"
+    }
+   ],
+   "alt": []
+  }
+ ]
+}

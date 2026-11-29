@@ -1,0 +1,171 @@
+{
+ "id": "U11",
+ "title": "聖誕老人讓一讓：你不可不知的冬日傳奇人物",
+ "tag": "Live2612-U11",
+ "verified": true,
+ "items": [
+  {
+   "w": "frighten",
+   "pos": "v.",
+   "zh": "使害怕",
+   "f": [
+    {
+     "k": "past",
+     "w": "frightened"
+    },
+    {
+     "k": "pp",
+     "w": "frightened"
+    },
+    {
+     "k": "ing",
+     "w": "frightening"
+    },
+    {
+     "k": "s3",
+     "w": "frightens"
+    }
+   ],
+   "fam": [
+    {
+     "w": "fright",
+     "pos": "n.",
+     "zh": "驚嚇"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "naughty",
+   "pos": "adj.",
+   "zh": "頑皮的",
+   "f": [
+    {
+     "k": "comp",
+     "w": "naughtier"
+    },
+    {
+     "k": "sup",
+     "w": "naughtiest"
+    }
+   ],
+   "fam": [],
+   "alt": []
+  },
+  {
+   "w": "sack",
+   "pos": "n.",
+   "zh": "大袋子；麻袋",
+   "f": [
+    {
+     "k": "plural",
+     "w": "sacks"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "v.",
+     "zh": "解僱"
+    }
+   ]
+  },
+  {
+   "w": "rotten",
+   "pos": "adj.",
+   "zh": "腐爛的",
+   "f": [],
+   "fam": [
+    {
+     "w": "rot",
+     "pos": "v.",
+     "zh": "腐爛"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "eagerly",
+   "pos": "adv.",
+   "zh": "熱切地；急切地",
+   "f": [],
+   "fam": [
+    {
+     "w": "eager",
+     "pos": "adj.",
+     "zh": "渴望的"
+    },
+    {
+     "w": "eagerness",
+     "pos": "n.",
+     "zh": "渴望；熱切"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "frost",
+   "pos": "n.",
+   "zh": "霜",
+   "f": [],
+   "fam": [
+    {
+     "w": "frosty",
+     "pos": "adj.",
+     "zh": "結霜的；冷淡的"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "staff",
+   "pos": "n.",
+   "zh": "手杖；全體員工",
+   "f": [
+    {
+     "k": "plural",
+     "w": "staffs"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "v.",
+     "zh": "為…配備職員"
+    }
+   ]
+  },
+  {
+   "w": "obedient",
+   "pos": "adj.",
+   "zh": "順從的；聽話的",
+   "f": [],
+   "fam": [
+    {
+     "w": "obey",
+     "pos": "v.",
+     "zh": "服從"
+    },
+    {
+     "w": "obedience",
+     "pos": "n.",
+     "zh": "服從；順從"
+    },
+    {
+     "w": "obediently",
+     "pos": "adv.",
+     "zh": "順從地"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "coal",
+   "pos": "n.",
+   "zh": "煤炭",
+   "f": [],
+   "fam": [],
+   "alt": []
+  }
+ ]
+}

@@ -41,6 +41,8 @@ async function loadUnit(u) {
 /** 這一課已經有幾個字在單字本裡、而且帶著這課的標籤 */
 function addedCount(u, unit) {
   const have = new Map(Store.vocab().map(v => [v.word.toLowerCase(), v]));
+  // 併進同字根卡片的字（creative 在 create 的卡裡）也算已加入
+  for (const v of Store.vocab()) for (const f of v.family || []) if (f && f.w && !have.has(f.w.toLowerCase())) have.set(f.w.toLowerCase(), v);
   const items = unit ? unit.items.map(x => x.w) : null;
   if (!items) {
     // 還沒載入內容時，用標籤數量估
@@ -54,8 +56,11 @@ async function addUnit(u) {
   const unit = await loadUnit(u);
   let added = 0;
   for (const it of unit.items) {
-    const { card, isNew } = V.add(it.w, { pos: it.pos === "phr." ? "" : it.pos, zh: it.zh, tags: [unit.tag] });
+    const { card, isNew } = V.add(it.w, { pos: it.pos === "phr." ? "" : it.pos, zh: it.zh, tags: [unit.tag],
+                                          ...(Array.isArray(it.fam) ? { family: it.fam } : {}) });
     if (isNew) added++;
+    // 併進了同字根的另一張卡（例如 creative 併進 create）：那張卡的詞形資料是它自己的，不要用這個字的蓋過去
+    if (card.word.toLowerCase() !== it.w.toLowerCase()) continue;
     // 單字包附的詞形變化與同字根字：卡片還沒有（或是空的）才補，不蓋掉 AI 查過或你自己改過的
     if (Array.isArray(it.f) && !(Array.isArray(card.forms) && card.forms.length)) card.forms = it.f;
     if (Array.isArray(it.fam) && !(Array.isArray(card.family) && card.family.length)) card.family = it.fam;
@@ -137,7 +142,7 @@ function paintBooks(body) {
         ${done ? `<small class="pk-done">已加入 ${done} 個</small>` : ""}</span>
       <span class="pk-go">›</span></button>`;
   }).join("")}</div>
-  <p class="note">其他版本和冊數會陸續加入。也可以用「＋ 新增單字」或「⋯ → 批次貼上」自己加。</p>`;
+  <p class="note">目前有課本和 LIVE 互動英語。也可以用「＋ 新增單字」或「⋯ → 批次貼上」自己加。</p>`;
   body.querySelectorAll("[data-book]").forEach(b => b.addEventListener("click", () => { openBook = b.dataset.book; paint(); }));
 }
 

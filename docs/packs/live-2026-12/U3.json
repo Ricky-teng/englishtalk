@@ -1,0 +1,127 @@
+{
+ "id": "U3",
+ "title": "耳垢不是敵人",
+ "tag": "Live2612-U3",
+ "verified": true,
+ "items": [
+  {
+   "w": "injury",
+   "pos": "n.",
+   "zh": "傷害；受傷",
+   "f": [
+    {
+     "k": "plural",
+     "w": "injuries"
+    }
+   ],
+   "fam": [
+    {
+     "w": "injure",
+     "pos": "v.",
+     "zh": "傷害"
+    },
+    {
+     "w": "injured",
+     "pos": "adj.",
+     "zh": "受傷的"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "dirt",
+   "pos": "n.",
+   "zh": "灰塵；污垢",
+   "f": [],
+   "fam": [
+    {
+     "w": "dirty",
+     "pos": "adj.",
+     "zh": "髒的"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "substance",
+   "pos": "n.",
+   "zh": "物質",
+   "f": [
+    {
+     "k": "plural",
+     "w": "substances"
+    }
+   ],
+   "fam": [
+    {
+     "w": "substantial",
+     "pos": "adj.",
+     "zh": "大量的；實質的"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "infection",
+   "pos": "n.",
+   "zh": "感染",
+   "f": [
+    {
+     "k": "plural",
+     "w": "infections"
+    }
+   ],
+   "fam": [
+    {
+     "w": "infect",
+     "pos": "v.",
+     "zh": "感染"
+    },
+    {
+     "w": "infectious",
+     "pos": "adj.",
+     "zh": "傳染性的"
+    },
+    {
+     "w": "infected",
+     "pos": "adj.",
+     "zh": "受感染的"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "damp",
+   "pos": "adj.",
+   "zh": "潮濕的",
+   "f": [
+    {
+     "k": "comp",
+     "w": "damper"
+    },
+    {
+     "k": "sup",
+     "w": "dampest"
+    }
+   ],
+   "fam": [
+    {
+     "w": "dampen",
+     "pos": "v.",
+     "zh": "弄濕；抑制"
+    },
+    {
+     "w": "dampness",
+     "pos": "n.",
+     "zh": "潮濕"
+    }
+   ],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "濕氣"
+    }
+   ]
+  }
+ ]
+}

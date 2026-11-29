@@ -1,0 +1,227 @@
+{
+ "id": "U4",
+ "title": "有趣的蘋果慣用語",
+ "tag": "Live2612-U4",
+ "verified": true,
+ "items": [
+  {
+   "w": "idiom",
+   "pos": "n.",
+   "zh": "慣用語；成語",
+   "f": [
+    {
+     "k": "plural",
+     "w": "idioms"
+    }
+   ],
+   "fam": [
+    {
+     "w": "idiomatic",
+     "pos": "adj.",
+     "zh": "慣用的；道地的"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "crunchy",
+   "pos": "adj.",
+   "zh": "脆的",
+   "f": [
+    {
+     "k": "comp",
+     "w": "crunchier"
+    },
+    {
+     "k": "sup",
+     "w": "crunchiest"
+    }
+   ],
+   "fam": [
+    {
+     "w": "crunch",
+     "pos": "v.",
+     "zh": "嘎吱地嚼"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "nickname",
+   "pos": "n.",
+   "zh": "綽號；給…取綽號",
+   "f": [
+    {
+     "k": "plural",
+     "w": "nicknames"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "v.",
+     "zh": "給…取綽號"
+    }
+   ]
+  },
+  {
+   "w": "campaign",
+   "pos": "n.",
+   "zh": "宣傳活動",
+   "f": [
+    {
+     "k": "plural",
+     "w": "campaigns"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "v.",
+     "zh": "發起運動；競選"
+    }
+   ]
+  },
+  {
+   "w": "guarantee",
+   "pos": "v.",
+   "zh": "保證",
+   "f": [
+    {
+     "k": "past",
+     "w": "guaranteed"
+    },
+    {
+     "k": "pp",
+     "w": "guaranteed"
+    },
+    {
+     "k": "ing",
+     "w": "guaranteeing"
+    },
+    {
+     "k": "s3",
+     "w": "guarantees"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "保證；保固"
+    }
+   ]
+  },
+  {
+   "w": "device",
+   "pos": "n.",
+   "zh": "裝置；設備",
+   "f": [
+    {
+     "k": "plural",
+     "w": "devices"
+    }
+   ],
+   "fam": [
+    {
+     "w": "devise",
+     "pos": "v.",
+     "zh": "設計；想出"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "barrel",
+   "pos": "n.",
+   "zh": "桶",
+   "f": [
+    {
+     "k": "plural",
+     "w": "barrels"
+    }
+   ],
+   "fam": [],
+   "alt": []
+  },
+  {
+   "w": "spoil",
+   "pos": "v.",
+   "zh": "使腐壞；寵壞",
+   "f": [
+    {
+     "k": "past",
+     "w": "spoiled"
+    },
+    {
+     "k": "pp",
+     "w": "spoiled"
+    },
+    {
+     "k": "ing",
+     "w": "spoiling"
+    },
+    {
+     "k": "s3",
+     "w": "spoils"
+    }
+   ],
+   "fam": [],
+   "alt": []
+  },
+  {
+   "w": "playful",
+   "pos": "adj.",
+   "zh": "愛玩的；開玩笑的",
+   "f": [],
+   "fam": [
+    {
+     "w": "play",
+     "pos": "v.",
+     "zh": "玩；遊戲"
+    },
+    {
+     "w": "playfully",
+     "pos": "adv.",
+     "zh": "開玩笑地"
+    },
+    {
+     "w": "playfulness",
+     "pos": "n.",
+     "zh": "愛玩；頑皮"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "tease",
+   "pos": "v.",
+   "zh": "取笑；逗弄",
+   "f": [
+    {
+     "k": "past",
+     "w": "teased"
+    },
+    {
+     "k": "pp",
+     "w": "teased"
+    },
+    {
+     "k": "ing",
+     "w": "teasing"
+    },
+    {
+     "k": "s3",
+     "w": "teases"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "愛逗弄人的人"
+    }
+   ]
+  }
+ ]
+}

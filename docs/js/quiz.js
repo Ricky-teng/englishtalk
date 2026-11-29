@@ -45,7 +45,13 @@ export function initQuiz(h) {
     if (e.target.closest("button, a, input")) return;   // 點按鈕照常
     press.down = true;
     clearTimeout(press.t);
-    press.t = setTimeout(() => { if (S && S.answered) { S.hold = true; paint(); } }, HOLD_MS);
+    press.t = setTimeout(() => {
+      if (!S || !S.answered) return;
+      S.hold = true;
+      S.heldAt = Date.now();
+      try { window.getSelection().removeAllRanges(); } catch (e) {}
+      paint();
+    }, HOLD_MS);
   });
   const up = () => {
     if (!press.down) return;
@@ -58,6 +64,10 @@ export function initQuiz(h) {
   st.addEventListener("pointerup", up);
   st.addEventListener("pointercancel", up);
   st.addEventListener("pointerleave", up);
+  // 看結果的時候：長按不要跳出選字／選單，連點兩下也不要觸發任何東西
+  st.addEventListener("contextmenu", (e) => { if (S && S.answered && !S.match) e.preventDefault(); });
+  st.addEventListener("dblclick", (e) => { if (S && S.answered) { e.preventDefault(); e.stopPropagation(); } }, true);
+  st.addEventListener("selectstart", (e) => { if (S && S.answered && S.lastOk && isChoice(S.item)) e.preventDefault(); });
 }
 /*
  * 手機打字題用內建鍵盤：系統鍵盤會跳出「建議字」，等於直接給答案。
@@ -532,7 +542,7 @@ function paint() {
 
   // 還沒作答前整張卡不能點字查詢，不然等於偷看答案
   hooks.stage.innerHTML = `${topHTML()}
-    <div class="sr-card qz-card ${S.answered ? "" : "no-lookup"}">
+    <div class="sr-card qz-card ${S.answered ? "" : "no-lookup"} ${S.answered && S.lastOk && isChoice(it) ? "qz-noselect" : ""}">
       <div class="qz-type">${TYPE_LABEL[it.type]}${retryTag}</div>
       ${promptHTML(it)}
       ${body}
@@ -589,8 +599,9 @@ function paint() {
   if (giveup) giveup.addEventListener("click", () => { S.wrongTyped = ""; record(false, 0); });
   const nx = $(".qz-next");
   if (nx) {
-    nx.addEventListener("click", advance);
-    if (isMC || S.lastOk) nx.focus();
+    // 停在這題之後，只有真的按「下一題」才會前進；剛停下的 0.6 秒內的點擊不算（避免放開手指時誤觸）
+    nx.addEventListener("click", () => { if (S.hold && Date.now() - (S.heldAt || 0) < 600) return; advance(); });
+    if ((isMC || S.lastOk) && !S.hold) nx.focus();   // 也會把結果捲進畫面
   }
   const sh = $(".qz-shadow");
   if (sh) sh.addEventListener("click", () => openShadow(c.example));

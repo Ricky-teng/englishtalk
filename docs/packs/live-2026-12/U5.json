@@ -1,0 +1,83 @@
+{
+ "id": "U5",
+ "title": "寵物旅館入住準備",
+ "tag": "Live2612-U5",
+ "verified": true,
+ "items": [
+  {
+   "w": "throughout",
+   "pos": "prep.",
+   "zh": "在整個…期間",
+   "f": [],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "adv.",
+     "zh": "從頭到尾；到處"
+    }
+   ]
+  },
+  {
+   "w": "routine",
+   "pos": "n.",
+   "zh": "例行公事；作息",
+   "f": [
+    {
+     "k": "plural",
+     "w": "routines"
+    }
+   ],
+   "fam": [
+    {
+     "w": "routinely",
+     "pos": "adv.",
+     "zh": "例行地；經常"
+    }
+   ],
+   "alt": [
+    {
+     "pos": "adj.",
+     "zh": "例行的"
+    }
+   ]
+  },
+  {
+   "w": "familiar",
+   "pos": "adj.",
+   "zh": "熟悉的",
+   "f": [],
+   "fam": [
+    {
+     "w": "familiarity",
+     "pos": "n.",
+     "zh": "熟悉"
+    },
+    {
+     "w": "familiarize",
+     "pos": "v.",
+     "zh": "使熟悉"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "fortunate",
+   "pos": "adj.",
+   "zh": "幸運的",
+   "f": [],
+   "fam": [
+    {
+     "w": "fortune",
+     "pos": "n.",
+     "zh": "運氣；財富"
+    },
+    {
+     "w": "fortunately",
+     "pos": "adv.",
+     "zh": "幸運地"
+    }
+   ],
+   "alt": []
+  }
+ ]
+}

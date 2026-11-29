@@ -34,6 +34,17 @@ BOOKS = [
                 "中文解釋為依課文語境自行撰寫的簡短釋義，考試請以課本為準。",
     },
     {
+        "id": "live-2026-12",
+        "module": "live_2026_12",
+        "title": "LIVE 互動英語 2026 年 12 月號",
+        "subtitle": "雜誌｜2026 年 12 月號・每篇文章的重點單字",
+        "tagPrefix": "Live2612",
+        "note": "非 LiveABC 官方資料。單字依 LiveABC 官方「行動單字卡」網頁的各單元字表整理，"
+                "中文解釋為依文章語境自行撰寫的簡短釋義。完整解說、例句與發音請看官方單字卡。",
+        "link": "https://voccard.liveabc.com/live/2026/12",
+        "linkText": "LiveABC 官方行動單字卡",
+    },
+    {
         "id": "live-2026-11",
         "module": "live_2026_11",
         "title": "LIVE 互動英語 2026 年 11 月號",
@@ -54,61 +65,6 @@ BOOKS = [
                 "中文解釋為依文章語境自行撰寫的簡短釋義。完整解說、例句與發音請看官方單字卡。",
         "link": "https://voccard.liveabc.com/live/2026/10",
         "linkText": "LiveABC 官方行動單字卡",
-    },
-    {
-        "id": "abc-2026-10",
-        "module": "abc_2026_10",
-        "title": "ABC 互動英語 2026 年 10 月號",
-        "subtitle": "雜誌｜2026 年 10 月號・每篇文章的重點單字",
-        "tagPrefix": "ABC2610",
-        "note": "非 LiveABC 官方資料。單字依 LiveABC 官方「行動單字卡」網頁的ABC 互動英語各單元字表整理，"
-                "中文解釋為依文章語境自行撰寫的簡短釋義。完整解說、例句與發音請看官方單字卡。",
-        "link": "https://voccard.liveabc.com/abc/2026/10",
-        "linkText": "LiveABC 官方行動單字卡",
-    },
-    {
-        "id": "allplus-2026-10",
-        "module": "allplus_2026_10",
-        "title": "ALL+ 互動英語 2026 年 10 月號",
-        "subtitle": "雜誌｜2026 年 10 月號・每篇文章的重點單字",
-        "tagPrefix": "ALL2610",
-        "note": "非 LiveABC 官方資料。單字依 LiveABC 官方「行動單字卡」網頁的ALL+ 互動英語各單元字表整理，"
-                "中文解釋為依文章語境自行撰寫的簡短釋義。完整解說、例句與發音請看官方單字卡。",
-        "link": "https://voccard.liveabc.com/allplus/2026/10",
-        "linkText": "LiveABC 官方行動單字卡",
-    },
-    {
-        "id": "cnn-2026-10",
-        "module": "cnn_2026_10",
-        "title": "CNN 互動英語 2026 年 10 月號",
-        "subtitle": "雜誌｜2026 年 10 月號・每篇文章的重點單字",
-        "tagPrefix": "CNN2610",
-        "note": "非 LiveABC 官方資料。單字依 LiveABC 官方「行動單字卡」網頁的CNN 互動英語各單元字表整理，"
-                "中文解釋為依文章語境自行撰寫的簡短釋義。完整解說、例句與發音請看官方單字卡。",
-        "link": "https://voccard.liveabc.com/cnn/2026/10",
-        "linkText": "LiveABC 官方行動單字卡",
-    },
-    {
-        "id": "ivy-analysis-2026-10",
-        "module": "ivy_analysis_2026_10",
-        "title": "常春藤解析英語 2026 年 10 月號",
-        "subtitle": "雜誌｜2026 年 10 月號・官網免費廣播文章的單字與片語",
-        "tagPrefix": "常春藤解析2610",
-        "note": "非常春藤官方資料。依常春藤官網免費公開的「解析英語廣播文章」（10/1–10/30）整理每篇的 Words in Use 與 Practical Phrases，"
-                "可能不是紙本雜誌的全部文章；中文解釋為依文章語境自行撰寫的簡短釋義。",
-        "link": "https://www.ivy.com.tw/newsLetter/analysis_list",
-        "linkText": "常春藤官網解析英語廣播文章",
-    },
-    {
-        "id": "ivy-life-2026-10",
-        "module": "ivy_life_2026_10",
-        "title": "常春藤生活英語 2026 年 10 月號",
-        "subtitle": "雜誌｜2026 年 10 月號・官網免費廣播文章的單字與片語",
-        "tagPrefix": "常春藤生活2610",
-        "note": "非常春藤官方資料。依常春藤官網免費公開的「生活英語廣播文章」（10/1–10/30）整理每篇的 Words in Use 與 Practical Phrases，"
-                "可能不是紙本雜誌的全部文章；中文解釋為依文章語境自行撰寫的簡短釋義。",
-        "link": "https://www.ivy.com.tw/newsLetter/life_list",
-        "linkText": "常春藤官網生活英語廣播文章",
     },
 ]
 

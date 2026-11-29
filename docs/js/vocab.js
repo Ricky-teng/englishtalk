@@ -60,9 +60,93 @@ export function find(word) {
   return vocab().find(v => v.word.toLowerCase() === w) || null;
 }
 
+/* ---------- 同字根不同詞性的字算同一個字（create／creative） ---------- */
+
+// 比較兩個中文意思時不算數的常見字（的、性、化…）
+const ZH_STOP = new Set([..."的地得了之性化者人物們一不是有在和與及或等可能會被使對於上下中為所以其"]);
+/** 兩個中文意思是不是相關：有共同的詞，或有共同的「實字」（創造／有創意的 都有「創」） */
+export function relatedZh(a, b) {
+  if (!a || !b) return false;
+  if (sameSense(a, b)) return true;
+  const A = new Set([...String(a)].filter(ch => /[\u3400-\u9fff]/.test(ch) && !ZH_STOP.has(ch)));
+  return [...String(b)].some(ch => A.has(ch));
+}
+
+/** 單字本裡哪一張卡的「同字根」清單有這個字、而且意思相關（加新字時用） */
+function familyOwner(word, zh) {
+  const w = String(word || "").trim().toLowerCase();
+  for (const c of vocab()) {
+    const f = (c.family || []).find(x => x && x.w && x.w.toLowerCase() === w);
+    // 比的是「兩個字本身的意思」：creative（有創意的）跟 create（創造）相關；presentation（簡報）跟 present（出席的）不相關
+    if (f && relatedZh(zh || f.zh, c.zh)) return c;
+  }
+  return null;
+}
+
+/** 把 drop 併進 keep：標籤合併、drop 變成 keep 的「同字根」，drop 那張卡刪掉 */
+export function mergeCards(keep, drop) {
+  if (!keep || !drop || keep === drop) return;
+  keep.tags = [...new Set([...(keep.tags || []), ...(drop.tags || [])])];
+  const fam = (keep.family || []).filter(x => x && x.w && x.w.toLowerCase() !== drop.word.toLowerCase());
+  fam.unshift({ w: drop.word, pos: posShort(drop.pos) || "", zh: String(drop.zh || "").split(/[；;]/)[0].slice(0, 12) });
+  keep.family = fam.slice(0, 6);
+  keep.produced = Math.max(keep.produced || 0, drop.produced || 0);
+  for (const f of ["example", "exampleZh", "phonetic"]) if (!keep[f] && drop[f]) keep[f] = drop[f];
+  const list = vocab();
+  const i = list.indexOf(drop);
+  if (i >= 0) list.splice(i, 1);
+  save();
+}
+
+/**
+ * 找出單字本裡可以合併的同字根字：A 的同字根清單裡有 B，而且兩邊意思相關。
+ * 留下複習進度比較多的那張（一樣多就留比較短的字，通常是字根）。意思不一樣的（例如詞性轉換後變成另一個意思）不列。
+ * @returns {Array<{keep, drop}>}
+ */
+export function familyMerges() {
+  const out = [], used = new Set();
+  const byWord = new Map(vocab().map(v => [v.word.toLowerCase(), v]));
+  for (const a of vocab()) {
+    for (const f of a.family || []) {
+      const b = f && f.w && byWord.get(f.w.toLowerCase());
+      if (!b || b === a || used.has(a.id) || used.has(b.id)) continue;
+      if (!relatedZh(b.zh || f.zh, a.zh)) continue;   // 兩個字本身的意思不相關（詞性轉換後變成另一個意思）：兩張都留
+      const score = (c) => [(c.reps || 0) + (c.produced || 0), -c.word.length];
+      const [sa, sb] = [score(a), score(b)];
+      const keep = sa[0] !== sb[0] ? (sa[0] > sb[0] ? a : b) : (sa[1] >= sb[1] ? a : b);
+      const drop = keep === a ? b : a;
+      out.push({ keep, drop });
+      used.add(a.id); used.add(b.id);
+    }
+  }
+  return out;
+}
+
 /** 新增；已存在就回傳既有那張卡（不重複建立） */
 export function add(word, extra = {}) {
-  const exists = find(word);
+  let exists = find(word);
+  // 同字根、意思相關的字已經在單字本裡（加 creative 時已經有 create）：併進那張卡，不另外建
+  if (!exists) {
+    const owner = familyOwner(word, extra.zh);
+    if (owner) {
+      if (extra.tags) owner.tags = [...new Set([...(owner.tags || []), ...extra.tags])];
+      save();
+      return { card: owner, isNew: false, mergedInto: owner.word };
+    }
+    // 反過來：要加的字的同字根清單裡，有單字本已經有的字（加 create 時已經有 creative）
+    for (const f of extra.family || []) {
+      const c = f && f.w && find(f.w);
+      if (c && relatedZh(c.zh, extra.zh || f.zh)) {
+        const card = blankCard(word, extra);
+        vocab().push(card);
+        mergeCards(card, c);       // 新的字當主卡，舊卡的標籤與進度併進來
+        card.reps = Math.max(card.reps || 0, c.reps || 0);
+        for (const k of ["due", "interval", "lastReview", "ef", "fs", "fd", "lapses", "smIvl", "sk"]) if (c[k] != null) card[k] = c[k];
+        save();
+        return { card, isNew: false, mergedInto: card.word };
+      }
+    }
+  }
   if (exists) {
     // 補上原本沒有的欄位（例如原本手動加的沒有中文）
     for (const [k, val] of Object.entries(extra)) {
@@ -525,10 +609,12 @@ function needs(c) {
   if (!c.example) out.push("example");
   if (!c.phonetic && !isPhrase(c)) out.push("phonetic");
   if (!Array.isArray(c.forms) || !Array.isArray(c.family) || (!isPhrase(c) && !Array.isArray(c.alt))) out.push("forms");
+  // 近義詞、反義詞：兩個都空而且還沒查過（relChecked）才補；查過確實沒有的就不再查
+  if (!c.relChecked && !(c.synonyms && c.synonyms.length) && !(c.antonyms && c.antonyms.length)) out.push("rel");
   return out;
 }
 
-/** 單字本裡還有欄位沒補齊的卡（例句、例句翻譯、音標、詞性變化） */
+/** 單字本裡還有欄位沒補齊的卡（例句、例句翻譯、音標、詞性變化、近義詞／反義詞） */
 export function missingDetails() {
   return vocab().filter(c => needs(c).length);
 }
@@ -552,16 +638,19 @@ ${lines}
 Return ONLY a JSON array, no markdown fence, one element per item, same order:
 [{"word":"decide","phonetic":"/dɪˈsaɪd/","example":"She decided to study abroad next year.","exampleZh":"她決定明年出國念書。",\
 "forms":[{"k":"past","w":"decided"},{"k":"pp","w":"decided"},{"k":"ing","w":"deciding"},{"k":"s3","w":"decides"}],\
-"family":[{"w":"decision","pos":"n.","zh":"決定"}],"alt":[]}]
+"family":[{"w":"decision","pos":"n.","zh":"決定"}],"alt":[],\
+"synonyms":[{"w":"determine","zh":"決定"}],"antonyms":[{"w":"hesitate","zh":"猶豫"}]}]
 
 Rules:
 - "phonetic": American IPA between slashes; "" for multi-word phrases
 - "example": ONE natural, everyday sentence (8–16 words) that uses the word in THIS meaning; it MUST contain the word itself or one of its inflected forms (for phrases with sb./sth./one's, fill them in naturally)
 - "exampleZh": natural Traditional Chinese translation of the example
 - for multi-word phrases: "forms", "family" and "alt" are []
+- "synonyms" / "antonyms": at most 3 each, SAME part of speech and SAME sense as the given meaning, words a learner would actually meet;
+  "zh" is their Traditional Chinese meaning (10 characters or fewer); empty array if there is no good one (most nouns have no antonym — never invent one)
 ${FORMS_RULES}
 "zh" is Traditional Chinese (never Simplified), 8 characters or fewer.`;
-  const raw = await complete(prompt, { maxTokens: 300 + list.length * 260, geminiJson: true, priority: "bg" });
+  const raw = await complete(prompt, { maxTokens: 300 + list.length * 340, geminiJson: true, priority: "bg" });
   const arr = parseJSON(raw);
   if (!Array.isArray(arr)) throw new Error("模型沒有回傳陣列");
   let n = 0;
@@ -580,6 +669,13 @@ ${FORMS_RULES}
       changed = true;
     }
     if (!Array.isArray(c.alt)) { c.alt = isPhrase(c) ? [] : normAlt(d.alt, c.pos); changed = true; }
+    // 近義詞、反義詞：只補空的，你自己填過的不動
+    if (!c.relChecked) {
+      if (!(c.synonyms && c.synonyms.length)) c.synonyms = normRelated(d.synonyms).filter(x => x.w.toLowerCase() !== c.word.toLowerCase());
+      if (!(c.antonyms && c.antonyms.length)) c.antonyms = normRelated(d.antonyms).filter(x => x.w.toLowerCase() !== c.word.toLowerCase());
+      c.relChecked = true;
+      changed = true;
+    }
     if (changed) n++;
   });
   save();

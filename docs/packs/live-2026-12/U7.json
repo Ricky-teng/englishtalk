@@ -1,0 +1,304 @@
+{
+ "id": "U7",
+ "title": "十二月，走進聖誕之都",
+ "tag": "Live2612-U7",
+ "verified": true,
+ "items": [
+  {
+   "w": "capital",
+   "pos": "n.",
+   "zh": "首都；中心",
+   "f": [
+    {
+     "k": "plural",
+     "w": "capitals"
+    }
+   ],
+   "fam": [
+    {
+     "w": "capitalize",
+     "pos": "v.",
+     "zh": "大寫；利用"
+    }
+   ],
+   "alt": [
+    {
+     "pos": "adj.",
+     "zh": "大寫的；死刑的"
+    }
+   ]
+  },
+  {
+   "w": "decoration",
+   "pos": "n.",
+   "zh": "裝飾；裝飾品",
+   "f": [
+    {
+     "k": "plural",
+     "w": "decorations"
+    }
+   ],
+   "fam": [
+    {
+     "w": "decorate",
+     "pos": "v.",
+     "zh": "裝飾"
+    },
+    {
+     "w": "decorative",
+     "pos": "adj.",
+     "zh": "裝飾性的"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "cheerful",
+   "pos": "adj.",
+   "zh": "歡樂的",
+   "f": [],
+   "fam": [
+    {
+     "w": "cheer",
+     "pos": "v.",
+     "zh": "歡呼；使振奮"
+    },
+    {
+     "w": "cheerfully",
+     "pos": "adv.",
+     "zh": "愉快地"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "celebration",
+   "pos": "n.",
+   "zh": "慶祝活動",
+   "f": [
+    {
+     "k": "plural",
+     "w": "celebrations"
+    }
+   ],
+   "fam": [
+    {
+     "w": "celebrate",
+     "pos": "v.",
+     "zh": "慶祝"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "colorful",
+   "pos": "adj.",
+   "zh": "色彩繽紛的",
+   "f": [],
+   "fam": [
+    {
+     "w": "color",
+     "pos": "n.",
+     "zh": "顏色"
+    },
+    {
+     "w": "color",
+     "pos": "v.",
+     "zh": "著色"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "lively",
+   "pos": "adj.",
+   "zh": "熱鬧的；活潑的",
+   "f": [
+    {
+     "k": "comp",
+     "w": "livelier"
+    },
+    {
+     "k": "sup",
+     "w": "liveliest"
+    }
+   ],
+   "fam": [
+    {
+     "w": "liveliness",
+     "pos": "n.",
+     "zh": "活潑；熱鬧"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "entertain",
+   "pos": "v.",
+   "zh": "使娛樂；招待",
+   "f": [
+    {
+     "k": "past",
+     "w": "entertained"
+    },
+    {
+     "k": "pp",
+     "w": "entertained"
+    },
+    {
+     "k": "ing",
+     "w": "entertaining"
+    },
+    {
+     "k": "s3",
+     "w": "entertains"
+    }
+   ],
+   "fam": [
+    {
+     "w": "entertainment",
+     "pos": "n.",
+     "zh": "娛樂"
+    },
+    {
+     "w": "entertainer",
+     "pos": "n.",
+     "zh": "表演者；藝人"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "neighborhood",
+   "pos": "n.",
+   "zh": "街區；鄰近地區",
+   "f": [
+    {
+     "k": "plural",
+     "w": "neighborhoods"
+    }
+   ],
+   "fam": [
+    {
+     "w": "neighboring",
+     "pos": "adj.",
+     "zh": "鄰近的"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "rush",
+   "pos": "v.",
+   "zh": "衝；趕忙",
+   "f": [
+    {
+     "k": "past",
+     "w": "rushed"
+    },
+    {
+     "k": "pp",
+     "w": "rushed"
+    },
+    {
+     "k": "ing",
+     "w": "rushing"
+    },
+    {
+     "k": "s3",
+     "w": "rushes"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "匆忙；高峰"
+    }
+   ]
+  },
+  {
+   "w": "attraction",
+   "pos": "n.",
+   "zh": "景點；吸引力",
+   "f": [
+    {
+     "k": "plural",
+     "w": "attractions"
+    }
+   ],
+   "fam": [
+    {
+     "w": "attract",
+     "pos": "v.",
+     "zh": "吸引"
+    },
+    {
+     "w": "attractive",
+     "pos": "adj.",
+     "zh": "吸引人的"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "wander",
+   "pos": "v.",
+   "zh": "閒逛；漫步",
+   "f": [
+    {
+     "k": "past",
+     "w": "wandered"
+    },
+    {
+     "k": "pp",
+     "w": "wandered"
+    },
+    {
+     "k": "ing",
+     "w": "wandering"
+    },
+    {
+     "k": "s3",
+     "w": "wanders"
+    }
+   ],
+   "fam": [
+    {
+     "w": "wanderer",
+     "pos": "n.",
+     "zh": "流浪者"
+    }
+   ],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "漫步；閒逛"
+    }
+   ]
+  },
+  {
+   "w": "plenty",
+   "pos": "pron.",
+   "zh": "大量；充足",
+   "f": [],
+   "fam": [
+    {
+     "w": "plentiful",
+     "pos": "adj.",
+     "zh": "豐富的；充足的"
+    }
+   ],
+   "alt": [
+    {
+     "pos": "adv.",
+     "zh": "很；非常"
+    },
+    {
+     "pos": "n.",
+     "zh": "富足"
+    }
+   ]
+  }
+ ]
+}

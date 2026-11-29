@@ -1,0 +1,245 @@
+{
+ "id": "U1",
+ "title": "柏修斯與梅杜莎的傳說",
+ "tag": "Live2612-U1",
+ "verified": true,
+ "items": [
+  {
+   "w": "warn",
+   "pos": "v.",
+   "zh": "警告",
+   "f": [
+    {
+     "k": "past",
+     "w": "warned"
+    },
+    {
+     "k": "pp",
+     "w": "warned"
+    },
+    {
+     "k": "ing",
+     "w": "warning"
+    },
+    {
+     "k": "s3",
+     "w": "warns"
+    }
+   ],
+   "fam": [],
+   "alt": []
+  },
+  {
+   "w": "pregnant",
+   "pos": "adj.",
+   "zh": "懷孕的",
+   "f": [],
+   "fam": [
+    {
+     "w": "pregnancy",
+     "pos": "n.",
+     "zh": "懷孕"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "furious",
+   "pos": "adj.",
+   "zh": "狂怒的",
+   "f": [],
+   "fam": [
+    {
+     "w": "fury",
+     "pos": "n.",
+     "zh": "狂怒"
+    },
+    {
+     "w": "furiously",
+     "pos": "adv.",
+     "zh": "狂怒地"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "gaze",
+   "pos": "n.",
+   "zh": "凝視；注視",
+   "f": [
+    {
+     "k": "plural",
+     "w": "gazes"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "v.",
+     "zh": "凝視；注視"
+    }
+   ]
+  },
+  {
+   "w": "shiny",
+   "pos": "adj.",
+   "zh": "閃亮的",
+   "f": [
+    {
+     "k": "comp",
+     "w": "shinier"
+    },
+    {
+     "k": "sup",
+     "w": "shiniest"
+    }
+   ],
+   "fam": [
+    {
+     "w": "shine",
+     "pos": "v.",
+     "zh": "發光；照耀"
+    },
+    {
+     "w": "shine",
+     "pos": "n.",
+     "zh": "光澤；光亮"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "creep",
+   "pos": "v.",
+   "zh": "躡手躡腳地走",
+   "f": [
+    {
+     "k": "past",
+     "w": "crept"
+    },
+    {
+     "k": "pp",
+     "w": "crept"
+    },
+    {
+     "k": "ing",
+     "w": "creeping"
+    },
+    {
+     "k": "s3",
+     "w": "creeps"
+    }
+   ],
+   "fam": [
+    {
+     "w": "creepy",
+     "pos": "adj.",
+     "zh": "令人毛骨悚然的"
+    }
+   ],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "討厭鬼"
+    }
+   ]
+  },
+  {
+   "w": "swift",
+   "pos": "adj.",
+   "zh": "迅速的",
+   "f": [
+    {
+     "k": "comp",
+     "w": "swifter"
+    },
+    {
+     "k": "sup",
+     "w": "swiftest"
+    }
+   ],
+   "fam": [
+    {
+     "w": "swiftly",
+     "pos": "adv.",
+     "zh": "迅速地"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "sacrifice",
+   "pos": "n.",
+   "zh": "祭品；犧牲",
+   "f": [
+    {
+     "k": "plural",
+     "w": "sacrifices"
+    }
+   ],
+   "fam": [
+    {
+     "w": "sacrificial",
+     "pos": "adj.",
+     "zh": "犧牲的"
+    }
+   ],
+   "alt": [
+    {
+     "pos": "v.",
+     "zh": "犧牲；獻祭"
+    }
+   ]
+  },
+  {
+   "w": "transform",
+   "pos": "v.",
+   "zh": "使變形；轉變",
+   "f": [
+    {
+     "k": "past",
+     "w": "transformed"
+    },
+    {
+     "k": "pp",
+     "w": "transformed"
+    },
+    {
+     "k": "ing",
+     "w": "transforming"
+    },
+    {
+     "k": "s3",
+     "w": "transforms"
+    }
+   ],
+   "fam": [
+    {
+     "w": "transformation",
+     "pos": "n.",
+     "zh": "轉變；變形"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "wicked",
+   "pos": "adj.",
+   "zh": "邪惡的",
+   "f": [],
+   "fam": [
+    {
+     "w": "wickedness",
+     "pos": "n.",
+     "zh": "邪惡"
+    },
+    {
+     "w": "wickedly",
+     "pos": "adv.",
+     "zh": "邪惡地"
+    }
+   ],
+   "alt": []
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "id": "U14",
+ "title": "英文寫作課：寫出清楚的步驟說明",
+ "tag": "Live2612-U14",
+ "verified": true,
+ "items": [
+  {
+   "w": "slice",
+   "pos": "n.",
+   "zh": "片；薄片",
+   "f": [
+    {
+     "k": "plural",
+     "w": "slices"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "v.",
+     "zh": "切片"
+    }
+   ]
+  },
+  {
+   "w": "crack",
+   "pos": "v.",
+   "zh": "打（蛋）；使破裂",
+   "f": [
+    {
+     "k": "past",
+     "w": "cracked"
+    },
+    {
+     "k": "pp",
+     "w": "cracked"
+    },
+    {
+     "k": "ing",
+     "w": "cracking"
+    },
+    {
+     "k": "s3",
+     "w": "cracks"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "裂縫"
+    }
+   ]
+  },
+  {
+   "w": "dip",
+   "pos": "v.",
+   "zh": "沾；浸",
+   "f": [
+    {
+     "k": "past",
+     "w": "dipped"
+    },
+    {
+     "k": "pp",
+     "w": "dipped"
+    },
+    {
+     "k": "ing",
+     "w": "dipping"
+    },
+    {
+     "k": "s3",
+     "w": "dips"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "沾醬；下降"
+    }
+   ]
+  },
+  {
+   "w": "melt",
+   "pos": "v.",
+   "zh": "融化",
+   "f": [
+    {
+     "k": "past",
+     "w": "melted"
+    },
+    {
+     "k": "pp",
+     "w": "melted"
+    },
+    {
+     "k": "ing",
+     "w": "melting"
+    },
+    {
+     "k": "s3",
+     "w": "melts"
+    }
+   ],
+   "fam": [
+    {
+     "w": "molten",
+     "pos": "adj.",
+     "zh": "熔化的"
+    }
+   ],
+   "alt": []
+  }
+ ]
+}

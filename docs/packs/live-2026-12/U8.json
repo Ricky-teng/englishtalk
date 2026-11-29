@@ -1,0 +1,262 @@
+{
+ "id": "U8",
+ "title": "萊特兄弟：學會飛行",
+ "tag": "Live2612-U8",
+ "verified": true,
+ "items": [
+  {
+   "w": "aircraft",
+   "pos": "n.",
+   "zh": "飛機；航空器",
+   "f": [
+    {
+     "k": "plural",
+     "w": "aircraft"
+    }
+   ],
+   "fam": [],
+   "alt": []
+  },
+  {
+   "w": "experiment",
+   "pos": "n.",
+   "zh": "實驗",
+   "f": [
+    {
+     "k": "plural",
+     "w": "experiments"
+    }
+   ],
+   "fam": [
+    {
+     "w": "experimental",
+     "pos": "adj.",
+     "zh": "實驗的"
+    },
+    {
+     "w": "experimentally",
+     "pos": "adv.",
+     "zh": "以實驗方式"
+    }
+   ],
+   "alt": [
+    {
+     "pos": "v.",
+     "zh": "做實驗；嘗試"
+    }
+   ]
+  },
+  {
+   "w": "effective",
+   "pos": "adj.",
+   "zh": "有效的",
+   "f": [],
+   "fam": [
+    {
+     "w": "effect",
+     "pos": "n.",
+     "zh": "效果"
+    },
+    {
+     "w": "effectiveness",
+     "pos": "n.",
+     "zh": "效力；效果"
+    },
+    {
+     "w": "effectively",
+     "pos": "adv.",
+     "zh": "有效地"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "twist",
+   "pos": "v.",
+   "zh": "扭轉；轉動",
+   "f": [
+    {
+     "k": "past",
+     "w": "twisted"
+    },
+    {
+     "k": "pp",
+     "w": "twisted"
+    },
+    {
+     "k": "ing",
+     "w": "twisting"
+    },
+    {
+     "k": "s3",
+     "w": "twists"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "扭轉；轉折"
+    }
+   ]
+  },
+  {
+   "w": "inaccurate",
+   "pos": "adj.",
+   "zh": "不準確的",
+   "f": [],
+   "fam": [
+    {
+     "w": "inaccuracy",
+     "pos": "n.",
+     "zh": "不準確"
+    },
+    {
+     "w": "inaccurately",
+     "pos": "adv.",
+     "zh": "不準確地"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "remain",
+   "pos": "v.",
+   "zh": "仍然是；保持",
+   "f": [
+    {
+     "k": "past",
+     "w": "remained"
+    },
+    {
+     "k": "pp",
+     "w": "remained"
+    },
+    {
+     "k": "ing",
+     "w": "remaining"
+    },
+    {
+     "k": "s3",
+     "w": "remains"
+    }
+   ],
+   "fam": [
+    {
+     "w": "remainder",
+     "pos": "n.",
+     "zh": "剩餘部分"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "mechanic",
+   "pos": "n.",
+   "zh": "技工；機械工",
+   "f": [
+    {
+     "k": "plural",
+     "w": "mechanics"
+    }
+   ],
+   "fam": [
+    {
+     "w": "mechanical",
+     "pos": "adj.",
+     "zh": "機械的"
+    },
+    {
+     "w": "mechanically",
+     "pos": "adv.",
+     "zh": "機械地"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "spin",
+   "pos": "v.",
+   "zh": "旋轉",
+   "f": [
+    {
+     "k": "past",
+     "w": "spun"
+    },
+    {
+     "k": "pp",
+     "w": "spun"
+    },
+    {
+     "k": "ing",
+     "w": "spinning"
+    },
+    {
+     "k": "s3",
+     "w": "spins"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "旋轉"
+    }
+   ]
+  },
+  {
+   "w": "roar",
+   "pos": "v.",
+   "zh": "轟鳴；咆哮",
+   "f": [
+    {
+     "k": "past",
+     "w": "roared"
+    },
+    {
+     "k": "pp",
+     "w": "roared"
+    },
+    {
+     "k": "ing",
+     "w": "roaring"
+    },
+    {
+     "k": "s3",
+     "w": "roars"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "吼聲；轟鳴"
+    }
+   ]
+  },
+  {
+   "w": "freezing",
+   "pos": "adj.",
+   "zh": "極冷的",
+   "f": [],
+   "fam": [
+    {
+     "w": "freeze",
+     "pos": "v.",
+     "zh": "結冰；凍結"
+    },
+    {
+     "w": "freezer",
+     "pos": "n.",
+     "zh": "冷凍庫"
+    }
+   ],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "冰點"
+    }
+   ]
+  }
+ ]
+}

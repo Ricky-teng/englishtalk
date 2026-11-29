@@ -1092,3 +1092,11 @@ dialog.packs .m-body { overflow-x: hidden; }
 .nw-fb.ok { border-color: var(--good); }
 .nw-fb.warn { border-color: var(--warn); }
 #newsStatsCard .tiles.compact { margin-bottom: 0; }
+
+/* 選擇題答對後的結果畫面：長按是「停在這題」，不要選到字或跳出系統選單 */
+.qz-noselect, .qz-noselect * { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+
+/* 合併同字根的字 */
+.merge-list { display: grid; gap: 6px; }
+.merge-row { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; cursor: pointer; font-size: 14.5px; }
+.merge-arrow { color: var(--muted); margin: 0 6px; font-size: 13px; }

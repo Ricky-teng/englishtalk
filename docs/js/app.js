@@ -888,6 +888,45 @@ $("vocabSearch").addEventListener("input", renderVocab);
 $("vocabTag").addEventListener("change", renderVocab);
 $("vocabSort").addEventListener("change", renderVocab);
 
+/*
+ * 同字根不同詞性的字只算一個字（create／creative）：列出可以合併的組合讓你勾選。
+ * 意思不一樣的（詞性轉換後變成另一個意思）不會列出來，兩張都留。
+ */
+function openMergeDialog() {
+  const pairs = V.familyMerges();
+  if (!pairs.length) { toast("沒有可以合併的字"); return; }
+  let dlg = document.getElementById("dlgMerge");
+  if (!dlg) {
+    dlg = document.createElement("dialog");
+    dlg.className = "modal";
+    dlg.id = "dlgMerge";
+    document.body.appendChild(dlg);
+  }
+  const line = (c) => `<b>${esc(c.word)}</b> <span class="muted">${esc(V.posShort(c.pos) || "")} ${esc(c.zh || "")}</span>`;
+  dlg.innerHTML = `
+    <div class="m-head"><h2>合併同字根的字</h2>
+      <p class="note" style="margin:0">同一個字的不同詞性算一個字。合併後，被併入的字會列在主字的「詞性」裡，標籤會合在一起，複習進度用主字的。</p></div>
+    <div class="m-body"><div class="merge-list">${pairs.map((p, i) => `
+      <label class="merge-row"><input type="checkbox" data-i="${i}" checked style="width:auto">
+        <span>${line(p.drop)}<span class="merge-arrow">→ 併入</span>${line(p.keep)}</span></label>`).join("")}</div></div>
+    <div class="m-foot"><button class="btn ghost" type="button" data-x>取消</button>
+      <button class="btn primary" type="button" data-ok>合併勾選的 ${pairs.length} 組</button></div>`;
+  const ok = dlg.querySelector("[data-ok]");
+  dlg.querySelectorAll("input[type=checkbox]").forEach(cb => cb.addEventListener("change", () => {
+    ok.textContent = `合併勾選的 ${dlg.querySelectorAll("input:checked").length} 組`;
+  }));
+  dlg.querySelector("[data-x]").addEventListener("click", () => dlg.close());
+  ok.addEventListener("click", () => {
+    let n = 0;
+    dlg.querySelectorAll("input:checked").forEach(cb => { const p = pairs[Number(cb.dataset.i)]; V.mergeCards(p.keep, p.drop); n++; });
+    Store.save(true);
+    dlg.close();
+    toast(n ? `合併了 ${n} 組` : "沒有合併");
+    renderVocab();
+  });
+  dlg.showModal();
+}
+
 function exportVocabCSV() {
   if (!Store.vocab().length) return toast("單字本是空的");
   download(V.toCSV(), "englishtalk-vocab-" + Store.todayKey() + ".csv", "text/csv;charset=utf-8");
@@ -901,6 +940,8 @@ $("btnVocabMore").addEventListener("click", () => {
     fill.on
       ? { label: "⏹ 停止補齊", hint: `${fill.done}/${fill.total}`, run: () => { fill.stop = true; toast("這一批補完就停"); } }
       : { label: "✨ 補齊例句與詞性變化", hint: miss ? `${miss} 個字` : "都有了", disabled: !miss, run: fillDetails },
+    { label: "🔗 合併同字根的字", hint: (() => { const n = V.familyMerges().length; return n ? `${n} 組` : "沒有"; })(),
+      disabled: !V.familyMerges().length, run: openMergeDialog },
     { label: "⬇ 匯出 CSV", run: exportVocabCSV },
   ]);
 });
@@ -2569,6 +2610,15 @@ $("btnFetchGroq").addEventListener("click", () => fetchModelsInto("groq"));
     },
   });
   refreshNewsPill();
+
+  // 有同字根的字可以合併時，一天提醒一次
+  try {
+    const mp = V.familyMerges().length;
+    if (mp && localStorage.getItem("englishtalk.mergeHint") !== Store.todayKey()) {
+      localStorage.setItem("englishtalk.mergeHint", Store.todayKey());
+      setTimeout(() => toast(`有 ${mp} 組同字根的字可以合併：單字本 ⋯ → 合併同字根的字`, 5000), 2500);
+    }
+  } catch (e) {}
 
   // 打開 8 秒後（畫面穩定、使用者還沒開始講話時）背景補齊
   setTimeout(() => { if (document.visibilityState === "visible") autoFillDaily(); }, 8000);

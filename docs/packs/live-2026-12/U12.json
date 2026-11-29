@@ -1,0 +1,223 @@
+{
+ "id": "U12",
+ "title": "節禮日：第二個聖誕節",
+ "tag": "Live2612-U12",
+ "verified": true,
+ "items": [
+  {
+   "w": "despite",
+   "pos": "prep.",
+   "zh": "儘管",
+   "f": [],
+   "fam": [],
+   "alt": []
+  },
+  {
+   "w": "generosity",
+   "pos": "n.",
+   "zh": "慷慨；大方",
+   "f": [],
+   "fam": [
+    {
+     "w": "generous",
+     "pos": "adj.",
+     "zh": "慷慨的"
+    },
+    {
+     "w": "generously",
+     "pos": "adv.",
+     "zh": "慷慨地"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "feast",
+   "pos": "n.",
+   "zh": "盛宴",
+   "f": [
+    {
+     "k": "plural",
+     "w": "feasts"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "v.",
+     "zh": "盡情享用"
+    }
+   ]
+  },
+  {
+   "w": "associate",
+   "pos": "v.",
+   "zh": "把…聯想在一起",
+   "f": [
+    {
+     "k": "past",
+     "w": "associated"
+    },
+    {
+     "k": "pp",
+     "w": "associated"
+    },
+    {
+     "k": "ing",
+     "w": "associating"
+    },
+    {
+     "k": "s3",
+     "w": "associates"
+    }
+   ],
+   "fam": [
+    {
+     "w": "association",
+     "pos": "n.",
+     "zh": "協會；關聯"
+    }
+   ],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "夥伴；同事"
+    },
+    {
+     "pos": "adj.",
+     "zh": "副的"
+    }
+   ]
+  },
+  {
+   "w": "charity",
+   "pos": "n.",
+   "zh": "慈善團體；慈善",
+   "f": [
+    {
+     "k": "plural",
+     "w": "charities"
+    }
+   ],
+   "fam": [
+    {
+     "w": "charitable",
+     "pos": "adj.",
+     "zh": "慈善的"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "electronics",
+   "pos": "n.",
+   "zh": "電子產品",
+   "f": [],
+   "fam": [
+    {
+     "w": "electronic",
+     "pos": "adj.",
+     "zh": "電子的"
+    },
+    {
+     "w": "electronically",
+     "pos": "adv.",
+     "zh": "以電子方式"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "clothing",
+   "pos": "n.",
+   "zh": "衣服；服裝",
+   "f": [],
+   "fam": [],
+   "alt": []
+  },
+  {
+   "w": "bargain",
+   "pos": "n.",
+   "zh": "便宜貨；特價品",
+   "f": [
+    {
+     "k": "plural",
+     "w": "bargains"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "v.",
+     "zh": "討價還價"
+    }
+   ]
+  },
+  {
+   "w": "grab",
+   "pos": "v.",
+   "zh": "抓取；趕緊買",
+   "f": [
+    {
+     "k": "past",
+     "w": "grabbed"
+    },
+    {
+     "k": "pp",
+     "w": "grabbed"
+    },
+    {
+     "k": "ing",
+     "w": "grabbing"
+    },
+    {
+     "k": "s3",
+     "w": "grabs"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "抓取"
+    }
+   ]
+  },
+  {
+   "w": "stretch",
+   "pos": "v.",
+   "zh": "延伸；伸展",
+   "f": [
+    {
+     "k": "past",
+     "w": "stretched"
+    },
+    {
+     "k": "pp",
+     "w": "stretched"
+    },
+    {
+     "k": "ing",
+     "w": "stretching"
+    },
+    {
+     "k": "s3",
+     "w": "stretches"
+    }
+   ],
+   "fam": [
+    {
+     "w": "stretchy",
+     "pos": "adj.",
+     "zh": "有彈性的"
+    }
+   ],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "一段；伸展"
+    }
+   ]
+  }
+ ]
+}

@@ -42,6 +42,7 @@
   "adapt": [],
   "addiction": [],
   "adjust": [],
+  "admire": [],
   "admission": [],
   "admit": [],
   "adult": [
@@ -73,6 +74,7 @@
     "zh": "目標；瞄準"
    }
   ],
+  "aircraft": [],
   "aisle": [],
   "alert": [
    {
@@ -221,6 +223,13 @@
    }
   ],
   "barely": [],
+  "bargain": [
+   {
+    "pos": "v.",
+    "zh": "討價還價"
+   }
+  ],
+  "barrel": [],
   "bar": [
    {
     "pos": "v.",
@@ -359,9 +368,21 @@
     "zh": "偽裝"
    }
   ],
+  "campaign": [
+   {
+    "pos": "v.",
+    "zh": "發起運動；競選"
+   }
+  ],
   "campus": [],
   "cancer": [],
   "capable": [],
+  "capital": [
+   {
+    "pos": "adj.",
+    "zh": "大寫的；死刑的"
+   }
+  ],
   "capture": [
    {
     "pos": "n.",
@@ -417,6 +438,7 @@
     "zh": "費用；充電"
    }
   ],
+  "charity": [],
   "cheat": [
    {
     "pos": "n.",
@@ -429,6 +451,8 @@
     "zh": "檢查；帳單"
    }
   ],
+  "cheerful": [],
+  "chemistry": [],
   "choice": [
    {
     "pos": "adj.",
@@ -463,6 +487,7 @@
   "clever": [],
   "cliff": [],
   "closet": [],
+  "clothing": [],
   "cloth": [],
   "cloudy": [],
   "clump": [
@@ -477,6 +502,7 @@
     "zh": "聚集"
    }
   ],
+  "coal": [],
   "collaborate": [],
   "collapse": [
    {
@@ -521,6 +547,7 @@
   ],
   "component": [],
   "composition": [],
+  "concept": [],
   "concerned": [],
   "concert": [],
   "conclude": [],
@@ -593,6 +620,12 @@
     "zh": "封面；蓋子"
    }
   ],
+  "crack": [
+   {
+    "pos": "n.",
+    "zh": "裂縫"
+   }
+  ],
   "create": [],
   "creative": [],
   "creator": [],
@@ -603,18 +636,26 @@
     "zh": "信用；學分"
    }
   ],
+  "creep": [
+   {
+    "pos": "n.",
+    "zh": "討厭鬼"
+   }
+  ],
   "criminal": [
    {
     "pos": "n.",
     "zh": "罪犯"
    }
   ],
+  "crispy": [],
   "critical": [],
   "criticism": [],
   "critic": [],
   "crowded": [],
   "cruel": [],
   "crumble": [],
+  "crunchy": [],
   "culture": [],
   "curly": [],
   "curved": [],
@@ -654,6 +695,12 @@
     "zh": "損害；損壞"
    }
   ],
+  "damp": [
+   {
+    "pos": "n.",
+    "zh": "濕氣"
+   }
+  ],
   "daring": [
    {
     "pos": "n.",
@@ -680,7 +727,9 @@
     "zh": "下降；婉拒"
    }
   ],
+  "decoration": [],
   "dedicated": [],
+  "defense": [],
   "delicacy": [],
   "delightful": [],
   "demanding": [],
@@ -708,7 +757,14 @@
   "digital": [],
   "diminish": [],
   "diplomacy": [],
+  "dip": [
+   {
+    "pos": "n.",
+    "zh": "沾醬；下降"
+   }
+  ],
   "director": [],
+  "dirt": [],
   "disappear": [],
   "disappointed": [],
   "disappoint": [],
@@ -857,6 +913,7 @@
     "zh": "結束"
    }
   ],
+  "energetic": [],
   "energy": [],
   "engagement": [],
   "engage": [],
@@ -980,6 +1037,12 @@
   "fast-paced": [],
   "fatal": [],
   "fatigue": [],
+  "feast": [
+   {
+    "pos": "v.",
+    "zh": "盡情享用"
+   }
+  ],
   "feather": [],
   "federal": [],
   "feline": [
@@ -1047,6 +1110,7 @@
   ],
   "formulate": [],
   "fortunately": [],
+  "fortunate": [],
   "foster": [
    {
     "pos": "adj.",
@@ -1068,8 +1132,16 @@
     "zh": "凍結；嚴寒"
    }
   ],
+  "freezing": [
+   {
+    "pos": "n.",
+    "zh": "冰點"
+   }
+  ],
   "frightening": [],
+  "frighten": [],
   "frog": [],
+  "frost": [],
   "frozen": [],
   "frustration": [],
   "fuel": [
@@ -1079,6 +1151,7 @@
    }
   ],
   "fulfill": [],
+  "furious": [],
   "furniture": [],
   "furry": [],
   "further": [
@@ -1098,8 +1171,15 @@
    }
   ],
   "gadget": [],
+  "gaze": [
+   {
+    "pos": "v.",
+    "zh": "凝視；注視"
+   }
+  ],
   "generate": [],
   "generation": [],
+  "generosity": [],
   "genuine": [],
   "globe": [],
   "glowing": [],
@@ -1134,6 +1214,12 @@
    }
   ],
   "groundwork": [],
+  "guarantee": [
+   {
+    "pos": "n.",
+    "zh": "保證；保固"
+   }
+  ],
   "guardian": [],
   "guard": [
    {
@@ -1143,6 +1229,7 @@
   ],
   "habitat": [],
   "habit": [],
+  "haircut": [],
   "halt": [
    {
     "pos": "n.",
@@ -1232,6 +1319,7 @@
   "iconic": [],
   "identification": [],
   "identify": [],
+  "idiom": [],
   "idol": [],
   "ignore": [],
   "illusion": [],
@@ -1256,6 +1344,7 @@
   "improvement": [],
   "improve": [],
   "impulse": [],
+  "inaccurate": [],
   "include": [],
   "incompetent": [],
   "incredible": [],
@@ -1276,6 +1365,7 @@
   "initially": [],
   "initiative": [],
   "injured": [],
+  "injury": [],
   "innocence": [],
   "innovation": [],
   "innovative": [],
@@ -1294,6 +1384,7 @@
   "interfere": [],
   "internal": [],
   "intersection": [],
+  "intimate": [],
   "introduce": [],
   "invaluable": [],
   "invention": [],
@@ -1382,6 +1473,7 @@
   ],
   "literacy": [],
   "literature": [],
+  "lively": [],
   "local": [
    {
     "pos": "adj.",
@@ -1446,7 +1538,9 @@
     "zh": "平均值"
    }
   ],
+  "mechanic": [],
   "mechanism": [],
+  "melt": [],
   "memorable": [],
   "memorial": [
    {
@@ -1552,6 +1646,7 @@
    }
   ],
   "nature": [],
+  "naughty": [],
   "navigate": [],
   "navigation": [],
   "navy": [
@@ -1561,6 +1656,7 @@
    }
   ],
   "negotiation": [],
+  "neighborhood": [],
   "nervous": [],
   "neuroscience": [],
   "neuter": [
@@ -1571,6 +1667,12 @@
   ],
   "newspaper": [],
   "next-gen": [],
+  "nickname": [
+   {
+    "pos": "v.",
+    "zh": "給…取綽號"
+   }
+  ],
   "node": [],
   "nudge": [
    {
@@ -1587,6 +1689,7 @@
   "numerous": [],
   "nutritional": [],
   "nutrition": [],
+  "obedient": [],
   "obese": [],
   "obesity": [],
   "objection": [],
@@ -1614,6 +1717,13 @@
   "ordinary": [],
   "organize": [],
   "originally": [],
+  "original": [
+   {
+    "pos": "adj.",
+    "zh": "原始的；原創的"
+   }
+  ],
+  "otherwise": [],
   "outing": [],
   "oven": [],
   "overalls": [],
@@ -1643,6 +1753,7 @@
   "overturn": [],
   "overweight": [],
   "overwhelming": [],
+  "oxygen": [],
   "pace": [
    {
     "pos": "v.",
@@ -1677,6 +1788,12 @@
    {
     "pos": "n.",
     "zh": "病人"
+   }
+  ],
+  "paw": [
+   {
+    "pos": "v.",
+    "zh": "用爪子扒"
    }
   ],
   "payload": [],
@@ -1727,6 +1844,12 @@
   "philosophy": [],
   "photographer": [],
   "physically": [],
+  "physical": [
+   {
+    "pos": "n.",
+    "zh": "體檢"
+   }
+  ],
   "physician": [],
   "piece": [
    {
@@ -1779,10 +1902,21 @@
     "zh": "塑膠的"
    }
   ],
+  "playful": [],
   "playground": [],
   "plead": [],
   "pleasant": [],
   "pleasure": [],
+  "plenty": [
+   {
+    "pos": "adv.",
+    "zh": "很；非常"
+   },
+   {
+    "pos": "n.",
+    "zh": "富足"
+   }
+  ],
   "plunge": [
    {
     "pos": "n.",
@@ -1820,6 +1954,8 @@
     "zh": "潛在的"
    }
   ],
+  "pour": [],
+  "powerful": [],
   "prance": [],
   "precious": [],
   "predecessor": [],
@@ -1832,6 +1968,7 @@
   "predict": [],
   "prefecture": [],
   "preference": [],
+  "pregnant": [],
   "prejudice": [
    {
     "pos": "v.",
@@ -1870,6 +2007,12 @@
    }
   ],
   "privacy": [],
+  "private": [
+   {
+    "pos": "n.",
+    "zh": "二等兵"
+   }
+  ],
   "process": [
    {
     "pos": "n.",
@@ -1904,6 +2047,7 @@
   "pronunciation": [],
   "proof": [],
   "properly": [],
+  "protective": [],
   "protect": [],
   "protein": [],
   "provisions": [],
@@ -1954,6 +2098,7 @@
    }
   ],
   "receive": [],
+  "recipe": [],
   "recognize": [],
   "recommend": [],
   "record": [
@@ -2103,6 +2248,12 @@
    }
   ],
   "ripe": [],
+  "roar": [
+   {
+    "pos": "n.",
+    "zh": "吼聲；轟鳴"
+   }
+  ],
   "roast": [
    {
     "pos": "n.",
@@ -2119,6 +2270,7 @@
     "zh": "浪漫的人"
    }
   ],
+  "rotten": [],
   "roughly": [],
   "route": [
    {
@@ -2146,8 +2298,26 @@
    }
   ],
   "rural": [],
+  "rush": [
+   {
+    "pos": "n.",
+    "zh": "匆忙；高峰"
+   }
+  ],
   "rustic": [],
+  "sack": [
+   {
+    "pos": "v.",
+    "zh": "解僱"
+   }
+  ],
   "sacred": [],
+  "sacrifice": [
+   {
+    "pos": "v.",
+    "zh": "犧牲；獻祭"
+   }
+  ],
   "safe": [
    {
     "pos": "n.",
@@ -2267,6 +2437,12 @@
   "significantly": [],
   "significant": [],
   "similarly": [],
+  "sink": [
+   {
+    "pos": "n.",
+    "zh": "水槽；洗手台"
+   }
+  ],
   "situation": [],
   "skeptical": [],
   "skill": [],
@@ -2281,6 +2457,12 @@
   "sleek": [],
   "sleep-deprived": [],
   "sleeve": [],
+  "slice": [
+   {
+    "pos": "v.",
+    "zh": "切片"
+   }
+  ],
   "slot": [
    {
     "pos": "v.",
@@ -2343,8 +2525,13 @@
    {
     "pos": "v.",
     "zh": "旋轉"
+   },
+   {
+    "pos": "n.",
+    "zh": "旋轉"
    }
   ],
+  "spoil": [],
   "spoon": [
    {
     "pos": "v.",
@@ -2364,6 +2551,12 @@
    }
   ],
   "stadium": [],
+  "staff": [
+   {
+    "pos": "v.",
+    "zh": "為…配備職員"
+   }
+  ],
   "stage": [
    {
     "pos": "v.",
@@ -2500,6 +2693,7 @@
     "zh": "流汗"
    }
   ],
+  "swift": [],
   "sword": [],
   "symbolize": [],
   "symptom": [],
@@ -2544,6 +2738,12 @@
    {
     "pos": "n.",
     "zh": "眼淚；裂縫"
+   }
+  ],
+  "tease": [
+   {
+    "pos": "n.",
+    "zh": "愛逗弄人的人"
    }
   ],
   "telescope": [],
@@ -2617,6 +2817,7 @@
     "zh": "轉移；轉乘"
    }
   ],
+  "transform": [],
   "transition": [
    {
     "pos": "v.",
@@ -2678,6 +2879,10 @@
    {
     "pos": "v.",
     "zh": "扭轉；扭傷"
+   },
+   {
+    "pos": "n.",
+    "zh": "扭轉；轉折"
    }
   ],
   "ultimately": [],
@@ -2777,6 +2982,7 @@
     "zh": "漫步；閒逛"
    }
   ],
+  "warn": [],
   "wear": [
    {
     "pos": "n.",
@@ -2800,6 +3006,7 @@
     "zh": "整體"
    }
   ],
+  "wicked": [],
   "widespread": [],
   "wildlife": [],
   "winner": [],

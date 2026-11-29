@@ -1,0 +1,95 @@
+{
+ "id": "U2",
+ "title": "冷水泡麵，消暑新吃法",
+ "tag": "Live2612-U2",
+ "verified": true,
+ "items": [
+  {
+   "w": "concept",
+   "pos": "n.",
+   "zh": "概念",
+   "f": [
+    {
+     "k": "plural",
+     "w": "concepts"
+    }
+   ],
+   "fam": [
+    {
+     "w": "conceptual",
+     "pos": "adj.",
+     "zh": "概念的"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "pour",
+   "pos": "v.",
+   "zh": "倒；灌",
+   "f": [
+    {
+     "k": "past",
+     "w": "poured"
+    },
+    {
+     "k": "pp",
+     "w": "poured"
+    },
+    {
+     "k": "ing",
+     "w": "pouring"
+    },
+    {
+     "k": "s3",
+     "w": "pours"
+    }
+   ],
+   "fam": [],
+   "alt": []
+  },
+  {
+   "w": "original",
+   "pos": "n.",
+   "zh": "原版；原作",
+   "f": [
+    {
+     "k": "plural",
+     "w": "originals"
+    }
+   ],
+   "fam": [
+    {
+     "w": "originate",
+     "pos": "v.",
+     "zh": "起源；發起"
+    },
+    {
+     "w": "originally",
+     "pos": "adv.",
+     "zh": "原本；最初"
+    }
+   ],
+   "alt": [
+    {
+     "pos": "adj.",
+     "zh": "原始的；原創的"
+    }
+   ]
+  },
+  {
+   "w": "proof",
+   "pos": "n.",
+   "zh": "證明；證據",
+   "f": [],
+   "fam": [
+    {
+     "w": "prove",
+     "pos": "v.",
+     "zh": "證明"
+    }
+   ],
+   "alt": []
+  }
+ ]
+}

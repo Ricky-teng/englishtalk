@@ -1,0 +1,184 @@
+{
+ "id": "U10",
+ "title": "讚美英語",
+ "tag": "Live2612-U10",
+ "verified": true,
+ "items": [
+  {
+   "w": "recipe",
+   "pos": "n.",
+   "zh": "食譜",
+   "f": [
+    {
+     "k": "plural",
+     "w": "recipes"
+    }
+   ],
+   "fam": [],
+   "alt": []
+  },
+  {
+   "w": "admire",
+   "pos": "v.",
+   "zh": "欣賞；欽佩",
+   "f": [
+    {
+     "k": "past",
+     "w": "admired"
+    },
+    {
+     "k": "pp",
+     "w": "admired"
+    },
+    {
+     "k": "ing",
+     "w": "admiring"
+    },
+    {
+     "k": "s3",
+     "w": "admires"
+    }
+   ],
+   "fam": [
+    {
+     "w": "admiration",
+     "pos": "n.",
+     "zh": "欽佩"
+    },
+    {
+     "w": "admirable",
+     "pos": "adj.",
+     "zh": "令人欽佩的"
+    },
+    {
+     "w": "admirer",
+     "pos": "n.",
+     "zh": "仰慕者"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "otherwise",
+   "pos": "adv.",
+   "zh": "否則；在其他方面",
+   "f": [],
+   "fam": [],
+   "alt": []
+  },
+  {
+   "w": "crispy",
+   "pos": "adj.",
+   "zh": "酥脆的",
+   "f": [
+    {
+     "k": "comp",
+     "w": "crispier"
+    },
+    {
+     "k": "sup",
+     "w": "crispiest"
+    }
+   ],
+   "fam": [],
+   "alt": []
+  },
+  {
+   "w": "haircut",
+   "pos": "n.",
+   "zh": "髮型；理髮",
+   "f": [
+    {
+     "k": "plural",
+     "w": "haircuts"
+    }
+   ],
+   "fam": [],
+   "alt": []
+  },
+  {
+   "w": "suit",
+   "pos": "v.",
+   "zh": "適合",
+   "f": [
+    {
+     "k": "past",
+     "w": "suited"
+    },
+    {
+     "k": "pp",
+     "w": "suited"
+    },
+    {
+     "k": "ing",
+     "w": "suiting"
+    },
+    {
+     "k": "s3",
+     "w": "suits"
+    }
+   ],
+   "fam": [
+    {
+     "w": "suitable",
+     "pos": "adj.",
+     "zh": "適合的"
+    },
+    {
+     "w": "suitably",
+     "pos": "adv.",
+     "zh": "適當地"
+    },
+    {
+     "w": "suitability",
+     "pos": "n.",
+     "zh": "適合性"
+    }
+   ],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "西裝"
+    }
+   ]
+  },
+  {
+   "w": "defense",
+   "pos": "n.",
+   "zh": "防守；防禦",
+   "f": [
+    {
+     "k": "plural",
+     "w": "defenses"
+    }
+   ],
+   "fam": [
+    {
+     "w": "defend",
+     "pos": "v.",
+     "zh": "保衛；防守"
+    },
+    {
+     "w": "defensive",
+     "pos": "adj.",
+     "zh": "防禦的；防守的"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "absolutely",
+   "pos": "adv.",
+   "zh": "完全地；絕對",
+   "f": [],
+   "fam": [
+    {
+     "w": "absolute",
+     "pos": "adj.",
+     "zh": "絕對的"
+    }
+   ],
+   "alt": []
+  }
+ ]
+}

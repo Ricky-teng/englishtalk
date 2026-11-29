@@ -1,0 +1,218 @@
+{
+ "id": "U13",
+ "title": "極寒求生術：從結凍的青蛙到北極狐",
+ "tag": "Live2612-U13",
+ "verified": true,
+ "items": [
+  {
+   "w": "creature",
+   "pos": "n.",
+   "zh": "生物；動物",
+   "f": [
+    {
+     "k": "plural",
+     "w": "creatures"
+    }
+   ],
+   "fam": [
+    {
+     "w": "create",
+     "pos": "v.",
+     "zh": "創造"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "fatal",
+   "pos": "adj.",
+   "zh": "致命的",
+   "f": [],
+   "fam": [
+    {
+     "w": "fatality",
+     "pos": "n.",
+     "zh": "死亡事故"
+    },
+    {
+     "w": "fatally",
+     "pos": "adv.",
+     "zh": "致命地"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "chemistry",
+   "pos": "n.",
+   "zh": "化學；化學作用",
+   "f": [],
+   "fam": [
+    {
+     "w": "chemical",
+     "pos": "adj.",
+     "zh": "化學的"
+    },
+    {
+     "w": "chemically",
+     "pos": "adv.",
+     "zh": "化學上"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "oxygen",
+   "pos": "n.",
+   "zh": "氧氣",
+   "f": [],
+   "fam": [],
+   "alt": []
+  },
+  {
+   "w": "vessel",
+   "pos": "n.",
+   "zh": "血管；容器",
+   "f": [
+    {
+     "k": "plural",
+     "w": "vessels"
+    }
+   ],
+   "fam": [],
+   "alt": []
+  },
+  {
+   "w": "physical",
+   "pos": "adj.",
+   "zh": "身體的；物理的",
+   "f": [],
+   "fam": [
+    {
+     "w": "physically",
+     "pos": "adv.",
+     "zh": "身體上"
+    }
+   ],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "體檢"
+    }
+   ]
+  },
+  {
+   "w": "adapt",
+   "pos": "v.",
+   "zh": "適應",
+   "f": [
+    {
+     "k": "past",
+     "w": "adapted"
+    },
+    {
+     "k": "pp",
+     "w": "adapted"
+    },
+    {
+     "k": "ing",
+     "w": "adapting"
+    },
+    {
+     "k": "s3",
+     "w": "adapts"
+    }
+   ],
+   "fam": [
+    {
+     "w": "adaptation",
+     "pos": "n.",
+     "zh": "適應；改編"
+    },
+    {
+     "w": "adaptability",
+     "pos": "n.",
+     "zh": "適應能力"
+    },
+    {
+     "w": "adaptable",
+     "pos": "adj.",
+     "zh": "適應力強的"
+    }
+   ],
+   "alt": []
+  },
+  {
+   "w": "paw",
+   "pos": "n.",
+   "zh": "（動物的）腳掌",
+   "f": [
+    {
+     "k": "plural",
+     "w": "paws"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "v.",
+     "zh": "用爪子扒"
+    }
+   ]
+  },
+  {
+   "w": "sink",
+   "pos": "v.",
+   "zh": "下沉；降低",
+   "f": [
+    {
+     "k": "past",
+     "w": "sank"
+    },
+    {
+     "k": "pp",
+     "w": "sunk"
+    },
+    {
+     "k": "ing",
+     "w": "sinking"
+    },
+    {
+     "k": "s3",
+     "w": "sinks"
+    }
+   ],
+   "fam": [],
+   "alt": [
+    {
+     "pos": "n.",
+     "zh": "水槽；洗手台"
+    }
+   ]
+  },
+  {
+   "w": "protective",
+   "pos": "adj.",
+   "zh": "保護的",
+   "f": [],
+   "fam": [
+    {
+     "w": "protect",
+     "pos": "v.",
+     "zh": "保護"
+    },
+    {
+     "w": "protection",
+     "pos": "n.",
+     "zh": "保護"
+    },
+    {
+     "w": "protector",
+     "pos": "n.",
+     "zh": "保護者"
+    }
+   ],
+   "alt": []
+  }
+ ]
+}

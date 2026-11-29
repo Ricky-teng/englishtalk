@@ -18,11 +18,14 @@ const LEVELS = ["A2", "B1", "B2", "C1"];
 const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
   .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
+/** 一篇文章的識別碼：每日新聞用日期，自己加讀的用 id（x-時間） */
+const keyOf = (a) => (a && (a.id || a.date)) || "";
+
 let hooks = { toast: () => {}, onVocabChanged: () => {}, chatAbout: () => {}, root: null };
 let index = null;                 // news/index.json
 const cache = new Map();          // 日期 → 文章
 let cur = null;                   // 目前看的文章
-let view = { level: "", simple: false, quiz: false, busy: false, lines: false, reading: false, readAt: -1, sumBusy: false };
+let view = { extraBusy: "", level: "", simple: false, quiz: false, busy: false, lines: false, reading: false, readAt: -1, sumBusy: false };
 
 export function initNews(h) { hooks = { ...hooks, ...h }; }
 
@@ -44,9 +47,25 @@ async function loadIndex() {
   return index;
 }
 
-async function loadDay(date) {
-  if (!cache.has(date)) cache.set(date, await getJSON(`news/${date}.json`));
-  return cache.get(date);
+async function loadDay(key) {
+  if (String(key).startsWith("x-")) {
+    const a = extras().find(x => x.id === key);
+    if (!a) throw new Error("找不到這篇");
+    return a;
+  }
+  if (!cache.has(key)) cache.set(key, await getJSON(`news/${key}.json`));
+  return cache.get(key);
+}
+
+/* ---------- 自己加讀的文章（用使用者自己的額度產生，只存在這台裝置） ---------- */
+
+const EXTRA_KEY = "englishtalk.newsExtra";
+function extras() {
+  try { return JSON.parse(localStorage.getItem(EXTRA_KEY) || "[]"); } catch (e) { return []; }
+}
+function saveExtra(a) {
+  const list = [a, ...extras().filter(x => x.id !== a.id)].slice(0, 20);
+  try { localStorage.setItem(EXTRA_KEY, JSON.stringify(list)); } catch (e) {}
 }
 
 /** 台灣時間的今天（跟產生新聞用同一個日期） */
@@ -57,15 +76,17 @@ function todayTW() {
 /** 閱讀統計：連續天數（今天還沒讀就從昨天算起）、讀過幾篇、測驗答對率 */
 export function newsStats() {
   const L = log();
-  const days = Object.keys(L).filter(d => L[d] && L[d].read).sort();
-  const set = new Set(days);
+  const keys = Object.keys(L).filter(k => L[k] && L[k].read);
+  const days = keys;
+  const set = new Set(keys.map(k => L[k].day || k));
   let streak = 0;
   let d = new Date(todayTW() + "T00:00:00Z");
   if (!set.has(d.toISOString().slice(0, 10))) d = new Date(d.getTime() - 864e5);
   while (set.has(d.toISOString().slice(0, 10))) { streak++; d = new Date(d.getTime() - 864e5); }
-  const scored = days.filter(x => L[x].score != null);
+  const scored = keys.filter(x => L[x].score != null);
   const right = scored.reduce((a, x) => a + L[x].score, 0);
-  return { streak, total: days.length, quizzes: scored.length, rate: scored.length ? right / (scored.length * 3) : null };
+  const all = scored.reduce((a, x) => a + (L[x].total || 3), 0);
+  return { streak, total: days.length, quizzes: scored.length, rate: all ? right / all : null };
 }
 
 /** 有沒有今天還沒讀的新聞（分頁上的「新」） */
@@ -92,7 +113,7 @@ export async function renderNews(date = null) {
     root.innerHTML = `<div class="empty"><div class="e-big">還沒有新聞</div><div>每天早上會更新一篇。</div></div>`;
     return;
   }
-  const want = date || (cur && cur.date) || items[0].date;
+  const want = date || (cur && keyOf(cur)) || items[0].date;
   try {
     cur = await loadDay(want);
   } catch (e) {
@@ -117,9 +138,44 @@ function sentences(p) {
     }, []);
 }
 
+/** 打開這篇時單字本裡已經有的字（含同字根的字）：這些不列成生字。快照起來，之後加進單字本的字不會從清單消失 */
+const knownSnap = new Map();
+function knownWords() {
+  const k = keyOf(cur);
+  if (!knownSnap.has(k)) {
+    const set = new Set();
+    for (const v of Store.vocab()) {
+      set.add(v.word.toLowerCase());
+      for (const f of v.family || []) if (f && f.w) set.add(f.w.toLowerCase());
+      for (const f of v.forms || []) if (f && f.w) set.add(f.w.toLowerCase());
+    }
+    knownSnap.set(k, set);
+  }
+  return knownSnap.get(k);
+}
+
+const NEAR = { A2: ["A2", "B1"], B1: ["B1", "B2", "A2"], B2: ["B2", "C1", "B1"], C1: ["C1", "B2"] };
+/** 這個程度的生字：扣掉已經會的，不到 5 個就從相鄰程度補 */
 function vocabFor(level) {
-  const v = (cur.vocab && cur.vocab[level]) || [];
-  return v.filter(x => x && x.w);
+  const known = knownWords();
+  const out = [], seen = new Set();
+  for (const lv of NEAR[level] || [level]) {
+    for (const x of (cur.vocab && cur.vocab[lv]) || []) {
+      if (!x || !x.w) continue;
+      const k = (x.lemma || x.w).toLowerCase();
+      if (seen.has(k) || known.has(k) || known.has(x.w.toLowerCase())) continue;
+      seen.add(k);
+      out.push(x);
+      if (out.length >= 5) return out;
+    }
+  }
+  return out;
+}
+
+/** 這篇有幾個字因為「你本來就會」而沒列出來 */
+function knownCount(level) {
+  const known = knownWords();
+  return ((cur.vocab && cur.vocab[level]) || []).filter(x => x && (known.has((x.lemma || x.w).toLowerCase()) || known.has(x.w.toLowerCase()))).length;
 }
 
 /** 段落裡把生字標出來（每個字只標第一次出現） */
@@ -149,21 +205,23 @@ function fmtDate(d) {
 
 function paint() {
   const root = hooks.root;
-  const rec = log()[cur.date] || {};
+  const rec = log()[keyOf(cur)] || {};
   const words = vocabFor(view.level);
-  const simpleKey = `englishtalk.newsSimple.${cur.date}.${view.level}`;
+  const simpleKey = `englishtalk.newsSimple.${keyOf(cur)}.${view.level}`;
   let simple = null;
   try { simple = JSON.parse(localStorage.getItem(simpleKey) || "null"); } catch (e) {}
   const showSimple = view.simple && simple;
   const have = new Set(Store.vocab().map(v => v.word.toLowerCase()));
-  const items = (index.items || []);
+  const items = [...(index.items || []).map(x => ({ ...x, key: x.date })),
+                 ...extras().map(x => ({ date: x.date, title: x.title, key: x.id, extra: true }))]
+    .sort((a, b) => (a.date === b.date ? (a.extra ? -1 : 1) : a.date < b.date ? 1 : -1));
 
   root.innerHTML = `
     <div class="nw-head">
       <span class="nw-date">${fmtDate(cur.date)}</span>
-      <span class="tag">${cur.region === "taiwan" ? "台灣" : "國際"}</span>
+      <span class="tag">${cur.id ? "自選" : cur.region === "taiwan" ? "台灣" : "國際"}</span>
       <span class="tag">${cur.words} 字</span>
-      ${rec.score != null ? `<span class="tag spoken">測驗 ${rec.score}/3</span>` : ""}
+      ${rec.score != null ? `<span class="tag spoken">測驗 ${rec.score}/${rec.total || 3}</span>` : ""}
       <div class="spacer"></div>
       ${(() => { const st = newsStats(); return st.total ? `<span class="nw-streak" title="連續閱讀天數／讀過幾篇">🔥 ${st.streak} 天・${st.total} 篇</span>` : ""; })()}
     </div>
@@ -197,6 +255,7 @@ function paint() {
 
     <section class="card nw-vocab">
       <div class="nw-sec-head"><h3>生字（${esc(view.level)}）</h3>
+        ${knownCount(view.level) ? `<small class="muted">已略過 ${knownCount(view.level)} 個你單字本裡有的字</small>` : ""}
         ${words.some(x => !have.has(x.lemma.toLowerCase())) ? `<button class="btn sm" type="button" data-addall>全部加入</button>` : ""}</div>
       ${words.length ? words.map((x, i) => {
         const inBook = have.has(x.lemma.toLowerCase());
@@ -210,7 +269,7 @@ function paint() {
 
     <section class="card nw-quiz">
       <h3>閱讀測驗</h3>
-      ${view.quiz || rec.answers ? quizHTML(rec) : `<p class="muted note">讀完再做，3 題。</p>
+      ${view.quiz || rec.answers ? quizHTML(rec) : `<p class="muted note">讀完再做，${cur.questions.length} 題。</p>
         <button class="btn primary" type="button" data-startquiz>我讀完了</button>`}
     </section>
 
@@ -228,12 +287,18 @@ function paint() {
       <button class="btn" type="button" data-chat>💬 開始聊</button>
     </section>
 
+    <section class="card nw-more">
+      <h3>再讀一篇</h3>
+      <p class="muted note">從維基百科的時事挑另一篇原文，生字和題目用你的 API 額度產生（約 3 次請求），只存在這台裝置。</p>
+      <button class="btn" type="button" data-extra ${view.extraBusy ? "disabled" : ""}>${view.extraBusy ? esc(view.extraBusy) : "📰 再來一篇"}</button>
+    </section>
+
     ${items.length > 1 ? `<details class="card nw-past"><summary>以前的新聞</summary>
       <div class="nw-list">${items.map(x => {
-        const r = log()[x.date] || {};
-        return `<button type="button" class="nw-item ${x.date === cur.date ? "on" : ""}" data-day="${esc(x.date)}">
-          <span class="nw-date">${fmtDate(x.date)}</span><span class="nw-t">${esc(x.title)}</span>
-          <span class="muted">${r.score != null ? `${r.score}/3` : r.read ? "讀過" : ""}</span></button>`;
+        const r = log()[x.key] || {};
+        return `<button type="button" class="nw-item ${x.key === keyOf(cur) ? "on" : ""}" data-day="${esc(x.key)}">
+          <span class="nw-date">${fmtDate(x.date)}${x.extra ? "＋" : ""}</span><span class="nw-t">${esc(x.title)}</span>
+          <span class="muted">${r.score != null ? `${r.score}/${r.total || 3}` : r.read ? "讀過" : ""}</span></button>`;
       }).join("")}</div></details>` : ""}`;
 
   bind(simpleKey);
@@ -316,7 +381,7 @@ function paintTools() {
 }
 
 function markRead() {
-  const r = (log()[cur.date] ||= {});
+  const r = (log()[keyOf(cur)] ||= { day: todayTW() });
   if (!r.read) { r.read = true; Store.save(true); hooks.onVocabChanged(); }
 }
 
@@ -332,7 +397,7 @@ export function leaveNews() { stopReading(); view.readAt = -1; }
 function bind(simpleKey) {
   const root = hooks.root;
   const $ = (s) => root.querySelector(s);
-  const rec = () => (log()[cur.date] ||= {});
+  const rec = () => (log()[keyOf(cur)] ||= { day: cur.id ? todayTW() : cur.date });
 
   $("[data-level]").addEventListener("change", (e) => { view.level = e.target.value; paint(); });
 
@@ -420,6 +485,25 @@ function bind(simpleKey) {
     });
   });
 
+  const ex = $("[data-extra]");
+  if (ex) ex.addEventListener("click", async () => {
+    const s = Store.settings();
+    if (!(s.provider === "groq" ? s.groqKey : s.geminiKey)) { hooks.toast("請先到設定填 API 金鑰"); return; }
+    stopReading();
+    view.extraBusy = "找新聞中…"; paint();
+    try {
+      const a = await makeExtra();
+      view.extraBusy = "";
+      view.quiz = false; view.simple = false; view.lines = false;
+      await renderNews(a.id);
+      hooks.root.closest(".scroll").scrollTop = 0;
+    } catch (e) {
+      view.extraBusy = "";
+      hooks.toast("沒有產生成功：" + e.message, 5000);
+      paint();
+    }
+  });
+
   const sq = $("[data-startquiz]");
   if (sq) sq.addEventListener("click", () => {
     view.quiz = true;
@@ -436,6 +520,7 @@ function bind(simpleKey) {
     r.answers[Number(b.dataset.q)] = Number(b.dataset.o);
     const done = r.answers.filter(x => x != null).length;
     if (done === cur.questions.length) {
+      r.total = cur.questions.length;
       r.score = cur.questions.reduce((a, q, i) => a + (r.answers[i] === q.answer ? 1 : 0), 0);
       r.at = Date.now();
     }
@@ -449,6 +534,142 @@ function bind(simpleKey) {
     renderNews(b.dataset.day);
     hooks.root.closest(".scroll").scrollTop = 0;
   }));
+}
+
+/* ---------- 再讀一篇：維基百科原文＋使用者自己的 AI 出生字與題目 ---------- */
+
+const WP = "https://en.wikipedia.org/w/api.php";
+const normSp = (t) => String(t || "").replace(/\s+/g, " ").trim();
+
+let wpLast = 0;
+async function wp(params) {
+  // origin=* 讓瀏覽器可以直接跨網域讀維基百科的 API；請求之間隔一下，被限流（429）就等一下再試
+  const url = WP + "?" + new URLSearchParams({ format: "json", formatversion: "2", origin: "*", ...params });
+  for (let i = 0; i < 3; i++) {
+    const wait = wpLast + 400 - Date.now();
+    if (wait > 0) await new Promise(r => setTimeout(r, wait));
+    wpLast = Date.now();
+    const r = await fetch(url, { headers: { "Api-User-Agent": "EnglishTalk/1.0 (https://github.com/Ricky-teng/englishtalk)" } });
+    if (r.ok) return r.json();
+    if (r.status !== 429 || i === 2) throw new Error(`維基百科讀取失敗（${r.status}）`);
+    await new Promise(res => setTimeout(res, 2000 * (i + 1)));
+  }
+}
+
+/** 導言段落的純文字：拿掉註腳、表格、資訊框等，跟每日新聞的規則一樣 */
+function leadParas(html) {
+  const doc = new DOMParser().parseFromString(html, "text/html");
+  doc.querySelectorAll("sup, style, script, table, figure, .reference, .mw-editsection, .noprint, .mw-empty-elt, .IPA, .hatnote, .infobox, .shortdescription, [style*='display:none']").forEach(x => x.remove());
+  const out = [];
+  let n = 0;
+  for (const p of doc.querySelectorAll("p")) {
+    let t = normSp(p.textContent).replace(/\s+([,.;:!?)])/g, "$1").replace(/\(\s*\)/g, "").replace(/\s+/g, " ").trim();
+    const w = t.split(" ").length;
+    if (w < 8) continue;
+    if (out.length && n + w > 380) break;
+    out.push(t);
+    n += w;
+  }
+  return { paras: out, words: n };
+}
+
+/** 從維基百科首頁「In the news」挑一篇還沒讀過的、至少 12 小時沒被改過的條目 */
+async function pickWikiStory() {
+  const used = new Set([...(index.items || []).map(x => x.title), ...extras().map(x => x.title)]);
+  const t = (await wp({ action: "parse", page: "Template:In_the_news", prop: "text" })).parse.text;
+  const titles = [...new Set([...t.matchAll(/<b><a href="\/wiki\/([^"#?]+)"/g)].map(m => decodeURIComponent(m[1]).replace(/_/g, " ")))];
+  const cutoff = Date.now() - 12 * 3600e3;
+  for (const title of titles) {
+    if (used.has(title)) continue;
+    const q = await wp({ action: "query", prop: "revisions", titles: title, rvprop: "ids|timestamp", rvlimit: 50, redirects: 1 });
+    const page = q.query.pages[0];
+    if (!page || page.missing || used.has(page.title)) continue;
+    const rev = (page.revisions || []).find(r => Date.parse(r.timestamp) <= cutoff);
+    if (!rev) continue;
+    const html = (await wp({ action: "parse", oldid: rev.revid, prop: "text", section: 0 })).parse.text;
+    const { paras, words } = leadParas(html);
+    if (words < 140) continue;
+    return {
+      title: page.title, region: "world", paragraphs: paras, words,
+      source: {
+        name: "Wikipedia", title: page.title, revid: rev.revid, revisedAt: rev.timestamp,
+        url: `https://en.wikipedia.org/w/index.php?title=${encodeURIComponent(page.title.replace(/ /g, "_"))}&oldid=${rev.revid}`,
+        license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      },
+    };
+  }
+  throw new Error("維基百科上現在沒有其他合適的新聞，晚點再試");
+}
+
+const hasWord = (text, w) => new RegExp(`(^|[^A-Za-z])${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![A-Za-z])`, "i").test(text);
+const usesWord = (ex, w, lemma) => hasWord(ex, w) || hasWord(ex, lemma) ||
+  new RegExp(`(^|[^a-z])${lemma.toLowerCase().replace(/e$/, "").slice(0, Math.max(3, lemma.length - 2)).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}[a-z]{0,4}(?![a-z])`).test(ex.toLowerCase());
+const parseAI = (raw) => JSON.parse(String(raw).replace(/^```(json)?|```$/g, "").trim());
+
+async function makeExtra() {
+  const story = await pickWikiStory();
+  const text = story.paragraphs.join("\n\n");
+  const flat = normSp(text);
+  const levels = NEAR[view.level] || ["B1"];
+  view.extraBusy = "挑生字中…"; paint();
+  const vraw = parseAI(await complete(`You are preparing a reading lesson for Taiwanese learners of English.
+News text (do NOT change it):
+<<<
+${text}
+>>>
+For EACH CEFR level ${levels.join(", ")}, choose about 6 words or short phrases FROM THIS TEXT that a learner at that level probably doesn't know yet (useful, not proper nouns or numbers).
+- "w": exactly as in the text; "lemma": dictionary form; "pos": n. v. adj. adv. prep. conj. or phr.
+- "zh": short Traditional Chinese meaning in this context (Taiwan usage), 12 characters or fewer
+- "ex": a NEW simple everyday example sentence (8–16 words) using the word in the same meaning, NOT about this news story; "exZh": its Traditional Chinese translation
+Return JSON: {${levels.map(l => `"${l}":[{"w":"","lemma":"","pos":"","zh":"","ex":"","exZh":""}]`).join(",")}}`,
+    { json: true, maxTokens: 2600, geminiJson: true, purpose: "lookup" }));
+  const vocab = {};
+  for (const lv of levels) {
+    vocab[lv] = (vraw[lv] || []).map(x => {
+      const w = normSp(x.w), lemma = normSp(x.lemma || x.w);
+      if (!w || !hasWord(flat, w)) return null;                       // 不在文章裡的字丟掉
+      let ex = normSp(x.ex), exZh = normSp(x.exZh);
+      if (!ex || !usesWord(ex, w, lemma) || flat.includes(ex)) { ex = ""; exZh = ""; }   // 例句沒用到這個字、或照抄原文：留空
+      return { w, lemma, pos: normSp(x.pos), zh: normSp(x.zh).slice(0, 16), ex, exZh };
+    }).filter(Boolean);
+  }
+
+  view.extraBusy = "出題中…"; paint();
+  let good = [];
+  for (let attempt = 0; attempt < 2 && good.length < 3; attempt++) {
+    const qraw = parseAI(await complete(`Write a 3-question multiple-choice reading test for this news text:
+<<<
+${text}
+>>>
+- Q1 main idea, Q2 a specific detail, Q3 an inference or a word's meaning in context.
+- Every correct answer MUST be supported by the text. 4 English options each, similar length, all plausible, wrong ones clearly wrong by the text.
+- "evidence": the exact sentence(s) from the text that prove the answer, copied character-for-character.
+- "why": one short sentence in Traditional Chinese (Taiwan usage).
+Return JSON: {"questions":[{"q":"","options":["","","",""],"answer":0,"evidence":"","why":""}]}`,
+      { json: true, maxTokens: 1800, geminiJson: true, purpose: "lookup" }));
+    const cand = (qraw.questions || []).filter(q => Array.isArray(q.options) && q.options.length === 4 &&
+      new Set(q.options.map(o => normSp(o).toLowerCase())).size === 4 && Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 4 &&
+      q.evidence && flat.includes(normSp(q.evidence)))                  // 依據的原句一定要在文章裡
+      .filter(q => !good.some(g => normSp(g.q).toLowerCase() === normSp(q.q).toLowerCase()));
+    if (!cand.length) continue;
+    // 不給答案再作答一次，對不上的題目不用
+    const chk = parseAI(await complete(`Answer each question using ONLY the text. Return JSON {"answers":[<option index 0-3 for each question, in order>]}.
+Text:
+<<<
+${text}
+>>>
+${cand.map((q, i) => `Q${i + 1}: ${q.q}\n${q.options.map((o, j) => `${j}. ${o}`).join("\n")}`).join("\n\n")}`,
+      { json: true, maxTokens: 200, geminiJson: true, purpose: "lookup" }));
+    cand.forEach((q, i) => {
+      if (good.length < 3 && chk.answers && chk.answers[i] === q.answer) {
+        good.push({ q: normSp(q.q), options: q.options.map(normSp), answer: q.answer, evidence: normSp(q.evidence), why: normSp(q.why) });
+      }
+    });
+  }
+  if (good.length < 2) throw new Error("題目沒有通過檢查，換一篇再試");
+  const a = { ...story, id: "x-" + Date.now(), date: todayTW(), vocab, questions: good, extra: true };
+  saveExtra(a);
+  return a;
 }
 
 /* ---------- AI 簡化版（使用者自己的金鑰） ---------- */
