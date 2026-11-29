@@ -104,12 +104,13 @@ function pickQuestion(card) {
    一輪複習
    ========================================================================= */
 
-export async function startSpeakReview(cards) {
+export async function startSpeakReview(cards, opts = {}) {
   if (!cards.length) return;
   stopSpeakReview(true);
   hooks.pauseAudio();
 
-  const round = cards.slice(0, ROUND_SIZE);
+  // 有選複習範圍就一次練完，不然一輪最多 ROUND_SIZE 個
+  const round = opts.all ? cards.slice() : cards.slice(0, ROUND_SIZE);
   S = { cards: round, idx: 0, attempt: 0, results: [], question: "", heard: "", phase: "loading" };
 
   paintLoading(round.length);

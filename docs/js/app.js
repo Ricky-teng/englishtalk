@@ -1509,9 +1509,9 @@ function setPracticeBanner(on) {
 
 /** 「繼續練習」按鈕（今天的複習做完之後） */
 function practiceButton(tag) {
-  const n = V.practicePool(tag, 20).length;
+  const n = V.practicePool(tag, tag ? Infinity : 20).length;
   if (!n) return null;
-  const b = el("button", "btn", `再隨機練 ${n} 個字`);
+  const b = el("button", "btn", tag ? `把這個範圍的 ${n} 個字再練一次` : `再隨機練 ${n} 個字`);
   b.addEventListener("click", () => startReviewRound());
   return b;
 }
@@ -1647,7 +1647,8 @@ function startReviewRound(override, forceMode) {
     R.queue = V.due(R.tag);
     // 到期的都複習完了 → 自動接「練習」：從所有單字隨機抽，作答不改變排程
     if (!R.queue.length) {
-      R.queue = V.practicePool(R.tag, 20);   // 上方會出現「練習模式」說明，不另外跳通知
+      // 有選範圍（某一課）就整個範圍都練；沒選就隨機抽 20 個
+      R.queue = V.practicePool(R.tag, R.tag ? Infinity : 20);   // 上方會出現「練習模式」說明，不另外跳通知
     }
   }
   R.idx = 0;
@@ -1658,8 +1659,10 @@ function startReviewRound(override, forceMode) {
   R.practice = mode !== "match" && R.queue.every(c => !V.isDue(c));
   setPracticeBanner(R.practice);
   $("page-review").classList.add("reviewing");   // 複習進行中收起上方控制列，手機上卡片才看得到
-  if (mode === "speak") { startSpeakReview(R.queue); return; }
-  if (mode !== "flip") { startQuiz(mode, R.queue); return; }
+  // 有選複習範圍：這個範圍一次練完，不切成一輪 15 題
+  const all = !!R.tag && !(Array.isArray(override) && override.length);
+  if (mode === "speak") { startSpeakReview(R.queue, { all }); return; }
+  if (mode !== "flip") { startQuiz(mode, R.queue, { all }); return; }
   R.flipActive = true;
   paintCard();
 }

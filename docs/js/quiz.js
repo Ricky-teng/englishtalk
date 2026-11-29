@@ -253,11 +253,14 @@ function buildItem(card, type) {
    一輪
    ========================================================================= */
 
-export function startQuiz(mode, cards) {
+/**
+ * @param {Object} opts  {all: true} 一次考完全部（使用者有選複習範圍時），不然一輪最多 ROUND 題
+ */
+export function startQuiz(mode, cards, opts = {}) {
   stopQuiz();
   if (!cards.length) return;
   if (mode === "match") return startMatch(cards);
-  const round = cards.slice(0, ROUND);
+  const round = opts.all ? cards.slice() : cards.slice(0, ROUND);
   S = { mode, queue: round.map(c => ({ card: c, retry: false })), idx: 0, results: [], item: null,
         answered: false, hints: 0, shownAt: 0, retried: new Set() };
   document.addEventListener("keydown", onKey);
