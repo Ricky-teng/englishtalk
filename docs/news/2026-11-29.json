@@ -1,0 +1,236 @@
+{
+ "title": "Riemann hypothesis",
+ "region": "world",
+ "paragraphs": [
+  "In mathematics, the Riemann hypothesis is the theorem that the Riemann zeta function has its zeros only at the negative even integers and at complex numbers with real part. First posed in 1859 by Bernhard Riemann, pure mathematicians considered the hypothesis to be one of the most important problems in the field. It is important in number theory because it implies bounds on the distribution of prime numbers. The name is also used for some closely related analogues such as the Riemann hypothesis for curves over finite fields, which was proved by André Weil around 1940.",
+  "The Riemann zeta function is a function whose argument may be any complex number other than 1, and whose values are also complex. It has zeros at the negative even integers, called trivial zeros, and all other zeros are nontrivial zeros. The Riemann hypothesis is concerned with the locations of these nontrivial zeros, and states that all the nontrivial zeros lie on the critical line, consisting of the complex numbers where is a real number and is the imaginary unit.",
+  "The implications of the hypothesis and its generalizations extend across mathematics. The standard hypothesis establishes essentially the tightest possible bound for the error of the logarithmic integral in estimating the number of primes less than a specific value. Some conditional proofs assume the truth of generalizations of the hypothesis, such as those for Goldbach's weak conjecture—before it was proved unconditionally—and for Artin's conjecture on primitive roots. The Riemann hypothesis makes up part of Hilbert's eighth problem and is one of the Millennium Prize Problems of the Clay Mathematics Institute. The problem attracted numerous attempted proofs.",
+  "In November 2026, mathematician Levent Alpöge announced a formal proof of the Riemann hypothesis and its generalization to Dirichlet L-functions, developed with the assistance of the artificial intelligence model Claude. The proof, formalized in the proof assistant software Lean, was accepted by the Lean Focused Research Organization and the Mathlib Initiative. A natural language proof has not been published as of 27 November 2026."
+ ],
+ "words": 335,
+ "source": {
+  "name": "Wikipedia",
+  "title": "Riemann hypothesis",
+  "revid": 1388473406,
+  "revisedAt": "2026-11-28T09:10:03Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Riemann_hypothesis&oldid=1388473406",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "vocab": {
+  "A2": [
+   {
+    "w": "considered",
+    "lemma": "consider",
+    "pos": "v.",
+    "zh": "認為；視為",
+    "ex": "Many students consider English to be a very useful language.",
+    "exZh": "許多學生認為英語是一門非常實用的語言。"
+   },
+   {
+    "w": "field",
+    "lemma": "field",
+    "pos": "n.",
+    "zh": "領域；專業",
+    "ex": "My sister wants to work in the medical field after graduation.",
+    "exZh": "我姊姊畢業後想在醫療領域工作。"
+   },
+   {
+    "w": "assistance",
+    "lemma": "assistance",
+    "pos": "n.",
+    "zh": "協助；幫助",
+    "ex": "The old lady needed assistance to carry her heavy grocery bags.",
+    "exZh": "那位老太太需要協助提她沉重的雜物袋。"
+   },
+   {
+    "w": "natural",
+    "lemma": "natural",
+    "pos": "adj.",
+    "zh": "自然的",
+    "ex": "It is natural to feel nervous before taking an important exam.",
+    "exZh": "在參加重要考試前感到緊張是很自然的。"
+   },
+   {
+    "w": "accepted",
+    "lemma": "accept",
+    "pos": "v.",
+    "zh": "接受；收下",
+    "ex": "The school accepted his application for the summer study program.",
+    "exZh": "學校接受了他暑期研習計畫的申請。"
+   }
+  ],
+  "B1": [
+   {
+    "w": "implies",
+    "lemma": "imply",
+    "pos": "v.",
+    "zh": "意指；暗指",
+    "ex": "His silence during the meeting implies that he agrees with us.",
+    "exZh": "他在會議中的沉默意味著他同意我們。"
+   },
+   {
+    "w": "attracted",
+    "lemma": "attract",
+    "pos": "v.",
+    "zh": "吸引",
+    "ex": "The new music festival attracted thousands of young people last weekend.",
+    "exZh": "這場新的音樂節在上週末吸引了數千名年輕人。"
+   },
+   {
+    "w": "announced",
+    "lemma": "announce",
+    "pos": "v.",
+    "zh": "宣布；公布",
+    "ex": "The company announced its plan to open three new stores next month.",
+    "exZh": "該公司宣布了下個月開設三家新店的計畫。"
+   },
+   {
+    "w": "published",
+    "lemma": "publish",
+    "pos": "v.",
+    "zh": "出版；發表",
+    "ex": "The writer published her second novel early last spring.",
+    "exZh": "這位作家在去年初春出版了她的第二本小說。"
+   },
+   {
+    "w": "formal",
+    "lemma": "formal",
+    "pos": "adj.",
+    "zh": "正式的",
+    "ex": "You should wear formal clothes when attending a job interview.",
+    "exZh": "參加求職面試時你應該穿著正式衣服。"
+   }
+  ],
+  "B2": [
+   {
+    "w": "implies",
+    "lemma": "imply",
+    "pos": "v.",
+    "zh": "意味著、暗示",
+    "ex": "Her quiet smile implies that she already knows the answer.",
+    "exZh": "她靜靜的微笑意味著她已經知道答案了。"
+   },
+   {
+    "w": "concerned with",
+    "lemma": "concerned with",
+    "pos": "phr.",
+    "zh": "與……有關、關心",
+    "ex": "This new project is mainly concerned with improving public transport safety.",
+    "exZh": "這個新計畫主要與改善大眾運輸安全有關。"
+   },
+   {
+    "w": "extend across",
+    "lemma": "extend across",
+    "pos": "phr.",
+    "zh": "延伸跨越",
+    "ex": "The thick dark clouds extend across the entire morning sky today.",
+    "exZh": "今天濃厚的烏雲延伸跨越了整個早晨的天空。"
+   },
+   {
+    "w": "estimating",
+    "lemma": "estimate",
+    "pos": "v.",
+    "zh": "估算、估計",
+    "ex": "They are currently estimating the total cost of repairing the old house.",
+    "exZh": "他們目前正在估算修理這棟舊房子的總費用。"
+   },
+   {
+    "w": "attracted",
+    "lemma": "attract",
+    "pos": "v.",
+    "zh": "吸引",
+    "ex": "The colorful street performance attracted a large crowd of young tourists.",
+    "exZh": "這場色彩繽紛的街頭表演吸引了大批年輕遊客。"
+   }
+  ],
+  "C1": [
+   {
+    "w": "hypothesis",
+    "lemma": "hypothesis",
+    "pos": "n.",
+    "zh": "假說、假設",
+    "ex": "Scientists designed a clever experiment to test their new working hypothesis.",
+    "exZh": "科學家設計了一個聰明的實驗來測試他們的新工作假說。"
+   },
+   {
+    "w": "analogues",
+    "lemma": "analogue",
+    "pos": "n.",
+    "zh": "相似物、對應物",
+    "ex": "The new digital system is a modern analogue of the old paper files.",
+    "exZh": "這個新數位系統是舊紙本檔案的現代對應物。"
+   },
+   {
+    "w": "implications",
+    "lemma": "implication",
+    "pos": "n.",
+    "zh": "可能引發的影響",
+    "ex": "We must carefully consider the financial implications of changing our business plan.",
+    "exZh": "我們必須仔細考慮改變商業計劃可能帶來的財務影響。"
+   },
+   {
+    "w": "conditional",
+    "lemma": "conditional",
+    "pos": "adj.",
+    "zh": "有條件的",
+    "ex": "The company made a conditional offer of employment dependent on background checks.",
+    "exZh": "該公司提出了有條件的錄用通知，取決於背景調查結果。"
+   },
+   {
+    "w": "attempted",
+    "lemma": "attempted",
+    "pos": "adj.",
+    "zh": "未遂的、試圖進行的",
+    "ex": "The guards quickly stopped an attempted break-in at the museum last night.",
+    "exZh": "警衛昨晚迅速阻止了一起企圖闖入博物館的事件。"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "type": "detail",
+   "q": "Why is the Riemann hypothesis considered important in number theory?",
+   "options": [
+    "It solves all the Millennium Prize Problems at the same time.",
+    "It provides precise bounds regarding how prime numbers are distributed.",
+    "It fully proves Artin's conjecture without needing any extra conditions.",
+    "It explains the exact mathematical properties of all negative odd numbers."
+   ],
+   "answer": 1,
+   "evidence": "It is important in number theory because it implies bounds on the distribution of prime numbers.",
+   "why": "根據文中第一段，黎曼猜想在數論中很重要是因為它給出了質數分佈的界限。"
+  },
+  {
+   "type": "inference",
+   "q": "What can be inferred about the proof announced by Levent Alpöge in November 2026?",
+   "options": [
+    "It has already been published in a standard English math textbook.",
+    "It was created entirely by artificial intelligence without human help.",
+    "It was verified using specialized computer code rather than human-readable text.",
+    "It was rejected by the Mathlib Initiative due to missing logic."
+   ],
+   "answer": 2,
+   "evidence": "The proof, formalized in the proof assistant software Lean, was accepted by the Lean Focused Research Organization and the Mathlib Initiative. A natural language proof has not been published as of 27 November 2026.",
+   "why": "文中提到該證明是在 Lean 證明助理軟體中形式化的，且尚未發表自然語言（人類語言）的版本，可推論它是透過電腦代碼形式進行驗證。"
+  },
+  {
+   "type": "detail",
+   "q": "Why is the Riemann hypothesis important to number theory?",
+   "options": [
+    "It solves all problems related to finite fields.",
+    "It replaces the logarithmic integral function entirely.",
+    "It provides limits on how prime numbers are distributed.",
+    "It proves Goldbach's weak conjecture automatically."
+   ],
+   "answer": 2,
+   "evidence": "It is important in number theory because it implies bounds on the distribution of prime numbers.",
+   "why": "內文明確指出它在數論中很重要，是因為它給出了質數分佈的界限。"
+  }
+ ],
+ "date": "2026-11-29",
+ "generatedBy": {
+  "vocabAndQuiz": "gemini-3.5-flash",
+  "text": "original Wikipedia text, unchanged"
+ }
+}
