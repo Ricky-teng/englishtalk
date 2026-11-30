@@ -1,0 +1,235 @@
+{
+ "title": "2026 New Zealand general election",
+ "region": "world",
+ "paragraphs": [
+  "The 2026 New Zealand general election was held on 7 November 2026 to determine the composition of the 55th Parliament of New Zealand. Voters elected 130 members to the House of Representatives under the mixed-member proportional (MMP) voting system, comprising 71 members elected from single-member electorates and 59 members elected from closed party lists to achieve proportionality. Ten overhang seats were added due to the National Party and Te Pāti Māori winning more electorate seats than they were entitled to under the party vote. The election was one of the closest in New Zealand history.",
+  "After the previous election, the centre-right National Party, led by prime minister Christopher Luxon, formed a right-wing coalition government with the ACT and New Zealand First parties. They sought re-election to a second term. The official Opposition to the government is the centre-left Labour Party, led by former prime minister Chris Hipkins. Other opposition parties are the left-wing Green Party and the indigenous rights-based Te Pāti Māori. This was the first election since 1990 in which the deadline for enrolments was neither the day of the election or the day before.",
+  "The tone of the campaign was largely negative, with National publishing a higher than typical number of attack ads, and a high amount of strategic voting. The coalition government had controversially made the deadline 13 days before election day through the Electoral Amendment Act 2025, which led to allegations of voter suppression. The Act also banned almost all prisoners from voting and allowed for larger anonymous political donations. Over three-quarters of all donations were to parties on the political right, and 73.5% were for the coalition. A campaign funded by the billionaire Mowbray family encouraged right-leaning voters to split their ballots to create a National Party overhang, which had never occurred in the history of MMP. The Māori Party likewise campaigned solely for the electoral vote to ensure an overhang on the left. On election day, preliminary results had the Labour Party ahead in the popular vote, but the coalition retaining with a two-seat majority, with an estimated 399,000 special votes to be counted."
+ ],
+ "words": 350,
+ "source": {
+  "name": "Wikipedia",
+  "title": "2026 New Zealand general election",
+  "revid": 1388697384,
+  "revisedAt": "2026-11-29T15:17:20Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=2026_New_Zealand_general_election&oldid=1388697384",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "vocab": {
+  "A2": [
+   {
+    "w": "held",
+    "lemma": "hold",
+    "pos": "v.",
+    "zh": "舉辦",
+    "ex": "The school will hold a concert next Friday evening.",
+    "exZh": "這間學校下週五晚上將舉辦音樂會。"
+   },
+   {
+    "w": "system",
+    "lemma": "system",
+    "pos": "n.",
+    "zh": "系統；制度",
+    "ex": "The new subway system makes traveling around the city very easy.",
+    "exZh": "新的地鐵系統讓在城市裡移動變得非常容易。"
+   },
+   {
+    "w": "negative",
+    "lemma": "negative",
+    "pos": "adj.",
+    "zh": "負面的",
+    "ex": "Try to stay positive and avoid negative thoughts during the exam.",
+    "exZh": "考試期間盡量保持積極，避免負面的想法。"
+   },
+   {
+    "w": "deadline",
+    "lemma": "deadline",
+    "pos": "n.",
+    "zh": "截止日期",
+    "ex": "We need to finish this report before the Friday deadline.",
+    "exZh": "我們需要在週五的截止日期前完成這份報告。"
+   },
+   {
+    "w": "results",
+    "lemma": "result",
+    "pos": "n.",
+    "zh": "結果",
+    "ex": "The teacher will post the test results on the door tomorrow.",
+    "exZh": "老師明天會把考試結果貼在門上。"
+   }
+  ],
+  "B1": [
+   {
+    "w": "composition",
+    "lemma": "composition",
+    "pos": "n.",
+    "zh": "組成；結構",
+    "ex": "Scientists are studying the chemical composition of the new rock sample.",
+    "exZh": "科學家正在研究這個新岩石樣本的化學成分。"
+   },
+   {
+    "w": "sought",
+    "lemma": "seek",
+    "pos": "v.",
+    "zh": "尋求；爭取",
+    "ex": "After losing his job, he sought help from a career center.",
+    "exZh": "失業後，他向就業中心尋求幫助。"
+   },
+   {
+    "w": "typical",
+    "lemma": "typical",
+    "pos": "adj.",
+    "zh": "典型的；常見的",
+    "ex": "A typical breakfast for him includes toast, eggs, and milk.",
+    "exZh": "對他來說，典型的早餐包括吐司、雞蛋和牛奶。"
+   },
+   {
+    "w": "controversially",
+    "lemma": "controversially",
+    "pos": "adv.",
+    "zh": "有爭議地",
+    "ex": "The judge controversially decided to cancel the final match yesterday.",
+    "exZh": "法官昨天做出有爭議的決定，取消了決賽。"
+   },
+   {
+    "w": "retaining",
+    "lemma": "retain",
+    "pos": "v.",
+    "zh": "保持；保留",
+    "ex": "The old castle managed to retain its original style for centuries.",
+    "exZh": "這座古老的城堡幾百年來成功保留了其原有的風格。"
+   }
+  ],
+  "B2": [
+   {
+    "w": "composition",
+    "lemma": "composition",
+    "pos": "n.",
+    "zh": "組成；成分",
+    "ex": "Scientists are studying the chemical composition of the water samples.",
+    "exZh": "科學家正在研究這些水樣的化學成分。"
+   },
+   {
+    "w": "deadline",
+    "lemma": "deadline",
+    "pos": "n.",
+    "zh": "截止日期",
+    "ex": "We must finish the final report before the deadline next Monday.",
+    "exZh": "我們必須在下週一的截止日期前完成最終報告。"
+   },
+   {
+    "w": "allegations",
+    "lemma": "allegation",
+    "pos": "n.",
+    "zh": "指控；聲稱",
+    "ex": "The police are looking into the serious allegations of cheating.",
+    "exZh": "警方正在調查關於作弊的嚴重指控。"
+   },
+   {
+    "w": "donations",
+    "lemma": "donation",
+    "pos": "n.",
+    "zh": "捐款；捐贈",
+    "ex": "The local charity received many generous donations from the community.",
+    "exZh": "當地慈善機構收到了來自社區的許多慷慨捐款。"
+   },
+   {
+    "w": "retaining",
+    "lemma": "retain",
+    "pos": "v.",
+    "zh": "保持；保留",
+    "ex": "This famous restaurant manages to retain its high quality over time.",
+    "exZh": "這間知名餐廳隨著時間推移仍能保持其高品質。"
+   }
+  ],
+  "C1": [
+   {
+    "w": "proportionality",
+    "lemma": "proportionality",
+    "pos": "n.",
+    "zh": "相稱；成比例",
+    "ex": "The judge considered the principle of proportionality when deciding the punishment.",
+    "exZh": "法官在決定懲罰時考慮了比例原則。"
+   },
+   {
+    "w": "indigenous",
+    "lemma": "indigenous",
+    "pos": "adj.",
+    "zh": "原住民的；土著的",
+    "ex": "They work hard to protect the culture of indigenous people.",
+    "exZh": "他們努力保護原住民的文化。"
+   },
+   {
+    "w": "enrolments",
+    "lemma": "enrolment",
+    "pos": "n.",
+    "zh": "註冊；登記",
+    "ex": "Student enrolments have increased significantly at the university this year.",
+    "exZh": "今年該大學的學生註冊人數顯著增加。"
+   },
+   {
+    "w": "suppression",
+    "lemma": "suppression",
+    "pos": "n.",
+    "zh": "壓制；打壓",
+    "ex": "The government faced strong criticism for the suppression of free speech.",
+    "exZh": "政府因打壓言論自由而面臨強烈批評。"
+   },
+   {
+    "w": "preliminary",
+    "lemma": "preliminary",
+    "pos": "adj.",
+    "zh": "初步的",
+    "ex": "The preliminary research findings look very promising for the future.",
+    "exZh": "初步研究結果看起來對未來很有希望。"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "type": "main",
+   "q": "What is the main topic of the text?",
+   "options": [
+    "The history of New Zealand's MMP voting system since 1990",
+    "The background, key issues, and initial results of the 2026 New Zealand election",
+    "A proposal to change how political donations are managed in New Zealand",
+    "The complete defeat of the incumbent right-wing government in New Zealand"
+   ],
+   "answer": 1,
+   "evidence": "The 2026 New Zealand general election was held on 7 November 2026 to determine the composition of the 55th Parliament of New Zealand.",
+   "why": "全文圍繞著 2026 年紐西蘭大選的背景、選制變革、競選爭議與初步結果進行整體報導。"
+  },
+  {
+   "type": "detail",
+   "q": "According to the Electoral Amendment Act 2025, what major change was made to voter enrollment?",
+   "options": [
+    "Voters were permitted to register on the actual day of the election.",
+    "The enrollment deadline was moved to nearly two weeks before election day.",
+    "Prisoners were granted full voting rights for the very first time.",
+    "All political donations had to remain completely public and disclosed."
+   ],
+   "answer": 1,
+   "evidence": "The coalition government had controversially made the deadline 13 days before election day through the Electoral Amendment Act 2025, which led to allegations of voter suppression.",
+   "why": "文章明確提到法案將選民登記截止日期改為投票日前的 13 天（即接近兩週）。"
+  },
+  {
+   "type": "inference",
+   "q": "Why did certain campaigns urge supporters to participate in 'strategic voting' to create overhang seats?",
+   "options": [
+    "To ensure that all political parties received equal financial donations",
+    "To maximize the total number of parliamentary seats for their political side",
+    "To prevent any political party from spending money on attack ads",
+    "To reduce the official voter turnout among right-leaning citizens"
+   ],
+   "answer": 1,
+   "evidence": "A campaign funded by the billionaire Mowbray family encouraged right-leaning voters to split their ballots to create a National Party overhang, which had never occurred in the history of MMP. The Māori Party likewise campaigned solely for the electoral vote to ensure an overhang on the left.",
+   "why": "兩陣營策略性配票創造超額席次（overhang），是為了替各自的政治陣營爭取最大化的國會席次優勢。"
+  }
+ ],
+ "date": "2026-11-30",
+ "generatedBy": {
+  "vocabAndQuiz": "gemini-3.5-flash",
+  "text": "original Wikipedia text, unchanged"
+ }
+}
