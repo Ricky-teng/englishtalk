@@ -1,0 +1,236 @@
+{
+ "title": "Michael Caine",
+ "region": "world",
+ "paragraphs": [
+  "Sir Michael Caine (born Maurice Joseph Micklewhite Jr.; 14 March 1933 – 1 December 2026) was an English actor. Known for his distinctive leading man roles, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture. His accolades include two Academy Awards, an Actor Award, two BAFTA Awards and three Golden Globe Awards as well as nominations for three Emmy Awards. Caine was honored with the BFI Fellowship in 1996 and the BAFTA Fellowship, and was knighted by Queen Elizabeth II in 2000.",
+  "A Korean War veteran, Caine made his breakthrough in the 1960s with starring roles in British films such as Zulu (1964), The Ipcress File (1965), The Italian Job (1969), and Battle of Britain (1969). During this time, he established a distinctive visual style wearing thick horn-rimmed glasses combined with sharp suits and cockney accent; he was recognised as an influential figure in 1960s men's fashion. He solidified his stardom with roles in Get Carter (1971), The Last Valley (1971), The Man Who Would Be King (1975), The Eagle Has Landed (1976), and A Bridge Too Far (1977).",
+  "Caine received two Academy Awards for Best Supporting Actor for playing a man engaged in an affair in Woody Allen's dramedy Hannah and Her Sisters (1986), and a caring obstetrician in Lasse Hallström's drama The Cider House Rules (1999). He was also Oscar-nominated for Best Actor for Alfie (1966), Sleuth (1972), Educating Rita (1983), and The Quiet American (2002). Other films include California Suite (1978), Dressed to Kill (1980), Mona Lisa (1986), Little Voice (1998), Quills (2000), Children of Men (2006), Harry Brown (2009), Kingsman: The Secret Service (2014) and Youth (2015).",
+  "Caine was also known for his later performance as Ebenezer Scrooge in The Muppet Christmas Carol (1992), and for his comedic roles in Dirty Rotten Scoundrels (1988), Miss Congeniality (2000), Austin Powers in Goldmember (2002), Secondhand Lions (2003), Bewitched (2005), and two films in the Now You See Me franchise (2013–2016). Caine portrayed Alfred Pennyworth in Christopher Nolan's The Dark Knight trilogy (2005–2012), and acted in five other Nolan films: The Prestige (2006), Inception (2010), Interstellar (2014), Dunkirk (2017), and Tenet (2020)."
+ ],
+ "words": 366,
+ "source": {
+  "name": "Wikipedia",
+  "title": "Michael Caine",
+  "revid": 1389579390,
+  "revisedAt": "2026-12-04T15:10:28Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Michael_Caine&oldid=1389579390",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "vocab": {
+  "A2": [
+   {
+    "w": "career",
+    "lemma": "career",
+    "pos": "n.",
+    "zh": "職業；事業",
+    "ex": "She wants to start a career in nursing after finishing high school.",
+    "exZh": "高中畢業後，她想開始從事護理事業。"
+   },
+   {
+    "w": "major",
+    "lemma": "major",
+    "pos": "adj.",
+    "zh": "主要的；重大的",
+    "ex": "Traffic is a major problem in this big city during peak hours.",
+    "exZh": "在尖峰時段，交通是這座大城市的主要問題。"
+   },
+   {
+    "w": "combined",
+    "lemma": "combine",
+    "pos": "v.",
+    "zh": "結合",
+    "ex": "The recipe combined fresh fruit with sweet honey for a great dessert.",
+    "exZh": "食譜將新鮮水果與甜蜂蜜結合，做出美味的甜點。"
+   },
+   {
+    "w": "fashion",
+    "lemma": "fashion",
+    "pos": "n.",
+    "zh": "時尚；流行潮流",
+    "ex": "My sister follows the latest fashion trends by reading popular magazines.",
+    "exZh": "我妹妹透過閱讀熱門雜誌來跟隨最新的時尚潮流。"
+   },
+   {
+    "w": "caring",
+    "lemma": "caring",
+    "pos": "adj.",
+    "zh": "體貼的；充滿關懷的",
+    "ex": "Our teacher is very caring and always helps students who have trouble.",
+    "exZh": "我們的老師非常體貼，總是幫助遇到困難的學生。"
+   }
+  ],
+  "B1": [
+   {
+    "w": "spanned",
+    "lemma": "span",
+    "pos": "v.",
+    "zh": "跨越（一段時間）",
+    "ex": "The old painter had a successful work life that spanned forty years.",
+    "exZh": "這位老畫家擁有一段跨越四十年的成功工作生涯。"
+   },
+   {
+    "w": "established",
+    "lemma": "establish",
+    "pos": "v.",
+    "zh": "建立；確立",
+    "ex": "The company established a good reputation by offering reliable services to clients.",
+    "exZh": "這間公司透過向客戶提供可靠的服務建立了良好的聲譽。"
+   },
+   {
+    "w": "influential",
+    "lemma": "influential",
+    "pos": "adj.",
+    "zh": "有影響力的",
+    "ex": "He is an influential speaker who can easily change people's minds.",
+    "exZh": "他是一位非常有影響力的演講者，能輕易改變人們的想法。"
+   },
+   {
+    "w": "affair",
+    "lemma": "affair",
+    "pos": "n.",
+    "zh": "外遇；婚外情",
+    "ex": "The marriage ended in divorce after one partner had a secret affair.",
+    "exZh": "在這對伴侶其中一方有了秘密外遇後，婚姻以離婚收場。"
+   },
+   {
+    "w": "portrayed",
+    "lemma": "portray",
+    "pos": "v.",
+    "zh": "飾演；描繪",
+    "ex": "The young writer portrayed the daily struggles of modern families very well.",
+    "exZh": "這位年輕作家非常出色地描繪了現代家庭的日常掙扎。"
+   }
+  ],
+  "B2": [
+   {
+    "w": "spanned",
+    "lemma": "span",
+    "pos": "v.",
+    "zh": "跨越；持續",
+    "ex": "Her impressive singing career spanned more than forty years.",
+    "exZh": "她令人印象深刻的歌唱生涯跨越了四十多年。"
+   },
+   {
+    "w": "accolades",
+    "lemma": "accolade",
+    "pos": "n.",
+    "zh": "榮譽；讚譽",
+    "ex": "The young chef received many accolades for her innovative dishes.",
+    "exZh": "這位年輕的主廚因其創新菜餚獲得了許多讚譽。"
+   },
+   {
+    "w": "breakthrough",
+    "lemma": "breakthrough",
+    "pos": "n.",
+    "zh": "重大突破",
+    "ex": "The scientists made a major breakthrough in cancer research last month.",
+    "exZh": "科學家們上個月在癌症研究方面取得了重大突破。"
+   },
+   {
+    "w": "distinctive",
+    "lemma": "distinctive",
+    "pos": "adj.",
+    "zh": "獨特的；有特色的",
+    "ex": "This coffee shop is famous for its distinctive smell of roasted beans.",
+    "exZh": "這家咖啡店以其烘焙咖啡豆的獨特香味而聞名。"
+   },
+   {
+    "w": "engaged in",
+    "lemma": "engage in",
+    "pos": "phr.",
+    "zh": "從事；參與",
+    "ex": "They were engaged in a lively conversation during lunch break.",
+    "exZh": "他們在午休時間進行了熱烈的交談。"
+   }
+  ],
+  "C1": [
+   {
+    "w": "knighted",
+    "lemma": "knight",
+    "pos": "v.",
+    "zh": "封為爵士",
+    "ex": "The famous scientist was knighted for his lifetime contributions to medicine.",
+    "exZh": "這位著名的科學家因其對醫學的終身貢獻而被封為爵士。"
+   },
+   {
+    "w": "veteran",
+    "lemma": "veteran",
+    "pos": "n.",
+    "zh": "退伍軍人；老兵",
+    "ex": "My grandfather is a war veteran who loves sharing historical stories.",
+    "exZh": "我的祖父是一位喜歡分享歷史故事的參戰老兵。"
+   },
+   {
+    "w": "solidified",
+    "lemma": "solidify",
+    "pos": "v.",
+    "zh": "鞏固；充實",
+    "ex": "Winning the final match solidified their position as the top team.",
+    "exZh": "贏得決賽鞏固了他們作為頂尖球隊的地位。"
+   },
+   {
+    "w": "stardom",
+    "lemma": "stardom",
+    "pos": "n.",
+    "zh": "明星地位；身分",
+    "ex": "She rose to international stardom after her hit song went viral.",
+    "exZh": "在熱門歌曲走紅後，她躍升為國際巨星。"
+   },
+   {
+    "w": "portrayed",
+    "lemma": "portray",
+    "pos": "v.",
+    "zh": "飾演；扮演",
+    "ex": "The actor skillfully portrayed a wise old teacher in the new play.",
+    "exZh": "這位演員在新劇中巧妙地飾演了一位明智的老教師。"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "type": "main",
+   "q": "What is the main topic of the text?",
+   "options": [
+    "The life and successful acting career of Sir Michael Caine",
+    "The influence of Sir Michael Caine on 1960s men's fashion",
+    "The historical films directed by Christopher Nolan",
+    "The award-winning films produced in the United Kingdom"
+   ],
+   "answer": 0,
+   "evidence": "Sir Michael Caine (born Maurice Joseph Micklewhite Jr.; 14 March 1933 – 1 December 2026) was an English actor. Known for his distinctive leading man roles, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture.",
+   "why": "全文主要在介紹英國演員米高·肯恩（Sir Michael Caine）的人生歷程及其長達九十年的成功演藝生涯。"
+  },
+  {
+   "type": "detail",
+   "q": "For which of the following films did Michael Caine win an Academy Award for Best Supporting Actor?",
+   "options": [
+    "The Cider House Rules",
+    "The Quiet American",
+    "Educating Rita",
+    "The Italian Job"
+   ],
+   "answer": 0,
+   "evidence": "Caine received two Academy Awards for Best Supporting Actor for playing a man engaged in an affair in Woody Allen's dramedy Hannah and Her Sisters (1986), and a caring obstetrician in Lasse Hallström's drama The Cider House Rules (1999).",
+   "why": "文章提及他憑藉《心塵往事》（The Cider House Rules）獲得奧斯卡最佳男配角獎。"
+  },
+  {
+   "type": "inference",
+   "q": "What can be inferred about Michael Caine's relationship with director Christopher Nolan?",
+   "options": [
+    "They only worked together on one single film project.",
+    "They collaborated frequently on multiple film projects.",
+    "They won two Academy Awards together as a team.",
+    "They started their film careers together in the 1960s."
+   ],
+   "answer": 1,
+   "evidence": "Caine portrayed Alfred Pennyworth in Christopher Nolan's The Dark Knight trilogy (2005–2012), and acted in five other Nolan films: The Prestige (2006), Inception (2010), Interstellar (2014), Dunkirk (2017), and Tenet (2020).",
+   "why": "從內文提及米高·肯恩參演了諾蘭的《黑暗騎士三部曲》及其他五部電影，可推論出兩人頻繁合作。"
+  }
+ ],
+ "date": "2026-12-05",
+ "generatedBy": {
+  "vocabAndQuiz": "gemini-3.5-flash",
+  "text": "original Wikipedia text, unchanged"
+ }
+}
