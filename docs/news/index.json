@@ -2,6 +2,13 @@
  "version": 1,
  "items": [
   {
+   "date": "2026-12-06",
+   "title": "Warren Buffett",
+   "region": "world",
+   "words": 369,
+   "file": "2026-12-06.json"
+  },
+  {
    "date": "2026-12-05",
    "title": "Michael Caine",
    "region": "world",

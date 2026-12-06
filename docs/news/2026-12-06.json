@@ -1,0 +1,236 @@
+{
+ "title": "Warren Buffett",
+ "region": "world",
+ "paragraphs": [
+  "Warren Edward Buffett (BUFF-it; August 30, 1930 – December 1, 2026) was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. As a result of his success, Buffett was dubbed \"the greatest investor of all time\". According to Forbes, Buffett's estimated net worth made him the richest person in the world for a year (US$62 billion in 2008, equivalent to US$92.7 billion in 2025) and the seventh-richest person in the world at the time of his death (US$157.5 billion in 2026).",
+  "Buffett was born in Omaha, Nebraska. The son of U.S. congressman and businessman Howard Buffett, he developed an interest in business and investing during his youth. He entered the Wharton School of the University of Pennsylvania in 1947 before graduating from the University of Nebraska in Lincoln at 20. He went on to graduate from Columbia Business School, where he molded his investment approach around the concept of value investing pioneered by Benjamin Graham. He attended New York Institute of Finance to focus on his economics background and soon pursued a business career.",
+  "He then began several business ventures and investment partnerships, including one with Graham. He created Buffett Partnership Ltd. in 1956 and his investment firm eventually acquired textile manufacturer Berkshire Hathaway, applying its name to a diversified holding company. Buffett emerged as the company's chairman and majority shareholder in 1970. In 1978, fellow investor and long-time business associate Charlie Munger joined Buffett as vice-chairman.",
+  "From 1970 to 2026, Buffett presided as the chairman and largest shareholder of Berkshire Hathaway, one of America's foremost holding companies and one of the world's leading corporate conglomerates. He was nicknamed the \"Oracle\" or \"Sage\" of Omaha by global media as a result of having accumulated a massive fortune derived from his business and investment success. Buffett adhered to the principles of value investing and frugality despite his wealth. Buffett met Chuck Feeney and pledged to give away 99 percent of his fortune to philanthropic causes; until 2026 his giving was primarily to the Gates Foundation. He founded the Giving Pledge in 2010, with Bill Gates and Melinda French Gates, whereby billionaires pledge to give away at least half of their fortunes."
+ ],
+ "words": 369,
+ "source": {
+  "name": "Wikipedia",
+  "title": "Warren Buffett",
+  "revid": 1389764676,
+  "revisedAt": "2026-12-05T14:52:20Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Warren_Buffett&oldid=1389764676",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "vocab": {
+  "A2": [
+   {
+    "w": "investor",
+    "lemma": "investor",
+    "pos": "n.",
+    "zh": "投資者",
+    "ex": "The young investor put his savings into a new software company.",
+    "exZh": "這位年輕的投資者將積蓄投入一家新的軟體公司。"
+   },
+   {
+    "w": "graduating",
+    "lemma": "graduate",
+    "pos": "v.",
+    "zh": "畢業",
+    "ex": "After graduating from high school, Lisa decided to study abroad.",
+    "exZh": "高中畢業後，麗莎決定出國留學。"
+   },
+   {
+    "w": "career",
+    "lemma": "career",
+    "pos": "n.",
+    "zh": "職業；事業",
+    "ex": "He spent most of his career working as a high school teacher.",
+    "exZh": "他職業生涯的大部分時間都擔任高中教師。"
+   },
+   {
+    "w": "principles",
+    "lemma": "principle",
+    "pos": "n.",
+    "zh": "原則",
+    "ex": "She always follows her personal principles when making big decisions.",
+    "exZh": "她在做重大決定時總是遵循自己的個人原則。"
+   },
+   {
+    "w": "pledged",
+    "lemma": "pledge",
+    "pos": "v.",
+    "zh": "承諾；誓言",
+    "ex": "The government pledged to spend more money on public healthcare.",
+    "exZh": "政府承諾將投入更多資金於公共醫療衛生。"
+   }
+  ],
+  "B1": [
+   {
+    "w": "estimated",
+    "lemma": "estimate",
+    "pos": "adj.",
+    "zh": "估計的",
+    "ex": "The estimated cost of repairing the old bridge is very high.",
+    "exZh": "修復這座老橋的估計費用非常高。"
+   },
+   {
+    "w": "concept",
+    "lemma": "concept",
+    "pos": "n.",
+    "zh": "概念",
+    "ex": "The teacher used simple pictures to explain the difficult math concept.",
+    "exZh": "老師用簡單的圖片來解釋這個難懂的數學概念。"
+   },
+   {
+    "w": "acquired",
+    "lemma": "acquire",
+    "pos": "v.",
+    "zh": "收購；獲得",
+    "ex": "The large supermarket chain recently acquired several smaller local stores.",
+    "exZh": "這家大型連鎖超市最近收購了幾家當地的便利商店。"
+   },
+   {
+    "w": "accumulated",
+    "lemma": "accumulate",
+    "pos": "v.",
+    "zh": "積攢；累積",
+    "ex": "Over the years, she accumulated a large collection of rare books.",
+    "exZh": "多年來，她收集了大量珍貴的稀有書籍。"
+   },
+   {
+    "w": "frugality",
+    "lemma": "frugality",
+    "pos": "n.",
+    "zh": "節儉",
+    "ex": "Thanks to his frugality, he was able to buy a house early.",
+    "exZh": "多虧了他的節儉，他才能提早買房。"
+   }
+  ],
+  "B2": [
+   {
+    "w": "philanthropist",
+    "lemma": "philanthropist",
+    "pos": "n.",
+    "zh": "慈善家",
+    "ex": "The wealthy businessman became a philanthropist and built many public schools.",
+    "exZh": "這位富有商人成為了一位慈善家，興建了許多公立學校。"
+   },
+   {
+    "w": "concept",
+    "lemma": "concept",
+    "pos": "n.",
+    "zh": "概念、觀念",
+    "ex": "She explained the basic concept of the new project to her team.",
+    "exZh": "她向團隊解釋了這個新專案的基本概念。"
+   },
+   {
+    "w": "ventures",
+    "lemma": "venture",
+    "pos": "n.",
+    "zh": "冒險事業、企業",
+    "ex": "He decided to invest some money in a new business venture.",
+    "exZh": "他決定投資一些資金在一項新的商業冒險事業上。"
+   },
+   {
+    "w": "acquired",
+    "lemma": "acquire",
+    "pos": "v.",
+    "zh": "收購、取得",
+    "ex": "The large company acquired a small local bakery last month.",
+    "exZh": "這間大公司在上個月收購了一家在地的小型麵包店。"
+   },
+   {
+    "w": "massive",
+    "lemma": "massive",
+    "pos": "adj.",
+    "zh": "巨大的",
+    "ex": "They spent years paying off a massive debt after their shop closed.",
+    "exZh": "他們的店面倒閉後，花了數年時間才還清龐大的債務。"
+   }
+  ],
+  "C1": [
+   {
+    "w": "conglomerate",
+    "lemma": "conglomerate",
+    "pos": "n.",
+    "zh": "企業集團",
+    "ex": "The global conglomerate owns several hotels, restaurants, and tech brands.",
+    "exZh": "這家跨國企業集團擁有數間飯店、餐廳以及科技品牌。"
+   },
+   {
+    "w": "molded",
+    "lemma": "mold",
+    "pos": "v.",
+    "zh": "塑造、形成",
+    "ex": "Her experiences as a child molded her strong and independent character.",
+    "exZh": "她童年的經歷塑造了她堅強且獨立的性格。"
+   },
+   {
+    "w": "diversified",
+    "lemma": "diversified",
+    "pos": "adj.",
+    "zh": "多元化的",
+    "ex": "Having a diversified portfolio helps reduce financial risk during market changes.",
+    "exZh": "擁有多元化的投資組合有助於在市場變動時降低財務風險。"
+   },
+   {
+    "w": "presided",
+    "lemma": "preside",
+    "pos": "v.",
+    "zh": "主持、擔任主席",
+    "ex": "The senior manager presided over the meeting to discuss next year's budget.",
+    "exZh": "這位資深經理主持了會議，討論明年的預算。"
+   },
+   {
+    "w": "frugality",
+    "lemma": "frugality",
+    "pos": "n.",
+    "zh": "節儉、樸素",
+    "ex": "His frugality allowed him to save enough money to buy a home.",
+    "exZh": "他的節儉讓他存夠了錢去買一間房子。"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "type": "main",
+   "q": "What is the main topic of the text?",
+   "options": [
+    "The life, business career, and philanthropic efforts of Warren Buffett",
+    "The history of the Wharton School and Columbia Business School",
+    "How Benjamin Graham invented the concept of value investing",
+    "The complete history of Berkshire Hathaway from 1970 to 2026"
+   ],
+   "answer": 0,
+   "evidence": "Warren Edward Buffett (BUFF-it; August 30, 1930 – December 1, 2026) was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway.",
+   "why": "全文主要介紹華倫·巴菲特（Warren Buffett）生平的投資成就、事業發展以及慈善貢獻。"
+  },
+  {
+   "type": "detail",
+   "q": "What concept heavily influenced Warren Buffett's investment strategy at Columbia Business School?",
+   "options": [
+    "The principles of textile manufacturing",
+    "The value investing approach developed by Benjamin Graham",
+    "The philanthropic model created by Chuck Feeney",
+    "The economic theories taught at the University of Pennsylvania"
+   ],
+   "answer": 1,
+   "evidence": "He went on to graduate from Columbia Business School, where he molded his investment approach around the concept of value investing pioneered by Benjamin Graham.",
+   "why": "文中明確提到巴菲特在哥倫比亞商學院學習時，圍繞著班傑明·葛拉漢創始的「價值投資」觀念塑造了他的投資方法。"
+  },
+  {
+   "type": "inference",
+   "q": "Based on the text, what can be inferred about Warren Buffett's lifestyle and attitude toward money?",
+   "options": [
+    "He spent most of his fortune on expensive luxury items.",
+    "He lived modestly and intended to donate the vast majority of his money.",
+    "He refused to work with other billionaires on charitable projects.",
+    "He kept all of his wealth for his family members instead of giving it away."
+   ],
+   "answer": 1,
+   "evidence": "Buffett adhered to the principles of value investing and frugality despite his wealth. Buffett met Chuck Feeney and pledged to give away 99 percent of his fortune to philanthropic causes; until 2026 his giving was primarily to the Gates Foundation.",
+   "why": "文章提及巴菲特即便富有仍堅持「簡樸（frugality）」原則，並承諾捐出99%的財產，可推論他生活簡單且打算捐出絕大部分財富。"
+  }
+ ],
+ "date": "2026-12-06",
+ "generatedBy": {
+  "vocabAndQuiz": "gemini-3.5-flash",
+  "text": "original Wikipedia text, unchanged"
+ }
+}
