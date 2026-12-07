@@ -1,0 +1,228 @@
+{
+ "title": "2019 Bougainvillean independence referendum",
+ "region": "world",
+ "paragraphs": [
+  "A non-binding independence referendum was held in Bougainville, an autonomous region of Papua New Guinea, between 23 November and 7 December 2019. The referendum question presented a choice between greater autonomy within Papua New Guinea and full independence; voters voted overwhelmingly (98.31% of valid votes) for independence.",
+  "The referendum was a result of a 2001 agreement between the government of Papua New Guinea and the Autonomous Bougainville Government that ended a civil war fought from 1988 to 1998. The vote was non-binding, and the government of Papua New Guinea had the final authority of decision on the political status of Bougainville. Observers said that the clear result would make it difficult for Papua New Guinea to ignore or delay the result, but that independence could take years to achieve.",
+  "In July 2021, an agreement was reached between the governments of Papua New Guinea and Bougainville, under which Bougainville would gain independence by 2027 pending ratification by Papua New Guinea's parliament. In July 2026, the Bougainville Independence Leaders Consultation Forum recommended 1 September 2030 as the target date for independence, though the Papua New Guinea parliament had yet to ratify the agreement.",
+  "On 2 December 2026, Papua New Guinea's parliament voted to reject the referendum. Prime Minister James Marape stated that the government did not see it as an end to independence aspirations, but instead offered a 15-year period of self-government before bringing the issue to parliament again. However, Bougainville's leaders stated that they will still make a unilateral declaration of independence in 2027."
+ ],
+ "words": 253,
+ "source": {
+  "name": "Wikipedia",
+  "title": "2019 Bougainvillean independence referendum",
+  "revid": 1389787052,
+  "revisedAt": "2026-12-05T18:12:12Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=2019_Bougainvillean_independence_referendum&oldid=1389787052",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "vocab": {
+  "A2": [
+   {
+    "w": "held",
+    "lemma": "hold",
+    "pos": "v.",
+    "zh": "舉辦",
+    "ex": "The school will hold a big party next Friday evening.",
+    "exZh": "學校將在下週五晚上舉辦一場大型派對。"
+   },
+   {
+    "w": "choice",
+    "lemma": "choice",
+    "pos": "n.",
+    "zh": "選擇",
+    "ex": "You have a choice between coffee and tea for breakfast.",
+    "exZh": "早餐你可以選擇喝咖啡或茶。"
+   },
+   {
+    "w": "result",
+    "lemma": "result",
+    "pos": "n.",
+    "zh": "結果",
+    "ex": "He was very happy with his exam results this morning.",
+    "exZh": "他今天早上對自己的考試結果感到非常開心。"
+   },
+   {
+    "w": "ignore",
+    "lemma": "ignore",
+    "pos": "v.",
+    "zh": "忽視；不理會",
+    "ex": "Please do not ignore the traffic lights when you cross the street.",
+    "exZh": "過馬路時請不要忽視交通號誌。"
+   },
+   {
+    "w": "reject",
+    "lemma": "reject",
+    "pos": "v.",
+    "zh": "拒絕",
+    "ex": "She decided to reject his offer to buy her old car.",
+    "exZh": "她決定拒絕他購買她舊車的提議。"
+   }
+  ],
+  "B1": [
+   {
+    "w": "agreement",
+    "lemma": "agreement",
+    "pos": "n.",
+    "zh": "協議；協定",
+    "ex": "The two companies signed a new business agreement yesterday.",
+    "exZh": "這兩家公司昨天簽署了一份新的商業協議。"
+   },
+   {
+    "w": "authority",
+    "lemma": "authority",
+    "pos": "n.",
+    "zh": "權力；職權",
+    "ex": "Only the principal has the authority to change the school rules.",
+    "exZh": "只有校長才有權力修改校規。"
+   },
+   {
+    "w": "achieve",
+    "lemma": "achieve",
+    "pos": "v.",
+    "zh": "達成；實現",
+    "ex": "If you work hard, you can achieve your goal easily.",
+    "exZh": "如果你努力工作，就能輕鬆實現目標。"
+   },
+   {
+    "w": "aspirations",
+    "lemma": "aspiration",
+    "pos": "n.",
+    "zh": "抱負；渴望",
+    "ex": "She has strong aspirations to become a successful doctor one day.",
+    "exZh": "她渴望有朝一日能成為一名成功的醫生。"
+   }
+  ],
+  "B2": [
+   {
+    "w": "autonomy",
+    "lemma": "autonomy",
+    "pos": "n.",
+    "zh": "自治權",
+    "ex": "The local school board has the autonomy to make its own decisions.",
+    "exZh": "地方學校委員會擁有自行做決定的自治權。"
+   },
+   {
+    "w": "overwhelmingly",
+    "lemma": "overwhelmingly",
+    "pos": "adv.",
+    "zh": "壓倒性地",
+    "ex": "Members of the club voted overwhelmingly to approve the new plan.",
+    "exZh": "俱樂部成員以壓倒性多數投票通過了新計劃。"
+   },
+   {
+    "w": "authority",
+    "lemma": "authority",
+    "pos": "n.",
+    "zh": "職權；決定權",
+    "ex": "Only the manager has the authority to sign these important documents.",
+    "exZh": "只有經理才有權力簽署這些重要文件。"
+   },
+   {
+    "w": "ignore",
+    "lemma": "ignore",
+    "pos": "v.",
+    "zh": "忽略；不予理會",
+    "ex": "You should not ignore the safety warnings printed on the box.",
+    "exZh": "你不應該忽略印在盒子上的安全警告。"
+   },
+   {
+    "w": "reject",
+    "lemma": "reject",
+    "pos": "v.",
+    "zh": "否決；拒絕",
+    "ex": "The committee decided to reject the proposal due to its high cost.",
+    "exZh": "委員會因成本過高而決定否決該提案。"
+   }
+  ],
+  "C1": [
+   {
+    "w": "referendum",
+    "lemma": "referendum",
+    "pos": "n.",
+    "zh": "公民投票",
+    "ex": "The city will hold a referendum next month to decide on the park.",
+    "exZh": "該市下個月將舉行公投來決定公園的去留。"
+   },
+   {
+    "w": "non-binding",
+    "lemma": "non-binding",
+    "pos": "adj.",
+    "zh": "無法律約束力的",
+    "ex": "The committee made a non-binding recommendation that the company could choose to ignore.",
+    "exZh": "委員會提出了一項無約束力的建議，公司可以選擇忽略。"
+   },
+   {
+    "w": "ratification",
+    "lemma": "ratification",
+    "pos": "n.",
+    "zh": "批准；認可",
+    "ex": "The new trade agreement is still waiting for official ratification by congress.",
+    "exZh": "新的貿易協定仍等待國會的正式批准。"
+   },
+   {
+    "w": "aspirations",
+    "lemma": "aspiration",
+    "pos": "n.",
+    "zh": "抱負；渴望",
+    "ex": "She works very hard to achieve her career aspirations in medicine.",
+    "exZh": "她非常努力工作以實現她在醫學領域的職業抱負。"
+   },
+   {
+    "w": "unilateral",
+    "lemma": "unilateral",
+    "pos": "adj.",
+    "zh": "單方面的",
+    "ex": "The boss made a unilateral decision to change the company working hours.",
+    "exZh": "老闆單方面做出了更改公司工作時間的決定。"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "type": "main",
+   "q": "What is the main topic of the text?",
+   "options": [
+    "The history of a decade-long civil war in Papua New Guinea",
+    "The process and ongoing disputes regarding Bougainville's independence",
+    "The economic benefits of Bougainville becoming an independent country",
+    "The election results of Prime Minister James Marape in Papua New Guinea"
+   ],
+   "answer": 1,
+   "evidence": "A non-binding independence referendum was held in Bougainville, an autonomous region of Papua New Guinea, between 23 November and 7 December 2019.",
+   "why": "全文主要討論布干維爾獨立公投的結果以及後續兩方政府對獨立進程的爭議與發展。"
+  },
+  {
+   "type": "detail",
+   "q": "What was the result of the parliament vote in Papua New Guinea in December 2026?",
+   "options": [
+    "They decided to reject the outcome of the independence referendum.",
+    "They approved immediate independence for Bougainville.",
+    "They agreed to grant Bougainville independence by September 2030.",
+    "They started another civil war with Bougainville's leaders."
+   ],
+   "answer": 0,
+   "evidence": "On 2 December 2026, Papua New Guinea's parliament voted to reject the referendum.",
+   "why": "文章明確提到巴布亞紐幾內亞國會於2026年12月2日投票否決了該公投案。"
+  },
+  {
+   "type": "inference",
+   "q": "What can be inferred about Bougainville's reaction to Papua New Guinea's 2026 decision?",
+   "options": [
+    "They plan to proceed with declaring independence in 2027 despite the rejection.",
+    "They decided to abandon their desire for independence completely.",
+    "They agreed to accept the offered 15-year period of self-government.",
+    "They requested another referendum to be held immediately."
+   ],
+   "answer": 0,
+   "evidence": "However, Bougainville's leaders stated that they will still make a unilateral declaration of independence in 2027.",
+   "why": "根據文中最後一句，布干維爾領導人表示即使國會否決，他們仍打算在2027年單方面宣布獨立。"
+  }
+ ],
+ "date": "2026-12-07",
+ "generatedBy": {
+  "vocabAndQuiz": "gemini-3.5-flash",
+  "text": "original Wikipedia text, unchanged"
+ }
+}
