@@ -1,0 +1,234 @@
+{
+ "title": "2026 Gambian presidential election",
+ "region": "world",
+ "paragraphs": [
+  "Presidential elections were held in The Gambia on 5 December 2026. Incumbent president Adama Barrow of the National People's Party was re-elected to a third term, receiving 39.25% of the vote and defeating six other candidates.",
+  "Campaigning primarily centered around addressing high unemployment, poor power infrastructure, and high cost-of-living that were prevalent in the Gambia throughout Barrow's second term. The main challengers to Barrow were UDP leader Ousainou Darboe and UNITE candidate Talib Ahmed Bensouda. Other independent candidates included Almameh Gibba, who campaigned for the return of former president Yahya Jammeh and the removal of ECOWAS forces within six months, along with former vice president Isatou Touray, the first woman in the Gambia who was included on the presidential ballot. Constitutional reform was also another topic of debate, with draft constitutions proposing to establish term limits on the presidency being rejected by lawmakers prior to the election. Recommendations brought forward to parliament by the Truth, Reconciliation and Reparations Commission surrounding Jammeh's presidency were also unenforced by the time of the election."
+ ],
+ "words": 171,
+ "source": {
+  "name": "Wikipedia",
+  "title": "2026 Gambian presidential election",
+  "revid": 1390287036,
+  "revisedAt": "2026-12-08T16:39:38Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=2026_Gambian_presidential_election&oldid=1390287036",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "vocab": {
+  "A2": [
+   {
+    "w": "term",
+    "lemma": "term",
+    "pos": "n.",
+    "zh": "任期",
+    "ex": "The mayor will complete his four-year term at the end of this month.",
+    "exZh": "市長將在本月底結束他四年的任期。"
+   },
+   {
+    "w": "unemployment",
+    "lemma": "unemployment",
+    "pos": "n.",
+    "zh": "失業",
+    "ex": "Many young people are finding it hard to get a job due to high unemployment.",
+    "exZh": "由於高失業率，許多年輕人發現很難找到工作。"
+   },
+   {
+    "w": "cost-of-living",
+    "lemma": "cost of living",
+    "pos": "n.",
+    "zh": "生活成本",
+    "ex": "The high cost-of-living makes it difficult for families to save money.",
+    "exZh": "昂貴的生活成本使得家庭難以存錢。"
+   },
+   {
+    "w": "topic",
+    "lemma": "topic",
+    "pos": "n.",
+    "zh": "話題",
+    "ex": "We spent an hour discussing the main topic of the upcoming meeting.",
+    "exZh": "我們花了一個小時討論即將召開的會議的主題。"
+   },
+   {
+    "w": "rejected",
+    "lemma": "reject",
+    "pos": "v.",
+    "zh": "拒絕；否決",
+    "ex": "The company rejected my job application because I lacked enough experience.",
+    "exZh": "公司拒絕了我的求職申請，因為我缺乏足夠的經驗。"
+   }
+  ],
+  "B1": [
+   {
+    "w": "Incumbent",
+    "lemma": "incumbent",
+    "pos": "adj.",
+    "zh": "現任的",
+    "ex": "The incumbent president hopes to win the vote again next week.",
+    "exZh": "現任總統希望下周能再次贏得選舉。"
+   },
+   {
+    "w": "infrastructure",
+    "lemma": "infrastructure",
+    "pos": "n.",
+    "zh": "基礎設施",
+    "ex": "The government plans to invest more money in building city infrastructure.",
+    "exZh": "政府計劃投入更多資金建設城市基礎設施。"
+   },
+   {
+    "w": "prevalent",
+    "lemma": "prevalent",
+    "pos": "adj.",
+    "zh": "普遍的",
+    "ex": "Colds are very prevalent among school children during the winter season.",
+    "exZh": "感冒在冬季的學童之間非常普遍。"
+   },
+   {
+    "w": "reform",
+    "lemma": "reform",
+    "pos": "n.",
+    "zh": "改革",
+    "ex": "The country needs educational reform to help students learn more effectively.",
+    "exZh": "這個國家需要教育改革來幫助學生更有效地學習。"
+   },
+   {
+    "w": "Recommendations",
+    "lemma": "recommendation",
+    "pos": "n.",
+    "zh": "建議",
+    "ex": "The doctor gave me several recommendations for improving my health.",
+    "exZh": "醫生給了我幾個改善健康的建議。"
+   }
+  ],
+  "B2": [
+   {
+    "w": "Incumbent",
+    "lemma": "incumbent",
+    "pos": "adj.",
+    "zh": "現任的",
+    "ex": "The incumbent mayor promises to build a new public library next year.",
+    "exZh": "現任市長承諾明年要興建一座新的市立圖書館。"
+   },
+   {
+    "w": "infrastructure",
+    "lemma": "infrastructure",
+    "pos": "n.",
+    "zh": "基礎設施",
+    "ex": "The government is spending millions to improve the city's transport infrastructure.",
+    "exZh": "政府正投入數百萬來改善這座城市的交通基礎設施。"
+   },
+   {
+    "w": "prevalent",
+    "lemma": "prevalent",
+    "pos": "adj.",
+    "zh": "普遍的",
+    "ex": "Flu is very prevalent during the cold winter months in this area.",
+    "exZh": "流感在這個地區寒冷的冬季月份非常普遍。"
+   },
+   {
+    "w": "reform",
+    "lemma": "reform",
+    "pos": "n.",
+    "zh": "改革",
+    "ex": "The school made several changes as part of its educational reform plan.",
+    "exZh": "作為教育改革計畫的一部分，這所學校做了幾項改變。"
+   },
+   {
+    "w": "prior to",
+    "lemma": "prior to",
+    "pos": "prep.",
+    "zh": "在……之前",
+    "ex": "Please complete all your assignments prior to the start of the meeting.",
+    "exZh": "請在會議開始前完成你所有的作業。"
+   }
+  ],
+  "C1": [
+   {
+    "w": "centered around",
+    "lemma": "center around",
+    "pos": "phr.",
+    "zh": "圍繞著",
+    "ex": "The discussion centered around how to reduce energy costs in the office.",
+    "exZh": "討論圍繞著如何降低辦公室的能源成本。"
+   },
+   {
+    "w": "ballot",
+    "lemma": "ballot",
+    "pos": "n.",
+    "zh": "選票",
+    "ex": "Voters dropped their secret ballot into the box at the local station.",
+    "exZh": "選民將他們無記名的選票投入當地投票站的箱子裡。"
+   },
+   {
+    "w": "draft",
+    "lemma": "draft",
+    "pos": "adj.",
+    "zh": "草案的",
+    "ex": "Our team prepared a draft proposal before presenting the final project.",
+    "exZh": "我們團隊在簡報最終專案之前準備了一份提案草案。"
+   },
+   {
+    "w": "brought forward",
+    "lemma": "bring forward",
+    "pos": "phr.",
+    "zh": "提出",
+    "ex": "She brought forward a great suggestion during the team planning meeting.",
+    "exZh": "她在團隊計畫會議中提出了一個極佳的建議。"
+   },
+   {
+    "w": "unenforced",
+    "lemma": "unenforced",
+    "pos": "adj.",
+    "zh": "未執行的",
+    "ex": "The old law remained unenforced for decades because nobody paid attention.",
+    "exZh": "這條舊法律數十年來都沒有執行，因為根本沒人在意。"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "type": "main",
+   "q": "What is the main topic of the text?",
+   "options": [
+    "The background and results of the 2026 Gambian presidential election.",
+    "The economic problems and high unemployment rate in The Gambia.",
+    "The complete removal of ECOWAS peacekeeping forces from The Gambia.",
+    "The successful adoption of new constitutional term limits for presidents."
+   ],
+   "answer": 0,
+   "evidence": "Presidential elections were held in The Gambia on 5 December 2026. Incumbent president Adama Barrow of the National People's Party was re-elected to a third term, receiving 39.25% of the vote and defeating six other candidates.",
+   "why": "全文主要介紹 2026 年甘比亞總統大選的背景、競選議題與選舉結果。"
+  },
+  {
+   "type": "detail",
+   "q": "What was unique about candidate Isatou Touray in this election?",
+   "options": [
+    "She was the first female candidate ever listed on a Gambian presidential ballot.",
+    "She represented the party that called for Yahya Jammeh's immediate return.",
+    "She successfully passed the new constitutional draft on presidential term limits.",
+    "She won the election by receiving more than fifty percent of the total votes."
+   ],
+   "answer": 0,
+   "evidence": "along with former vice president Isatou Touray, the first woman in the Gambia who was included on the presidential ballot.",
+   "why": "文章提到 Isatou Touray 是甘比亞首位被列入總統選票的女性。"
+  },
+  {
+   "type": "inference",
+   "q": "What can be inferred about constitutional reform regarding presidential term limits before the election?",
+   "options": [
+    "It was rejected by legislators, so term limits were not introduced.",
+    "It was fully supported and enacted by all parliament members.",
+    "It was proposed by candidate Almameh Gibba to remove ECOWAS forces.",
+    "It successfully prevented Adama Barrow from running for a third term."
+   ],
+   "answer": 0,
+   "evidence": "Constitutional reform was also another topic of debate, with draft constitutions proposing to establish term limits on the presidency being rejected by lawmakers prior to the election.",
+   "why": "根據文中「立法者在選前否決了限制總統任期的憲法草案」，可推論該改革並未成功通過。"
+  }
+ ],
+ "date": "2026-12-09",
+ "generatedBy": {
+  "vocabAndQuiz": "gemini-3.5-flash",
+  "text": "original Wikipedia text, unchanged"
+ }
+}
