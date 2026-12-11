@@ -1,0 +1,236 @@
+{
+ "title": "Gadi Eisenkot",
+ "region": "world",
+ "paragraphs": [
+  "Gadi Eisenkot (born 19 May 1960) is an Israeli politician and former military officer who has served as Prime Minister of Israel since December 2026 and as Yashar's leader since its foundation in September 2025. From 2023 to 2024, he served as a minister without portfolio in Israel's unity government. As a military officer, he served as the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019.",
+  "Eisenkot, who grew up in Eilat, pursued maritime studies and later served in the IDF's Golani Brigade. He holds a B.A. in history from Tel Aviv University and a post-graduate degree in political science from Haifa University. Married with five children, he resides in Herzliya. One of his sons, Gal, was killed in action during the Gaza war. Eisenkot has held various leadership roles in the Golani Brigade and other IDF divisions. He served as Prime Minister Ehud Barak's military secretary and later as the IDF's chief of staff. During his tenure as chief of staff, Eisenkot focused on strengthening IDF ground forces and implementing the \"Gideon\" multiyear plan, which emphasized force buildup.",
+  "Eisenkot advocates for a state rooted in national-Jewish values but with equal rights for all citizens. He opposes a two-state solution with Palestinians, prioritizing the Jordan Valley and settlement blocs, and advocates a long-term ceasefire and demilitarization in the Gaza Strip. Eisenkot has emphasized the need for a robust security policy and internal unity in Israel, viewing domestic polarization as a significant threat. He advocates for reforms to strengthen the separation of powers in the Israeli government. In December 2026, he reached a coalition agreement with United Torah Judaism to form a government after agreeing to pursue military service exemptions for full-time Torah students.",
+  "Eisenkot was the main challenger to incumbent prime minister Benjamin Netanyahu during the 2026 Israeli legislative election, where his bloc won 48 seats in the Knesset, and has since expanded to 54 with a coalition deal with United Torah Judaism. He was tasked with creating the thirty-eighth government of Israel after receiving 67 mandates when the Arab-led parties Ra'am and Joint List agreed to join his bloc in voting for him. His government was approved during a vote of confidence in the Knesset on 10 December."
+ ],
+ "words": 375,
+ "source": {
+  "name": "Wikipedia",
+  "title": "Gadi Eisenkot",
+  "revid": 1390784087,
+  "revisedAt": "2026-12-10T23:11:24Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Gadi_Eisenkot&oldid=1390784087",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "vocab": {
+  "A2": [
+   {
+    "w": "military",
+    "lemma": "military",
+    "pos": "adj.",
+    "zh": "軍事的",
+    "ex": "The young man decided to join the military service after finishing college.",
+    "exZh": "這名年輕人在大學畢業後決定服兵役。"
+   },
+   {
+    "w": "pursued",
+    "lemma": "pursue",
+    "pos": "v.",
+    "zh": "追求；進修",
+    "ex": "She moved to London to pursue her dream of studying art.",
+    "exZh": "她搬到倫敦去追求學習藝術的夢想。"
+   },
+   {
+    "w": "focused on",
+    "lemma": "focus on",
+    "pos": "phr.",
+    "zh": "專注於",
+    "ex": "Students should focus on their studies before taking on part-time jobs.",
+    "exZh": "學生在打工前應該先專注於學業。"
+   },
+   {
+    "w": "internal",
+    "lemma": "internal",
+    "pos": "adj.",
+    "zh": "內部的",
+    "ex": "The company created a new app for internal communication among workers.",
+    "exZh": "這間公司開發了一款新應用程式供員工內部溝通。"
+   },
+   {
+    "w": "agreed",
+    "lemma": "agree",
+    "pos": "v.",
+    "zh": "同意",
+    "ex": "My parents finally agreed to let me get a small dog.",
+    "exZh": "我父母終於同意讓我養一隻小狗。"
+   }
+  ],
+  "B1": [
+   {
+    "w": "tenure",
+    "lemma": "tenure",
+    "pos": "n.",
+    "zh": "任期",
+    "ex": "During his tenure as principal, the school built a new library.",
+    "exZh": "在他擔任校長任期內，學校興建了一座新圖書館。"
+   },
+   {
+    "w": "advocates",
+    "lemma": "advocate",
+    "pos": "v.",
+    "zh": "提倡；主張",
+    "ex": "The teacher advocates using real conversations to learn a foreign language.",
+    "exZh": "這位老師提倡使用真實對話來學習外語。"
+   },
+   {
+    "w": "threat",
+    "lemma": "threat",
+    "pos": "n.",
+    "zh": "威脅",
+    "ex": "Heavy rain and strong winds pose a severe threat to coastal villages.",
+    "exZh": "大雨和強風對沿海村莊構成了嚴重威脅。"
+   },
+   {
+    "w": "reforms",
+    "lemma": "reform",
+    "pos": "n.",
+    "zh": "改革",
+    "ex": "The city government announced several tax reforms to help low-income families.",
+    "exZh": "市政府宣布了幾項稅務改革方案，以協助低收入家庭。"
+   },
+   {
+    "w": "exemptions",
+    "lemma": "exemption",
+    "pos": "n.",
+    "zh": "豁免；免除",
+    "ex": "Some small business owners can apply for tax exemptions this year.",
+    "exZh": "部分小企業主今年可以申請稅收豁免。"
+   }
+  ],
+  "B2": [
+   {
+    "w": "pursued",
+    "lemma": "pursue",
+    "pos": "v.",
+    "zh": "追求；從事",
+    "ex": "She decided to pursue a degree in computer science after high school.",
+    "exZh": "她決定在高中畢業後攻讀電腦科學學位。"
+   },
+   {
+    "w": "implementing",
+    "lemma": "implement",
+    "pos": "v.",
+    "zh": "實施；執行",
+    "ex": "The company is implementing a new policy to reduce plastic waste.",
+    "exZh": "這間公司正在實施減少塑膠廢棄物的新政策。"
+   },
+   {
+    "w": "prioritizing",
+    "lemma": "prioritize",
+    "pos": "v.",
+    "zh": "優先考慮",
+    "ex": "You should focus on prioritizing your health above work responsibilities.",
+    "exZh": "你應該優先考慮自己的健康，而不是工作職責。"
+   },
+   {
+    "w": "robust",
+    "lemma": "robust",
+    "pos": "adj.",
+    "zh": "強健的；穩固的",
+    "ex": "The system needs a robust security mechanism to protect user data.",
+    "exZh": "該系統需要一個穩固的安全機制來保護使用者資料。"
+   },
+   {
+    "w": "tasked",
+    "lemma": "task",
+    "pos": "v.",
+    "zh": "賦予任務",
+    "ex": "The team was tasked with organizing the annual charity dinner.",
+    "exZh": "團隊被賦予籌辦年度慈善晚宴的任務。"
+   }
+  ],
+  "C1": [
+   {
+    "w": "tenure",
+    "lemma": "tenure",
+    "pos": "n.",
+    "zh": "任期",
+    "ex": "During his tenure as manager, the business grew significantly in size.",
+    "exZh": "在他擔任經理的任期內，業務規模大幅成長。"
+   },
+   {
+    "w": "demilitarization",
+    "lemma": "demilitarization",
+    "pos": "n.",
+    "zh": "非軍事化",
+    "ex": "Both nations agreed to the demilitarization of the border zone.",
+    "exZh": "兩國都同意邊界區域實施非軍事化。"
+   },
+   {
+    "w": "polarization",
+    "lemma": "polarization",
+    "pos": "n.",
+    "zh": "極化；兩極分化",
+    "ex": "Social media can sometimes increase political polarization among users.",
+    "exZh": "社群媒體有時會加劇使用者之間的政治極化。"
+   },
+   {
+    "w": "exemptions",
+    "lemma": "exemption",
+    "pos": "n.",
+    "zh": "免除；豁免",
+    "ex": "Some local businesses were granted tax exemptions by the government.",
+    "exZh": "一些在地企業獲得了政府給予的免稅待遇。"
+   },
+   {
+    "w": "incumbent",
+    "lemma": "incumbent",
+    "pos": "adj.",
+    "zh": "現任的",
+    "ex": "The incumbent mayor defeated the newcomer in a very close election.",
+    "exZh": "現任市長在一場非常接近的選舉中擊敗了新人。"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "type": "main",
+   "q": "What is the main topic of the text?",
+   "options": [
+    "The political career and background of Gadi Eisenkot",
+    "The complete history of the Israel Defense Forces",
+    "The detailed history of the Gaza war and its casualties",
+    "The electoral strategies of the United Torah Judaism party"
+   ],
+   "answer": 0,
+   "evidence": "Gadi Eisenkot (born 19 May 1960) is an Israeli politician and former military officer who has served as Prime Minister of Israel since December 2026 and as Yashar's leader since its foundation in September 2025.",
+   "why": "全文主要在介紹加迪·埃森科特（Gadi Eisenkot）的背景、軍事經歷以及政治生涯。"
+  },
+  {
+   "type": "detail",
+   "q": "According to the text, what did Eisenkot focus on while serving as the IDF's chief of staff?",
+   "options": [
+    "Creating maritime study programs for all soldiers",
+    "Promoting equal rights for full-time Torah students",
+    "Enhancing ground forces and carrying out the Gideon plan",
+    "Forming political alliances with Arab-led parties"
+   ],
+   "answer": 2,
+   "evidence": "During his tenure as chief of staff, Eisenkot focused on strengthening IDF ground forces and implementing the \"Gideon\" multiyear plan, which emphasized force buildup.",
+   "why": "文章明確提到他在擔任參謀長期間，重點在於加強以色列國防軍的地面部隊並執行「基甸」多年期計畫。"
+  },
+  {
+   "type": "inference",
+   "q": "What can be inferred from the text about Eisenkot's views on Israel's society?",
+   "options": [
+    "He believes domestic division poses a major danger to the country.",
+    "He supports creating a Palestinian state right next to Israel.",
+    "He wants to remove the separation of powers in the government.",
+    "He opposes granting equal rights to all Israeli citizens."
+   ],
+   "answer": 0,
+   "evidence": "Eisenkot has emphasized the need for a robust security policy and internal unity in Israel, viewing domestic polarization as a significant threat.",
+   "why": "文中提到他將「國內極化（對立）」視為重大威脅，由此可推論他認為國內分歧對國家構成嚴重危險。"
+  }
+ ],
+ "date": "2026-12-11",
+ "generatedBy": {
+  "vocabAndQuiz": "gemini-3.5-flash",
+  "text": "original Wikipedia text, unchanged"
+ }
+}
