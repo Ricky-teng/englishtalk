@@ -2,6 +2,13 @@
  "version": 1,
  "items": [
   {
+   "date": "2026-12-12",
+   "title": "2001 Mars Odyssey",
+   "region": "world",
+   "words": 320,
+   "file": "2026-12-12.json"
+  },
+  {
    "date": "2026-12-11",
    "title": "Gadi Eisenkot",
    "region": "world",

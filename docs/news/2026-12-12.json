@@ -1,0 +1,236 @@
+{
+ "title": "2001 Mars Odyssey",
+ "region": "world",
+ "paragraphs": [
+  "2001 Mars Odyssey is an inactive robotic spacecraft orbiting the planet Mars. The project was developed by NASA, and contracted out to Lockheed Martin, with an expected cost for the entire mission of US$297 million. Its mission was to use spectrometers and a thermal imager to detect evidence of past or present water and ice, as well as study the planet's geology and radiation environment. The data Odyssey obtained is intended to help answer the question of whether life once existed on Mars and create a risk-assessment of the radiation that future astronauts on Mars might experience. It also acted as a relay for communications between the Curiosity rover, and previously the Mars Exploration Rovers and Phoenix lander, to Earth. The mission was named as a tribute to Arthur C. Clarke, evoking the name of his and Stanley Kubrick's 1968 film 2001: A Space Odyssey.",
+  "Odyssey was launched April 7, 2001, on a Delta II rocket from Cape Canaveral Air Force Station, and reached Mars orbit on October 24, 2001, at 02:30 UTC (October 23, 19:30 PDT, 22:30 EDT). It currently holds the record for the longest-surviving spacecraft in orbit around a planet other than Earth, ahead of the Pioneer Venus Orbiter (served 14 years) and the Mars Express (serving over 20 years), at 25 years, 1 month and 13 days.",
+  "On May 28, 2002 (sol 210), NASA reported that Odyssey's GRS instrument had detected large amounts of hydrogen, a sign that there must be ice lying within a meter of the planet's surface, and proceeded to map the distribution of water below the shallow surface. The orbiter also discovered vast deposits of bulk water ice near the surface of equatorial regions.",
+  "Following a loss of a reaction wheel on November 4, 2026, Mars Odyssey was maintaining orientation with just hydrazine thrusters. NASA ended the mission on December 7, 2026, after determining the orbiter had no more hydrazine monopropellant remaining."
+ ],
+ "words": 320,
+ "source": {
+  "name": "Wikipedia",
+  "title": "2001 Mars Odyssey",
+  "revid": 1391022246,
+  "revisedAt": "2026-12-11T23:15:49Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=2001_Mars_Odyssey&oldid=1391022246",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "vocab": {
+  "A2": [
+   {
+    "w": "entire",
+    "lemma": "entire",
+    "pos": "adj.",
+    "zh": "整個的",
+    "ex": "He spent the entire morning cleaning his bedroom.",
+    "exZh": "他花了整個早上清理他的臥室。"
+   },
+   {
+    "w": "expected",
+    "lemma": "expect",
+    "pos": "adj.",
+    "zh": "預期的",
+    "ex": "The train arrived at its expected time this morning.",
+    "exZh": "火車今天早上在預期的時間抵達了。"
+   },
+   {
+    "w": "evidence",
+    "lemma": "evidence",
+    "pos": "n.",
+    "zh": "證據",
+    "ex": "The police found clear evidence to solve the case.",
+    "exZh": "警方找到了清楚的證據來破案。"
+   },
+   {
+    "w": "future",
+    "lemma": "future",
+    "pos": "adj.",
+    "zh": "未來的",
+    "ex": "She hopes her future job allows her to travel around.",
+    "exZh": "她希望她未來的工作能讓她到處旅行。"
+   },
+   {
+    "w": "holds",
+    "lemma": "hold",
+    "pos": "v.",
+    "zh": "保持；擁有",
+    "ex": "Our local team holds the record for most wins this year.",
+    "exZh": "我們在地隊伍保持著今年最多勝的紀錄。"
+   }
+  ],
+  "B1": [
+   {
+    "w": "inactive",
+    "lemma": "inactive",
+    "pos": "adj.",
+    "zh": "不活躍的",
+    "ex": "This bank account has been inactive for several years.",
+    "exZh": "這個銀行帳戶已經好幾年沒有使用了。"
+   },
+   {
+    "w": "intended",
+    "lemma": "intend",
+    "pos": "adj.",
+    "zh": "預期的",
+    "ex": "This course is intended for students who want to learn basic art.",
+    "exZh": "這門課程是專門設計給想學基礎藝術的學生。"
+   },
+   {
+    "w": "experience",
+    "lemma": "experience",
+    "pos": "v.",
+    "zh": "經歷",
+    "ex": "Many people experience stress when starting a new job.",
+    "exZh": "許多人在開始新工作時會經歷壓力。"
+   },
+   {
+    "w": "distribution",
+    "lemma": "distribution",
+    "pos": "n.",
+    "zh": "分佈",
+    "ex": "They studied the distribution of trees in the forest.",
+    "exZh": "他們研究了這片森林裡樹木的分佈情況。"
+   },
+   {
+    "w": "determining",
+    "lemma": "determine",
+    "pos": "v.",
+    "zh": "判定；確定",
+    "ex": "The test results will help in determining the best treatment plan.",
+    "exZh": "檢驗結果將有助於確定最佳治療方案。"
+   }
+  ],
+  "B2": [
+   {
+    "w": "inactive",
+    "lemma": "inactive",
+    "pos": "adj.",
+    "zh": "不活躍的；停用的",
+    "ex": "The gym membership became inactive because she had not used it for months.",
+    "exZh": "這個健身房會籍因為她幾個月沒使用而失效了。"
+   },
+   {
+    "w": "contracted out",
+    "lemma": "contract out",
+    "pos": "phr.",
+    "zh": "外包",
+    "ex": "The city council contracted out the trash collection service to a private company.",
+    "exZh": "市議會把垃圾收集服務外包給一家私人公司。"
+   },
+   {
+    "w": "evidence",
+    "lemma": "evidence",
+    "pos": "n.",
+    "zh": "證據",
+    "ex": "Police gathered enough evidence to prove that the man was innocent.",
+    "exZh": "警方收集了足夠的證據來證明那名男子的清白。"
+   },
+   {
+    "w": "intended",
+    "lemma": "intend",
+    "pos": "v.",
+    "zh": "預期；旨在",
+    "ex": "This new course is intended to help students improve their speaking skills.",
+    "exZh": "這門新課程旨在幫助學生提升口說能力。"
+   },
+   {
+    "w": "evoking",
+    "lemma": "evoke",
+    "pos": "v.",
+    "zh": "喚起；引起",
+    "ex": "The old photograph was responsible for evoking fond memories of his childhood.",
+    "exZh": "這張老照片喚起了他對童年的美好回憶。"
+   }
+  ],
+  "C1": [
+   {
+    "w": "risk-assessment",
+    "lemma": "risk assessment",
+    "pos": "n.",
+    "zh": "風險評估",
+    "ex": "Before starting the building construction, engineers carried out a detailed risk-assessment.",
+    "exZh": "在開始建造房屋之前，工程師進行了詳細的風險評估。"
+   },
+   {
+    "w": "relay",
+    "lemma": "relay",
+    "pos": "n.",
+    "zh": "中繼站；轉播",
+    "ex": "The satellite acts as a relay, sending television signals across the globe.",
+    "exZh": "這顆衛星充當中繼站，將電視訊號傳送到全球。"
+   },
+   {
+    "w": "tribute",
+    "lemma": "tribute",
+    "pos": "n.",
+    "zh": "致敬",
+    "ex": "The concert was organized as a loving tribute to the famous musician.",
+    "exZh": "這場音樂會是為了向那位著名的音樂家致敬而舉辦的。"
+   },
+   {
+    "w": "distribution",
+    "lemma": "distribution",
+    "pos": "n.",
+    "zh": "分布；分佈狀況",
+    "ex": "The report analyzes the geographic distribution of rare plant species across Europe.",
+    "exZh": "這份報告分析了稀有植物物種在全歐洲的地理分布。"
+   },
+   {
+    "w": "orientation",
+    "lemma": "orientation",
+    "pos": "n.",
+    "zh": "方向；姿態",
+    "ex": "The map helps hikers quickly determine the correct orientation in the forest.",
+    "exZh": "這張地圖幫助登山客快速確定在森林中的正確方向。"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "type": "main",
+   "q": "What is the main topic of the text?",
+   "options": [
+    "The complete history, objectives, and conclusion of the 2001 Mars Odyssey mission.",
+    "The life story of Arthur C. Clarke and his influence on modern space travel.",
+    "A comparison between the different rovers currently operating on the surface of Mars.",
+    "The financial costs and challenges of developing space thrusters for NASA."
+   ],
+   "answer": 0,
+   "evidence": "2001 Mars Odyssey is an inactive robotic spacecraft orbiting the planet Mars.",
+   "why": "全文介紹了 2001 Mars Odyssey 太空船的任務目標、歷史紀錄、重要發現以及任務結束的過程。"
+  },
+  {
+   "type": "detail",
+   "q": "Which of the following achievements is true about the 2001 Mars Odyssey?",
+   "options": [
+    "It was the first spacecraft to land a human astronaut safely on Mars.",
+    "It cost over one billion US dollars to complete its entire mission.",
+    "It discovered indications of ice beneath the shallow surface of Mars.",
+    "It operated successfully without using any hydrazine propellant."
+   ],
+   "answer": 2,
+   "evidence": "On May 28, 2002 (sol 210), NASA reported that Odyssey's GRS instrument had detected large amounts of hydrogen, a sign that there must be ice lying within a meter of the planet's surface, and proceeded to map the distribution of water below the shallow surface.",
+   "why": "文章提到 Odyssey 探測到了大量氫氣，這表明地表一公尺內存在著冰。"
+  },
+  {
+   "type": "inference",
+   "q": "Why did NASA decide to bring the 2001 Mars Odyssey mission to an end in December 2026?",
+   "options": [
+    "The spacecraft was destroyed after colliding with the Curiosity rover.",
+    "The orbiter completely ran out of the fuel required to control its movement.",
+    "The mission was cancelled because it failed to find any signals of water.",
+    "NASA decided to replace it with the longer-serving Pioneer Venus Orbiter."
+   ],
+   "answer": 1,
+   "evidence": "NASA ended the mission on December 7, 2026, after determining the orbiter had no more hydrazine monopropellant remaining.",
+   "why": "文章說明 NASA 結束任務是因為確認該軌道衛星已經沒有剩餘的聯氨單推進劑（燃料）。"
+  }
+ ],
+ "date": "2026-12-12",
+ "generatedBy": {
+  "vocabAndQuiz": "gemini-3.5-flash",
+  "text": "original Wikipedia text, unchanged"
+ }
+}
