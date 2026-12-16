@@ -1,0 +1,236 @@
+{
+ "title": "Raoni Metuktire",
+ "region": "world",
+ "paragraphs": [
+  "Raoni Metuktire (c. 1932–1937 – 14 December 2026), also known as Chief Raoni or Ropni, was an Indigenous Brazilian leader and environmentalist. He was a chief of the Kayapó people, a Brazilian Indigenous group from the plain lands of the states of Mato Grosso and Pará, south of the Amazon River and along the Xingu River and its tributaries.",
+  "In the late 1980s, Raoni became internationally well known due to his efforts alongside the musician Sting to promote the demarcation of Kayapó territory. He then embarked on several tours across the world, promoting the rights of Indigenous peoples and the protection of the Amazon rainforest. He was easily recognizable with his lip plate that stretched his lower lip.",
+  "Raoni was internationally famous as a symbol of the fight for the preservation of the Amazon and Indigenous culture, with some calling him one of the most renowned advocates of the two causes. He was seen as a central figure in the global awareness of the preservation of the Amazon. At the time of his death, Raoni was regarded as one of the world's leading living Indigenous representatives.",
+  "Cite error: There are <ref group=lower-alpha> tags or {{efn}} templates on this page, but the references will not show without a {{reflist|group=lower-alpha}} template or {{notelist}} template (see the help page)."
+ ],
+ "words": 216,
+ "source": {
+  "name": "Wikipedia",
+  "title": "Raoni Metuktire",
+  "revid": 1391738397,
+  "revisedAt": "2026-12-15T20:17:47Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Raoni_Metuktire&oldid=1391738397",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "vocab": {
+  "A2": [
+   {
+    "w": "leader",
+    "lemma": "leader",
+    "pos": "n.",
+    "zh": "領袖；領導者",
+    "ex": "Our team leader gave us a lot of helpful advice yesterday.",
+    "exZh": "我們隊長昨天給了我們許多有用的建議。"
+   },
+   {
+    "w": "rights",
+    "lemma": "right",
+    "pos": "n.",
+    "zh": "權利",
+    "ex": "Every student has the right to ask questions in class.",
+    "exZh": "每個學生都有在課堂上提問的權利。"
+   },
+   {
+    "w": "protection",
+    "lemma": "protection",
+    "pos": "n.",
+    "zh": "保護",
+    "ex": "You should wear sunglasses for the protection of your eyes.",
+    "exZh": "你應該戴太陽眼鏡來保護眼睛。"
+   },
+   {
+    "w": "symbol",
+    "lemma": "symbol",
+    "pos": "n.",
+    "zh": "象徵",
+    "ex": "The dove is often used as a symbol of peace.",
+    "exZh": "白鴿經常被用作和平的象徵。"
+   },
+   {
+    "w": "culture",
+    "lemma": "culture",
+    "pos": "n.",
+    "zh": "文化",
+    "ex": "Learning a new language helps you understand another culture.",
+    "exZh": "學習新語言能幫助你了解另一種文化。"
+   }
+  ],
+  "B1": [
+   {
+    "w": "environmentalist",
+    "lemma": "environmentalist",
+    "pos": "n.",
+    "zh": "環保人士",
+    "ex": "The environmentalist spoke about reducing plastic waste at school.",
+    "exZh": "那位環保人士在學校談論減少塑膠垃圾。"
+   },
+   {
+    "w": "promote",
+    "lemma": "promote",
+    "pos": "v.",
+    "zh": "推廣；宣揚",
+    "ex": "The company created a new video to promote its latest product.",
+    "exZh": "這間公司製作了一支新影片來推廣最新產品。"
+   },
+   {
+    "w": "demarcation",
+    "lemma": "demarcation",
+    "pos": "n.",
+    "zh": "劃分界線",
+    "ex": "There is a clear demarcation line between the two properties.",
+    "exZh": "這兩塊地產之間有一條明確的界線。"
+   },
+   {
+    "w": "preservation",
+    "lemma": "preservation",
+    "pos": "n.",
+    "zh": "保存；保護",
+    "ex": "The city spent money on the preservation of old buildings.",
+    "exZh": "這座城市花錢用於古老建築的保存。"
+   },
+   {
+    "w": "awareness",
+    "lemma": "awareness",
+    "pos": "n.",
+    "zh": "意識",
+    "ex": "The speech helped raise public awareness of healthy eating habits.",
+    "exZh": "這場演講有助於提升大眾對健康飲食習慣的意識。"
+   }
+  ],
+  "B2": [
+   {
+    "w": "efforts",
+    "lemma": "effort",
+    "pos": "n.",
+    "zh": "努力",
+    "ex": "She made great efforts to finish the difficult project on time.",
+    "exZh": "她付出很大的努力，按時完成了這個艱巨的專案。"
+   },
+   {
+    "w": "protection",
+    "lemma": "protection",
+    "pos": "n.",
+    "zh": "保護",
+    "ex": "Wearing a helmet provides good protection while riding a bicycle.",
+    "exZh": "騎自行車時戴安全帽能提供良好的保護。"
+   },
+   {
+    "w": "preservation",
+    "lemma": "preservation",
+    "pos": "n.",
+    "zh": "保存；保護",
+    "ex": "The town works hard for the preservation of its historical buildings.",
+    "exZh": "這個小鎮努力保護其歷史建築。"
+   },
+   {
+    "w": "symbol",
+    "lemma": "symbol",
+    "pos": "n.",
+    "zh": "象徵",
+    "ex": "The white dove is universally accepted as a symbol of peace.",
+    "exZh": "白鴿是公認的和平象徵。"
+   },
+   {
+    "w": "awareness",
+    "lemma": "awareness",
+    "pos": "n.",
+    "zh": "意識；關注",
+    "ex": "The campaign aims to raise public awareness of healthy eating.",
+    "exZh": "這項活動旨在提高大眾對健康飲食的意識。"
+   }
+  ],
+  "C1": [
+   {
+    "w": "tributaries",
+    "lemma": "tributary",
+    "pos": "n.",
+    "zh": "支流",
+    "ex": "Several small tributaries flow into the main river near our village.",
+    "exZh": "幾條小支流在我們村莊附近匯入主流。"
+   },
+   {
+    "w": "demarcation",
+    "lemma": "demarcation",
+    "pos": "n.",
+    "zh": "劃定界線",
+    "ex": "Clear demarcation of responsibilities prevents confusion among team members.",
+    "exZh": "明確劃分責任可以避免團隊成員之間的混亂。"
+   },
+   {
+    "w": "embarked",
+    "lemma": "embark",
+    "pos": "v.",
+    "zh": "著手；開始進行",
+    "ex": "After graduating from college, he embarked on a new career path.",
+    "exZh": "大學畢業後，他踏上了新的職涯道路。"
+   },
+   {
+    "w": "advocates",
+    "lemma": "advocate",
+    "pos": "n.",
+    "zh": "倡導者",
+    "ex": "She is one of the leading advocates for animal rights today.",
+    "exZh": "她是當今主要的動物權益倡導者之一。"
+   },
+   {
+    "w": "regarded",
+    "lemma": "regard",
+    "pos": "v.",
+    "zh": "視為",
+    "ex": "He is widely regarded as an expert in modern architecture.",
+    "exZh": "他被廣泛視為現代建築領域的專家。"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "type": "main",
+   "q": "What is the main topic of the text?",
+   "options": [
+    "The life and achievements of Chief Raoni as an Indigenous leader and environmentalist.",
+    "The history of musical collaborations between Sting and Indigenous tribes.",
+    "The geographical location of the Xingu River in the state of Mato Grosso.",
+    "The traditional body decorations and lip plates of the Kayapó people."
+   ],
+   "answer": 0,
+   "evidence": "Raoni Metuktire (c. 1932–1937 – 14 December 2026), also known as Chief Raoni or Ropni, was an Indigenous Brazilian leader and environmentalist.",
+   "why": "全文主要介紹 Chief Raoni 的生平、他為保護亞馬遜雨林及原住民權利所作的努力與貢獻。"
+  },
+  {
+   "type": "detail",
+   "q": "Why did Raoni gain international recognition in the late 1980s?",
+   "options": [
+    "He released a famous music album about the Amazon rainforest.",
+    "He worked together with the musician Sting to secure land boundaries for his people.",
+    "He created a new sanctuary for wildlife along the Xingu River.",
+    "He won a major global environmental award in Pará."
+   ],
+   "answer": 1,
+   "evidence": "In the late 1980s, Raoni became internationally well known due to his efforts alongside the musician Sting to promote the demarcation of Kayapó territory.",
+   "why": "文章明確提到他在1980年代末期因與音樂家 Sting 合作推動 Kayapó 領地的劃界而聞名國際。"
+  },
+  {
+   "type": "inference",
+   "q": "Which of the following can be inferred about Raoni's global impact?",
+   "options": [
+    "He spent most of his life living outside of Brazil.",
+    "He convinced all South American governments to stop rainforest deforestation.",
+    "He played a key role in making people around the world aware of Amazon preservation.",
+    "He was the only Indigenous chief living along the Xingu River."
+   ],
+   "answer": 2,
+   "evidence": "He was seen as a central figure in the global awareness of the preservation of the Amazon.",
+   "why": "文中指出他是全球對保護亞馬遜意識的「核心人物」，可推論他在提升全球對該議題的關注上扮演重要角色。"
+  }
+ ],
+ "date": "2026-12-16",
+ "generatedBy": {
+  "vocabAndQuiz": "gemini-3.5-flash",
+  "text": "original Wikipedia text, unchanged"
+ }
+}
