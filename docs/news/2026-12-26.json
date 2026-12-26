@@ -1,0 +1,235 @@
+{
+ "title": "Clint Eastwood",
+ "region": "world",
+ "paragraphs": [
+  "Clinton Eastwood Jr. (May 31, 1930 – December 22, 2026) was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s, and as antihero cop Harry Callahan in the five Dirty Harry films throughout the 1970s and 1980s. These roles, among others, made Eastwood an enduring cultural icon of masculinity. Eastwood also served as the mayor of Carmel-by-the-Sea, California, from 1986 to 1988.",
+  "Eastwood's greatest commercial successes were the action comedy film Every Which Way but Loose (1978) and its sequel Any Which Way You Can (1980). Other popular Eastwood films include the Westerns Hang 'Em High (1968), The Outlaw Josey Wales (1976) and Pale Rider (1985), the epic action adventure war film Where Eagles Dare (1968), the prison thriller film Escape from Alcatraz (1979), the war film Heartbreak Ridge (1986), the political action thriller film In the Line of Fire (1993), and the romantic drama The Bridges of Madison County (1995). Later works include drama film Gran Torino (2008), crime drama film The Mule (2018), and neo-Western film Cry Macho (2021). From 1967 on, Eastwood's company Malpaso Productions produced all but four of his American films.",
+  "An Academy Award nominee for Best Actor, Eastwood won Best Director and Best Picture for his revisionist Western film Unforgiven (1992) and his sports drama Million Dollar Baby (2004). In addition to directing many of his own star vehicles, Eastwood directed films in which he did not appear, such as the neo-noir mystery crime drama film Mystic River (2003) and the American Japanese-language war film Letters from Iwo Jima (2006), for which he received Academy Award nominations, as well as the legal thriller Juror #2 (2024). He also directed the biographical films Bird (1988), Changeling (2008), Invictus (2009), American Sniper (2014), Sully (2016), and Richard Jewell (2019)."
+ ],
+ "words": 324,
+ "source": {
+  "name": "Wikipedia",
+  "title": "Clint Eastwood",
+  "revid": 1393247770,
+  "revisedAt": "2026-12-25T09:01:55Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Clint_Eastwood&oldid=1393247770",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "vocab": {
+  "A2": [
+   {
+    "w": "success",
+    "lemma": "success",
+    "pos": "n.",
+    "zh": "成功",
+    "ex": "After years of hard work, her new business was a great success.",
+    "exZh": "經過多年的努力，她的新事業獲得了巨大的成功。"
+   },
+   {
+    "w": "role",
+    "lemma": "role",
+    "pos": "n.",
+    "zh": "角色",
+    "ex": "She played an important role in planning the school party.",
+    "exZh": "她在策劃學校派對中扮演了重要的角色。"
+   },
+   {
+    "w": "popular",
+    "lemma": "popular",
+    "pos": "adj.",
+    "zh": "受歡迎的",
+    "ex": "This Italian restaurant is very popular with young people in town.",
+    "exZh": "這間義大利餐廳在鎮上的年輕人之中非常受歡迎。"
+   },
+   {
+    "w": "produced",
+    "lemma": "produce",
+    "pos": "v.",
+    "zh": "製作；生產",
+    "ex": "The local factory produced thousands of toys for children last year.",
+    "exZh": "這間在地工廠去年為孩子們製作了數千件玩具。"
+   },
+   {
+    "w": "appear",
+    "lemma": "appear",
+    "pos": "v.",
+    "zh": "出現",
+    "ex": "A beautiful rainbow began to appear in the sky after the heavy rain.",
+    "exZh": "大雨過後，天空開始出現一道美麗的彩虹。"
+   }
+  ],
+  "B1": [
+   {
+    "w": "achieving",
+    "lemma": "achieve",
+    "pos": "v.",
+    "zh": "取得；達成",
+    "ex": "He feels happy after achieving his personal goal of running a marathon.",
+    "exZh": "在達成跑馬拉松的個人目標後，他感到很開心。"
+   },
+   {
+    "w": "international",
+    "lemma": "international",
+    "pos": "adj.",
+    "zh": "國際的",
+    "ex": "Many international students come to this city to study English every summer.",
+    "exZh": "每年夏天都有許多國際學生來到這個城市學習英語。"
+   },
+   {
+    "w": "fame",
+    "lemma": "fame",
+    "pos": "n.",
+    "zh": "名聲；聲譽",
+    "ex": "The young singer won instant fame after winning the national contest.",
+    "exZh": "這位年輕歌手在贏得全國比賽後立刻獲得了名聲。"
+   },
+   {
+    "w": "commercial",
+    "lemma": "commercial",
+    "pos": "adj.",
+    "zh": "商業的",
+    "ex": "The new product was a major commercial success for the small company.",
+    "exZh": "這款新產品對那家小公司來說是巨大的商業成功。"
+   },
+   {
+    "w": "sequel",
+    "lemma": "sequel",
+    "pos": "n.",
+    "zh": "續集",
+    "ex": "The author is writing a sequel to her best-selling fantasy book.",
+    "exZh": "這位作者正在為她的暢銷奇幻書撰寫續集。"
+   }
+  ],
+  "B2": [
+   {
+    "w": "achieving",
+    "lemma": "achieve",
+    "pos": "v.",
+    "zh": "取得、達成",
+    "ex": "After years of hard work, she finally achieved her goal of becoming a doctor.",
+    "exZh": "經過多年的努力，她終於實現了成為醫生的目標。"
+   },
+   {
+    "w": "enduring",
+    "lemma": "enduring",
+    "pos": "adj.",
+    "zh": "持久的、長久的",
+    "ex": "The book has enjoyed enduring popularity among readers of all ages.",
+    "exZh": "這本書在各個年齡層的讀者中一直深受歡迎。"
+   },
+   {
+    "w": "sequel",
+    "lemma": "sequel",
+    "pos": "n.",
+    "zh": "續集",
+    "ex": "The movie was so successful that the studio decided to make a sequel.",
+    "exZh": "這部電影非常成功，因此片商決定製作續集。"
+   },
+   {
+    "w": "biographical",
+    "lemma": "biographical",
+    "pos": "adj.",
+    "zh": "傳記的",
+    "ex": "He wrote a biographical novel about the life of a famous scientist.",
+    "exZh": "他寫了一本關於一位著名科學家生平的傳記小說。"
+   },
+   {
+    "w": "nominations",
+    "lemma": "nomination",
+    "pos": "n.",
+    "zh": "提名",
+    "ex": "The popular singer received three music award nominations this year.",
+    "exZh": "這位受歡迎的歌手今年獲得了三項音樂獎提名。"
+   }
+  ],
+  "C1": [
+   {
+    "w": "antihero",
+    "lemma": "antihero",
+    "pos": "n.",
+    "zh": "反英雄",
+    "ex": "The main character in the novel is a flawed antihero who seeks revenge.",
+    "exZh": "這本小說的主角是一位尋求報復且有缺點的反英雄。"
+   },
+   {
+    "w": "icon",
+    "lemma": "icon",
+    "pos": "n.",
+    "zh": "代表人物、象徵",
+    "ex": "She became a fashion icon after winning the international beauty contest.",
+    "exZh": "她在赢得國際選美比賽後成為了時尚代表人物。"
+   },
+   {
+    "w": "masculinity",
+    "lemma": "masculinity",
+    "pos": "n.",
+    "zh": "男子氣概",
+    "ex": "The advertisement explores how modern society defines masculinity and strength.",
+    "exZh": "這則廣告探討了現代社會如何定義男子氣概與力量。"
+   },
+   {
+    "w": "revisionist",
+    "lemma": "revisionist",
+    "pos": "adj.",
+    "zh": "修正主義的",
+    "ex": "The historian offered a revisionist view of the famous historical event.",
+    "exZh": "這位歷史學家對該著名歷史事件提出了全新的修正視角。"
+   },
+   {
+    "w": "star vehicles",
+    "lemma": "star vehicle",
+    "pos": "phr.",
+    "zh": "為明星量身打造的作品",
+    "ex": "The new romantic comedy was created as a star vehicle for the young actress.",
+    "exZh": "這部新的浪漫喜劇是專為那位年輕女演員量身打造的作品。"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "type": "main",
+   "q": "What is the main topic of the provided passage?",
+   "options": [
+    "The political career of Clint Eastwood in California",
+    "An overview of Clint Eastwood's life and movie career",
+    "The history of Western movies and Dirty Harry films",
+    "How Clint Eastwood won his Academy Awards for directing"
+   ],
+   "answer": 1,
+   "evidence": "Clinton Eastwood Jr. (May 31, 1930 – December 22, 2026) was an American actor and filmmaker.",
+   "why": "全文介紹了克林·伊斯威特的演藝生涯、代表作品以及他獲得的成就。"
+  },
+  {
+   "type": "detail",
+   "q": "Which of the following movies resulted in Clint Eastwood winning Best Director?",
+   "options": [
+    "Gran Torino and The Mule",
+    "Dirty Harry and Rawhide",
+    "Unforgiven and Million Dollar Baby",
+    "Mystic River and Letters from Iwo Jima"
+   ],
+   "answer": 2,
+   "evidence": "An Academy Award nominee for Best Actor, Eastwood won Best Director and Best Picture for his revisionist Western film Unforgiven (1992) and his sports drama Million Dollar Baby (2004).",
+   "why": "文章明確提到他憑藉《殺無赦》（Unforgiven）和《登峰造擊》（Million Dollar Baby）獲得最佳導演獎。"
+  },
+  {
+   "type": "inference",
+   "q": "What can be inferred about Clint Eastwood's work as a filmmaker?",
+   "options": [
+    "He only acted in movies that were produced by his own company.",
+    "He occasionally directed movies without acting in them himself.",
+    "He stopped directing films after winning Academy Awards in 2004.",
+    "He was more successful as a mayor than as a Hollywood actor."
+   ],
+   "answer": 1,
+   "evidence": "In addition to directing many of his own star vehicles, Eastwood directed films in which he did not appear, such as the neo-noir mystery crime drama film Mystic River (2003) and the American Japanese-language war film Letters from Iwo Jima (2006), for which he received Academy Award nominations, as well as the legal thriller Juror #2 (2024).",
+   "why": "文中提到他除了執導自己主演的電影外，也執導了幾部自己並未參演的電影。"
+  }
+ ],
+ "date": "2026-12-26",
+ "generatedBy": {
+  "vocabAndQuiz": "gemini-3.5-flash",
+  "text": "original Wikipedia text, unchanged"
+ }
+}

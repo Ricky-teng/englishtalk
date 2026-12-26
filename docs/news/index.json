@@ -2,6 +2,13 @@
  "version": 1,
  "items": [
   {
+   "date": "2026-12-26",
+   "title": "Clint Eastwood",
+   "region": "world",
+   "words": 324,
+   "file": "2026-12-26.json"
+  },
+  {
    "date": "2026-12-16",
    "title": "Raoni Metuktire",
    "region": "world",
