@@ -1,0 +1,227 @@
+{
+ "title": "Protests against the Eisenkot government",
+ "region": "world",
+ "paragraphs": [
+  "Far-right protests and riots have taken place in Israel against the thirty-eighth government of Israel, a minority government which was formed on 10 December 2026 by Prime Minister Gadi Eisenkot after an inconclusive election.",
+  "The protests have been encouraged by defeated prime minister and opposition leader Benjamin Netanyahu. Demonstrators have rallied against the new government and its reliance on votes from Arab members of the Knesset; some have threatened officials, attacked Arab citizens, and chanted anti-Arab slogans. The violent unrest during the protests has drawn comparisons from observers to the violence preceding the 1995 assassination of prime minister Yitzhak Rabin, with Avigdor Lieberman and Yair Golan, the defense minister and public security minister of the newly-formed government, respectively, referring to the riots as \"Netanyahu's intifada\".",
+  "Cite error: There are <ref group=lower-alpha> tags or {{efn}} templates on this page, but the references will not show without a {{reflist|group=lower-alpha}} template or {{notelist}} template (see the help page)."
+ ],
+ "words": 155,
+ "source": {
+  "name": "Wikipedia",
+  "title": "Protests against the Eisenkot government",
+  "revid": 1393807615,
+  "revisedAt": "2026-12-29T06:20:47Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Protests_against_the_Eisenkot_government&oldid=1393807615",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "vocab": {
+  "A2": [
+   {
+    "w": "taken place",
+    "lemma": "take place",
+    "pos": "phr.",
+    "zh": "發生",
+    "ex": "The music concert will take place in the park next Saturday.",
+    "exZh": "音樂會將於下週六在公園舉行。"
+   },
+   {
+    "w": "government",
+    "lemma": "government",
+    "pos": "n.",
+    "zh": "政府",
+    "ex": "The new government plans to build more public schools next year.",
+    "exZh": "新政府計劃明年興建更多公立學校。"
+   },
+   {
+    "w": "encouraged",
+    "lemma": "encourage",
+    "pos": "v.",
+    "zh": "鼓勵",
+    "ex": "My teacher encouraged me to speak more English in class today.",
+    "exZh": "我的老師今天鼓勵我在課堂上多說英語。"
+   },
+   {
+    "w": "defense",
+    "lemma": "defense",
+    "pos": "n.",
+    "zh": "防禦；防衛",
+    "ex": "Playing good defense is important if you want to win the game.",
+    "exZh": "如果你想贏得比賽，做好防守是很重要的。"
+   }
+  ],
+  "B1": [
+   {
+    "w": "minority",
+    "lemma": "minority",
+    "pos": "n.",
+    "zh": "少數",
+    "ex": "Only a minority of students chose to take the morning bus.",
+    "exZh": "只有少數學生選擇搭乘搭早班公車。"
+   },
+   {
+    "w": "reliance",
+    "lemma": "reliance",
+    "pos": "n.",
+    "zh": "依賴；依靠",
+    "ex": "Heavy reliance on coffee makes it hard for him to sleep well.",
+    "exZh": "過度依賴咖啡讓他很難好好入睡。"
+   },
+   {
+    "w": "threatened",
+    "lemma": "threaten",
+    "pos": "v.",
+    "zh": "威脅",
+    "ex": "The dark clouds threatened to bring heavy rain later this afternoon.",
+    "exZh": "烏雲預示著今天午後可能會下大雨。"
+   },
+   {
+    "w": "unrest",
+    "lemma": "unrest",
+    "pos": "n.",
+    "zh": "動盪；不安",
+    "ex": "High food prices caused social unrest in several small towns last month.",
+    "exZh": "昂貴的食品價格在上個月引發了幾個小鎮的社會動盪。"
+   },
+   {
+    "w": "preceding",
+    "lemma": "precede",
+    "pos": "v.",
+    "zh": "在……之前發生",
+    "ex": "A short speech will precede the movie screening at six tonight.",
+    "exZh": "今晚六點的電影放映前將會有一場簡短的致詞。"
+   }
+  ],
+  "B2": [
+   {
+    "w": "protests",
+    "lemma": "protest",
+    "pos": "n.",
+    "zh": "抗議活動",
+    "ex": "Many people joined the peaceful protests to ask for lower taxes.",
+    "exZh": "許多人參加了和平抗議活動，要求降低稅收。"
+   },
+   {
+    "w": "minority",
+    "lemma": "minority",
+    "pos": "adj.",
+    "zh": "少數的",
+    "ex": "The minority group expressed their opinions during the community meeting.",
+    "exZh": "少數群體在社區會議上表達了他們的意見。"
+   },
+   {
+    "w": "inconclusive",
+    "lemma": "inconclusive",
+    "pos": "adj.",
+    "zh": "無明確結果的",
+    "ex": "The medical test results were inconclusive, so he needs another check.",
+    "exZh": "醫療檢查結果沒有明確結果，所以他需要再次檢查。"
+   },
+   {
+    "w": "reliance",
+    "lemma": "reliance",
+    "pos": "n.",
+    "zh": "依賴",
+    "ex": "Her reliance on public transport makes traveling around the city very easy.",
+    "exZh": "她對公共交通的依賴使得在城市裡出行非常方便。"
+   },
+   {
+    "w": "officials",
+    "lemma": "official",
+    "pos": "n.",
+    "zh": "官員",
+    "ex": "Local officials visited the school to talk about the new park.",
+    "exZh": "地方官員訪問了學校，討論新公園的事情。"
+   }
+  ],
+  "C1": [
+   {
+    "w": "riots",
+    "lemma": "riot",
+    "pos": "n.",
+    "zh": "暴動",
+    "ex": "The police were called to stop the riots in the city center.",
+    "exZh": "警方接到求助前往市中心制止暴動。"
+   },
+   {
+    "w": "rallied",
+    "lemma": "rally",
+    "pos": "v.",
+    "zh": "集會聲援",
+    "ex": "The workers rallied outside the factory to demand better pay and safety.",
+    "exZh": "工人們在工廠外集會聲援，要求更好的薪水與安全。"
+   },
+   {
+    "w": "slogans",
+    "lemma": "slogan",
+    "pos": "n.",
+    "zh": "口號",
+    "ex": "The students shouted catchy slogans during the sports competition.",
+    "exZh": "學生們在體育比賽中高喊朗朗上口的口號。"
+   },
+   {
+    "w": "unrest",
+    "lemma": "unrest",
+    "pos": "n.",
+    "zh": "動盪",
+    "ex": "Economic troubles caused social unrest throughout the entire nation.",
+    "exZh": "經濟困難在整個國家引發了社會動盪。"
+   },
+   {
+    "w": "preceding",
+    "lemma": "precede",
+    "pos": "adj.",
+    "zh": "在…之前的",
+    "ex": "In the preceding chapter, the author explained the background of the story.",
+    "exZh": "在前一章中，作者解釋了故事的背景。"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "type": "main",
+   "q": "What is the main topic of the text?",
+   "options": [
+    "The reelection of Benjamin Netanyahu after a decisive voting process.",
+    "Violent demonstrations and unrest targeting Israel's newly established minority government.",
+    "The historical background and details of the 1995 assassination of Yitzhak Rabin.",
+    "A peaceful agreement signed between members of the Knesset and Arab citizens."
+   ],
+   "answer": 1,
+   "evidence": "Far-right protests and riots have taken place in Israel against the thirty-eighth government of Israel, a minority government which was formed on 10 December 2026 by Prime Minister Gadi Eisenkot after an inconclusive election.",
+   "why": "文章主要報導以色列在成立新少數政府後，爆發了針對該政府的極右翼抗議與暴動。"
+  },
+  {
+   "type": "detail",
+   "q": "According to the text, who has been encouraging the protests?",
+   "options": [
+    "Prime Minister Gadi Eisenkot",
+    "Public Security Minister Yair Golan",
+    "Opposition leader Benjamin Netanyahu",
+    "Defense Minister Avigdor Lieberman"
+   ],
+   "answer": 2,
+   "evidence": "The protests have been encouraged by defeated prime minister and opposition leader Benjamin Netanyahu.",
+   "why": "內文明確提到抗議活動是由落選的前總理兼反對黨領袖班傑明·納坦雅胡所鼓勵的。"
+  },
+  {
+   "type": "inference",
+   "q": "What can be inferred about the government formed by Gadi Eisenkot?",
+   "options": [
+    "It holds an overwhelming majority of seats without needing extra support.",
+    "It relies on support from Arab members of parliament to maintain power.",
+    "It was created after a clear and decisive win by the opposition party.",
+    "It is led by ministers who fully support Netanyahu's public statements."
+   ],
+   "answer": 1,
+   "evidence": "Demonstrators have rallied against the new government and its reliance on votes from Arab members of the Knesset; some have threatened officials, attacked Arab citizens, and chanted anti-Arab slogans.",
+   "why": "根據文中示威者抗議新政府依賴阿拉伯裔國會議員的表決票，可推論該少數政府需要阿拉伯議員的支持。"
+  }
+ ],
+ "date": "2026-12-30",
+ "generatedBy": {
+  "vocabAndQuiz": "gemini-3.5-flash",
+  "text": "original Wikipedia text, unchanged"
+ }
+}
